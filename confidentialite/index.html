@@ -67,4 +67,5 @@ document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>setLang(b.dat
 let l='fr';try{l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('iw_lang')||(navigator.language||'fr').slice(0,2)}catch(e){}
 setLang(l==='fr'?'fr':'en');
 </script>
+<script data-goatcounter="https://immerweb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
