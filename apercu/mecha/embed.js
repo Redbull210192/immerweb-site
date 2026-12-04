@@ -13,7 +13,7 @@
   document.head.appendChild(font);
 
   var css = '' +
-    '.iwf{--red:#c62f26;--red2:#e0453b;--gut:clamp(16px,5vw,64px);--sans:"Archivo",system-ui,sans-serif;position:relative;width:100vw;left:50%;margin-left:-50vw;height:850vh;background:#0e0e0e;font-family:var(--sans);text-align:left}' +
+    '.iwf{--red:#c62f26;--red2:#e0453b;--gut:clamp(16px,5vw,64px);--sans:"Archivo",system-ui,sans-serif;position:relative;width:100vw;max-width:none;height:850vh;background:#0e0e0e;font-family:var(--sans);text-align:left}' +
     '.iwf *{box-sizing:border-box}' +
     '.iwf-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}' +
     '.iwf-stage canvas,.iwf-poster{position:absolute;inset:0;width:100%;height:100%}' +
@@ -63,7 +63,10 @@
     var root = getComputedStyle(document.documentElement);
     if (root.overflowX === 'hidden') document.documentElement.style.overflowX = 'clip';
   }
-  freeAncestors(); setTimeout(freeAncestors, 1500);
+  /* Pleine largeur quelle que soit la colonne où le bloc est posé */
+  function place() { film.style.marginLeft = '0px'; var l = film.getBoundingClientRect().left; film.style.marginLeft = (-l) + 'px'; film.style.width = document.documentElement.clientWidth + 'px'; }
+  function fit() { freeAncestors(); place(); }
+  fit(); setTimeout(fit, 1500); addEventListener('resize', place); addEventListener('load', fit);
 
   var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
   var chaps = [].slice.call(host.querySelectorAll('.iwf-chap')).map(function (el) { return { el: el, s: el.dataset.s.split(',').map(Number) }; });
