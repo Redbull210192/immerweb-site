@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Les Trésors de Djen · Le showroom</title>
+<meta name="description" content="Entrez dans le showroom des Trésors de Djen : sacs de luxe de seconde main, authenticité garantie.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14110d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#14110d;--cream:#f4ede3;--sand:#d9c7ad;--brass:#b8925a;--muted:#a89a87;--line:rgba(244,237,227,.14)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,3vw,36px);pointer-events:none}
+.top>*{pointer-events:auto}
+.logo{height:34px;filter:invert(1);opacity:.95}
+.cartbtn{display:flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px;transition:background .2s,transform .15s}
+.cartbtn:hover{background:rgba(20,17,13,.8)}
+.cartbtn:active{transform:scale(.97)}
+.cartbtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--brass);color:var(--ink);font-size:12px;font-weight:600}
+.cartbtn.bump{animation:bump .5s}
+@keyframes bump{40%{transform:scale(1.12)}}
+
+#film{height:520vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0c0a08}
+.scene{position:absolute;left:50%;top:50%;transform-origin:50% 50%;will-change:transform}
+.scene canvas,.scene .wallimg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wallimg{object-fit:cover;opacity:0;transition:opacity .5s}
+.niche{position:absolute;display:flex;align-items:flex-end;justify-content:center;outline:none}
+.niche img{max-width:84%;max-height:80%;object-fit:contain;filter:drop-shadow(0 6px 6px rgba(0,0,0,.55)) brightness(.96);opacity:0;transform:translateY(6px) scale(.98);transition:opacity .7s ease,transform .7s ease,filter .3s}
+.niche.on img{opacity:1;transform:none}
+.niche::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 0%,rgba(255,214,150,.22),transparent 70%);opacity:0;transition:opacity .7s;pointer-events:none}
+.niche.on::before{opacity:1}
+.niche:hover img,.niche:focus-visible img{transform:translateY(-3px) scale(1.04);filter:drop-shadow(0 12px 10px rgba(0,0,0,.6)) brightness(1.06)}
+.niche:focus-visible{box-shadow:inset 0 0 0 2px var(--brass)}
+.price-tag{position:absolute;left:50%;bottom:-2px;transform:translate(-50%,100%);font-size:clamp(9px,.9vw,13px);letter-spacing:.06em;color:var(--sand);white-space:nowrap;opacity:0;transition:opacity .3s}
+.niche.on:hover .price-tag,.niche.on:focus-visible .price-tag{opacity:1}
+
+.intro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:0 16px;pointer-events:none;transition:opacity .4s;background:radial-gradient(48% 36% at 50% 50%,rgba(12,10,8,.62),transparent 75%)}
+.intro h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,6.4vw,92px);line-height:1;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.intro p{margin-top:14px;font-size:clamp(14px,1.3vw,18px);color:var(--cream);opacity:.9;text-shadow:0 1px 12px rgba(0,0,0,.7)}
+.hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;display:flex;flex-direction:column;align-items:center;gap:10px}
+.hint i{width:1px;height:36px;background:linear-gradient(var(--cream),transparent);animation:drop 1.8s infinite}
+@keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+
+.bar{position:absolute;left:50%;bottom:clamp(14px,3vh,30px);transform:translate(-50%,20px);display:flex;align-items:center;gap:8px;padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .4s,transform .4s;max-width:calc(100vw - 32px)}
+.bar.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
+.bar .arrow{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:18px;transition:background .2s}
+.bar .arrow:hover{background:rgba(244,237,227,.1)}
+.bar .arrow:active{transform:scale(.94)}
+.bar .t{min-width:0;padding:0 8px;text-align:center}
+.bar .t strong{display:block;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600;line-height:1.1;white-space:nowrap}
+.bar .t span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
+.tap{position:absolute;left:50%;top:clamp(70px,11vh,110px);transform:translateX(-50%);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.tap.show{opacity:1}
+.swipe{position:absolute;left:50%;bottom:calc(clamp(14px,3vh,30px) + 74px);transform:translateX(-50%);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;pointer-events:none;animation:nudge 2.4s ease-in-out infinite}
+.swipe.show{opacity:1}
+@keyframes nudge{50%{transform:translateX(calc(-50% + 8px))}}
+.stage{touch-action:pan-y}
+.bar .t span{white-space:nowrap}
+
+.veil{position:fixed;inset:0;z-index:40;background:rgba(8,7,5,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+.veil.show{opacity:1;pointer-events:auto}
+.sheet{position:fixed;z-index:50;top:0;right:0;height:100%;width:min(460px,100vw);background:#1b1712;border-left:1px solid var(--line);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow:auto}
+.sheet.show{transform:none}
+.sheet .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(20,17,13,.6);font-size:22px;z-index:2}
+.sheet .x:hover{background:rgba(20,17,13,.9)}
+.gal{aspect-ratio:1;background:#efe9e1;overflow:hidden;flex:none}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.gal:hover img{transform:scale(1.03)}
+.thumbs{display:flex;gap:8px;padding:12px 20px 0;overflow-x:auto;flex:none}
+.thumbs button{flex:none;width:58px;height:58px;border-radius:6px;overflow:hidden;opacity:.55;border:1px solid transparent;transition:opacity .2s}
+.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--brass)}
+.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
+.info{padding:20px 24px 28px;display:flex;flex-direction:column;gap:14px}
+.brand{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
+.info h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:30px;line-height:1.1}
+.info .pr{font-size:22px;font-weight:500}
+.info .auth{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,background .2s,color .2s}
+.btn:active{transform:scale(.98)}
+.btn-gold{background:var(--brass);color:var(--ink)}
+.btn-gold:hover{background:#cda56c}
+.btn-line{border:1px solid var(--line)}
+.btn-line:hover{background:rgba(244,237,227,.06)}
+.cart h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:32px;padding:26px 24px 8px}
+.cart ul{list-style:none;padding:0 24px}
+.cart li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+.cart li img{width:64px;height:64px;object-fit:contain;background:#2a241c;border-radius:6px}
+.cart li div{flex:1;min-width:0;font-size:14px;line-height:1.35}
+.cart li small{display:block;color:var(--muted)}
+.cart li button{font-size:20px;color:var(--muted);width:32px;height:32px}
+.cart li button:hover{color:var(--cream)}
+.cart .tot{display:flex;justify-content:space-between;padding:18px 24px;font-size:18px}
+.cart .go{padding:0 24px 28px;display:flex;flex-direction:column;gap:10px}
+.cart .empty{padding:8px 24px 24px;color:var(--muted)}
+
+.end{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 16px;background:var(--ink)}
+.end h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(32px,5vw,64px);line-height:1.05}
+.end p{margin:16px auto 28px;color:var(--muted);max-width:46ch}
+.end .btn{display:inline-flex;padding:0 28px}
+.foot{padding:20px 16px 30px;text-align:center;font-size:12px;color:var(--muted)}
+@media (max-width:640px){
+  .logo{height:26px}
+  .sheet{top:auto;bottom:0;height:88vh;width:100vw;border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;transform:translateY(100%)}
+  .gal{aspect-ratio:4/3}
+  .bar .t strong{font-size:17px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<header class="top">
+  <img class="logo" src="logo.webp" alt="Les Trésors de Djen">
+  <button class="cartbtn" id="cartBtn" aria-label="Ouvrir le panier">Panier <b id="cartN">0</b></button>
+</header>
+
+<main>
+<section id="film" aria-label="Le showroom des Trésors de Djen">
+  <div class="stage" id="stage">
+    <div class="scene" id="scene">
+      <canvas id="cv"></canvas>
+      <img class="wallimg" id="wallimg" src="mur.webp" alt="">
+      <div id="niches"></div>
+    </div>
+    <div class="intro" id="intro">
+      <div>
+        <h1>Entrez dans le showroom</h1>
+        <p>Le luxe en seconde main, authenticité garantie</p>
+      </div>
+      <div class="hint">Faites défiler pour entrer<i></i></div>
+    </div>
+    <div class="tap" id="tap">Touchez un sac pour le découvrir</div>
+    <div class="swipe" id="swipe">‹ Glissez pour parcourir le mur ›</div>
+    <div class="bar" id="bar">
+      <button class="arrow" id="prev" aria-label="Mur précédent">‹</button>
+      <div class="t"><strong id="wallT"></strong><span id="wallN"></span></div>
+      <button class="arrow" id="next" aria-label="Mur suivant">›</button>
+    </div>
+  </div>
+</section>
+
+<section class="end">
+  <div>
+    <h2>Chaque pièce est vérifiée<br>avant d'arriver sur le mur</h2>
+    <p>Retrouvez toute la collection, les sacs, la petite maroquinerie et les accessoires, sur la boutique en ligne.</p>
+    <a class="btn btn-gold" href="https://www.lestresorsdedjen.com/" target="_blank" rel="noopener">Voir toute la collection</a>
+  </div>
+</section>
+<p class="foot">Aperçu réalisé par Immerweb pour Les Trésors de Djen · photos et prix issus de lestresorsdedjen.com</p>
+</main>
+
+<div class="veil" id="veil"></div>
+<aside class="sheet" id="prod" aria-label="Fiche du sac" aria-hidden="true">
+  <button class="x" data-close aria-label="Fermer">×</button>
+  <div class="gal"><img id="pImg" alt=""></div>
+  <div class="thumbs" id="pThumbs"></div>
+  <div class="info">
+    <div class="brand" id="pBrand"></div>
+    <h2 id="pName"></h2>
+    <div class="pr" id="pPrice"></div>
+    <div class="auth">✓ Authenticité garantie · pièce unique</div>
+    <button class="btn btn-gold" id="pAdd">Ajouter au panier</button>
+    <a class="btn btn-line" id="pLink" target="_blank" rel="noopener">Voir la fiche complète</a>
+  </div>
+</aside>
+<aside class="sheet cart" id="cart" aria-label="Panier" aria-hidden="true">
+  <button class="x" data-close aria-label="Fermer">×</button>
+  <h2>Votre panier</h2>
+  <ul id="cList"></ul>
+  <p class="empty" id="cEmpty">Votre panier est vide. Touchez un sac sur le mur pour l'ajouter.</p>
+  <div class="tot" id="cTot"></div>
+  <div class="go" id="cGo"></div>
+</aside>
+
+<script src="data.js"></script>
+<script>
+(()=>{
+const FRAMES=121, FW=1280, FH=720;      // film
+const WW=1360, WH=768;                          // repère du mur
+const COLS=[[166,376],[440,648],[712,922],[987,1202]], ROWS=[[55,175],[229,355],[405,530]];
+const $=s=>document.querySelector(s);
+const scene=$('#scene'), cv=$('#cv'), ctx=cv.getContext('2d'), wallimg=$('#wallimg');
+const film=$('#film'), intro=$('#intro'), bar=$('#bar'), tap=$('#tap');
+const euro=n=>n.toLocaleString('fr-FR')+' €';
+const split=n=>{const w=n.split(' ');let b=[];while(w.length&&w[0]===w[0].toUpperCase()&&/[A-ZÉ]/.test(w[0]))b.push(w.shift());return [b.join(' ')||'',w.join(' ')||n]};
+
+// ---- images du film
+const imgs=new Array(FRAMES); let loaded=0;
+function load(i){if(imgs[i])return;const im=new Image();im.decoding='async';im.src='film/f_'+String(i+1).padStart(4,'0')+'.jpg';im.onload=()=>{loaded++;if(i===cur)draw(i)};imgs[i]=im}
+for(let i=0;i<FRAMES;i+=8)load(i);
+setTimeout(()=>{for(let i=0;i<FRAMES;i++)load(i)},300);
+cv.width=FW;cv.height=FH;
+let cur=-1;
+function draw(i){let k=i;while(k>=0&&!(imgs[k]&&imgs[k].complete&&imgs[k].naturalWidth))k--;if(k<0)return;
+  // cover du film dans le repère du mur
+  const s=Math.max(WW/FW,WH/FH);ctx.drawImage(imgs[k],0,0,FW,FH);}
+function frameAt(i){i=Math.max(0,Math.min(FRAMES-1,i|0));if(i!==cur){cur=i;draw(i)}}
+
+// ---- niches
+const nichesEl=$('#niches');const niches=[];
+ROWS.forEach(r=>COLS.forEach(c=>{const d=document.createElement('button');d.className='niche';
+  d.style.cssText=`left:${c[0]/WW*100}%;top:${r[0]/WH*100}%;width:${(c[1]-c[0])/WW*100}%;height:${(r[1]-r[0])/WH*100}%`;
+  d.innerHTML='<img alt=""><span class="price-tag"></span>';nichesEl.appendChild(d);niches.push(d)}));
+let wall=0, lit=false;
+function fill(w){WALLS[w].items.forEach((it,i)=>{const n=niches[i];if(!n)return;const im=n.querySelector('img');im.src='sacs/'+it.id+'.webp';
+  const [b,m]=split(it.n);im.alt=it.n;n.setAttribute('aria-label',it.n+', '+euro(it.p));n.querySelector('.price-tag').textContent=euro(it.p);n.onclick=()=>openProd(it)});
+  $('#wallT').textContent=WALLS[w].t;$('#wallN').textContent='Mur '+(w+1)+' sur '+WALLS.length+' · '+WALLS[w].items.length+' pièces';}
+function light(on){niches.forEach((n,i)=>{clearTimeout(n._t);n._t=setTimeout(()=>n.classList.toggle('on',on),on?120+i*90:i*25)})}
+fill(0);
+function go(d){wall=(wall+d+WALLS.length)%WALLS.length;light(false);setTimeout(()=>{fill(wall);light(true)},450)}
+$('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
+document.addEventListener('keydown',e=>{if(!lit)return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);if(e.key==='Escape')closeAll()});
+// glisser du doigt : sur téléphone on parcourt le mur, sinon on change de mur
+let tx=null,pan=0,panStart=0,maxPan=0;
+$('#stage').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;panStart=pan},{passive:true});
+$('#stage').addEventListener('touchmove',e=>{if(tx==null||!lit||maxPan<=0)return;pan=clamp(panStart+(e.touches[0].clientX-tx),-maxPan,maxPan);update()},{passive:true});
+$('#stage').addEventListener('touchend',e=>{if(tx==null||!lit)return;const dx=e.changedTouches[0].clientX-tx;if(maxPan<=0&&Math.abs(dx)>60)go(dx<0?1:-1);tx=null},{passive:true});
+
+// ---- mise en page + défilement
+const swipeHint=$('#swipe');let swiped=false;$('#stage').addEventListener('touchmove',()=>{if(lit&&!swiped){swiped=true;swipeHint.classList.remove('show')}},{passive:true});
+const lerp=(a,b,t)=>a+(b-a)*t, clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
+let vw,vh;
+function layout(){vw=innerWidth;vh=document.getElementById('stage').clientHeight;scene.style.width=WW+'px';scene.style.height=WH+'px';update()}
+function update(){
+  const r=film.getBoundingClientRect();const total=film.offsetHeight-vh;const p=clamp(-r.top/total,0,1);
+  const fp=clamp(p/.72,0,1);frameAt(fp*(FRAMES-1));
+  const cover=Math.max(vw/WW,vh/WH);
+  const portrait=vw/vh<1.1;
+  const fit=portrait?(vh*.6)/WH:Math.min(vw/WW,(vh-150)/WH);   // téléphone : mur grand, on le fait glisser
+  const z=ease(clamp((p-.72)/.12,0,1));
+  const s=lerp(cover,Math.min(cover,fit),z);
+  maxPan=Math.max(0,(WW*s-vw)/2+8);pan=clamp(pan,-maxPan,maxPan);
+  scene.style.transform=`translate(-50%,-50%) translate(${pan*z}px,${-z*30}px) scale(${s})`;
+  swipeHint.classList.toggle('show',lit&&maxPan>0&&!swiped);
+  wallimg.style.opacity=p>.7?1:0;
+  intro.style.opacity=clamp(1-p/.06,0,1);
+  const on=p>.8;if(on!==lit){lit=on;light(on);bar.classList.toggle('show',on);tap.classList.toggle('show',on)}
+}
+addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});
+addEventListener('resize',layout);layout();
+
+// ---- fiche + panier
+const veil=$('#veil'),prod=$('#prod'),cartEl=$('#cart');let curItem=null;
+function show(el){closeAll(true);el.classList.add('show');el.setAttribute('aria-hidden','false');veil.classList.add('show');el.querySelector('.x').focus()}
+function closeAll(keep){[prod,cartEl].forEach(e=>{e.classList.remove('show');e.setAttribute('aria-hidden','true')});if(!keep)veil.classList.remove('show')}
+veil.onclick=()=>closeAll();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeAll());
+function openProd(it){curItem=it;const [b,m]=split(it.n);$('#pBrand').textContent=b;$('#pName').textContent=m.charAt(0).toUpperCase()+m.slice(1);$('#pPrice').textContent=euro(it.p);
+  $('#pImg').src=it.g[0];$('#pImg').alt=it.n;$('#pLink').href=it.u;const th=$('#pThumbs');th.innerHTML='';
+  it.g.forEach((g,i)=>{const bt=document.createElement('button');bt.innerHTML='<img alt="" loading="lazy">';bt.firstChild.src=g;if(!i)bt.className='on';bt.onclick=()=>{$('#pImg').src=g;th.querySelectorAll('button').forEach(x=>x.classList.remove('on'));bt.classList.add('on')};th.appendChild(bt)});
+  syncAdd();show(prod)}
+let cart=[];try{cart=JSON.parse(localStorage.getItem('ltdd-cart')||'[]')}catch(e){}
+const all={};WALLS.forEach(w=>w.items.forEach(i=>all[i.id]=i));cart=cart.filter(id=>all[id]);
+function save(){try{localStorage.setItem('ltdd-cart',JSON.stringify(cart))}catch(e){}}
+function syncAdd(){const inC=curItem&&cart.includes(curItem.id);$('#pAdd').textContent=inC?'Dans votre panier ✓  ·  Voir mon panier':'Ajouter au panier'}
+$('#pAdd').onclick=()=>{if(cart.includes(curItem.id)){renderCart();show(cartEl);return}cart.push(curItem.id);save();renderCart();const b=$('#cartBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');syncAdd()};
+function renderCart(){$('#cartN').textContent=cart.length;const ul=$('#cList');ul.innerHTML='';let t=0;
+  cart.forEach(id=>{const it=all[id];t+=it.p;const li=document.createElement('li');li.innerHTML='<img alt=""><div><span></span><small></small></div><button aria-label="Retirer">×</button>';
+    li.querySelector('img').src='sacs/'+id+'.webp';li.querySelector('span').textContent=it.n;li.querySelector('small').textContent=euro(it.p);
+    li.querySelector('button').onclick=()=>{cart=cart.filter(x=>x!==id);save();renderCart();syncAdd()};ul.appendChild(li)});
+  $('#cEmpty').style.display=cart.length?'none':'block';$('#cTot').innerHTML=cart.length?'<span>Total</span><strong>'+euro(t)+'</strong>':'';
+  const g=$('#cGo');g.innerHTML='';if(cart.length){const a=document.createElement('a');a.className='btn btn-gold';a.target='_blank';a.rel='noopener';
+    a.href='https://www.lestresorsdedjen.com/?add-to-cart='+cart[0];a.textContent='Commander';g.appendChild(a);
+    const c=document.createElement('button');c.className='btn btn-line';c.textContent='Continuer la visite';c.onclick=()=>closeAll();g.appendChild(c)}}
+$('#cartBtn').onclick=()=>{renderCart();show(cartEl)};renderCart();
+})();
+</script>
+</body>
+</html>
