@@ -3,31 +3,61 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Les Trésors de Djen · Le showroom</title>
-<meta name="description" content="Entrez dans le showroom des Trésors de Djen : sacs de luxe de seconde main, authenticité garantie.">
+<title>Les Trésors de Djen · Sacs de luxe de seconde main authentifiés</title>
+<meta name="description" content="Sacs et petite maroquinerie de luxe de seconde main : Chanel, Louis Vuitton, Dior, Gucci, Hermès. Chaque sac est livré avec son certificat Entrupy. Paiement en 4 fois avec PayPal.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#14110d">
+<meta property="og:title" content="Les Trésors de Djen · Le showroom">
+<meta property="og:description" content="Entrez dans le showroom : sacs de luxe de seconde main, authenticité garantie.">
+<meta property="og:image" content="https://immerweb.com/apercu/les-tresors-de-djen/poster.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" href="film/f_0001.jpg" as="image">
 <style>
-:root{--ink:#14110d;--cream:#f4ede3;--sand:#d9c7ad;--brass:#b8925a;--muted:#a89a87;--line:rgba(244,237,227,.14)}
+:root{--ink:#14110d;--ink2:#1d1914;--cream:#f6f0e7;--paper:#fbf8f3;--sand:#d9c7ad;--brass:#b8925a;--brass2:#cda56c;--muted:#9c8f7d;--text:#2a241d;--soft:#6f6455;--line:rgba(244,237,227,.14);--lineD:rgba(42,36,29,.12);--wrap:min(1240px,calc(100vw - 32px))}
 *{box-sizing:border-box;margin:0;padding:0}
-html,body{background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-a{color:inherit}
-.top{position:fixed;inset:0 0 auto 0;z-index:30;display:flex;align-items:center;justify-content:space-between;padding:18px clamp(16px,3vw,36px);pointer-events:none}
-.top>*{pointer-events:auto}
-.logo{height:34px;filter:invert(1);opacity:.95}
-.cartbtn{display:flex;align-items:center;gap:10px;padding:10px 16px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.55);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);font-size:14px;transition:background .2s,transform .15s}
-.cartbtn:hover{background:rgba(20,17,13,.8)}
-.cartbtn:active{transform:scale(.97)}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--cream);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;font-size:16px}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{width:var(--wrap);margin:0 auto}
+.serif{font-family:"Cormorant Garamond",serif;font-weight:500}
+.eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+h2.big{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(36px,5vw,64px);line-height:1.02;letter-spacing:-.01em}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;transition:transform .15s,background .2s,color .2s,border-color .2s;white-space:nowrap}
+.btn:active{transform:scale(.97)}
+.btn-gold{background:var(--brass);color:var(--ink)}
+.btn-gold:hover{background:var(--brass2);transform:translateY(-1px)}
+.btn-line{border:1px solid currentColor;opacity:.9}
+.btn-line:hover{opacity:1;background:rgba(127,110,90,.08)}
+.btn-dark{background:var(--ink);color:var(--cream)}
+.btn-dark:hover{background:#2b241c}
+.btn .ar{transition:transform .2s}
+.btn:hover .ar{transform:translateX(3px)}
+
+/* ---------- haut de page */
+.strip{position:fixed;top:0;left:0;right:0;z-index:31;height:34px;display:flex;align-items:center;justify-content:center;gap:18px;background:var(--brass);color:var(--ink);font-size:12.5px;font-weight:500;letter-spacing:.02em;overflow:hidden;white-space:nowrap}
+.strip b{font-weight:600}
+.top{position:fixed;top:34px;left:0;right:0;z-index:30;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+.top.solid{background:rgba(20,17,13,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:20px}
+.logo img{height:34px;filter:invert(1)}
+.menu{display:flex;gap:26px;font-size:14px}
+.menu a{position:relative;opacity:.86;transition:opacity .2s}
+.menu a::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:1px;background:var(--brass);transform:scaleX(0);transform-origin:left;transition:transform .25s}
+.menu a:hover{opacity:1}.menu a:hover::after{transform:none}
+.cartbtn{display:flex;align-items:center;gap:10px;height:42px;padding:0 16px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.5);font-size:14px;transition:background .2s,transform .15s}
+.cartbtn:hover{background:rgba(60,50,38,.7)}
 .cartbtn b{display:inline-grid;place-items:center;min-width:22px;height:22px;border-radius:11px;background:var(--brass);color:var(--ink);font-size:12px;font-weight:600}
 .cartbtn.bump{animation:bump .5s}
 @keyframes bump{40%{transform:scale(1.12)}}
 
+/* ---------- showroom */
 #film{height:520vh;position:relative}
-.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0c0a08}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#0c0a08;touch-action:pan-y}
 .scene{position:absolute;left:50%;top:50%;transform-origin:50% 50%;will-change:transform}
 .scene canvas,.scene .wallimg{position:absolute;inset:0;width:100%;height:100%;display:block}
 .wallimg{object-fit:cover;opacity:0;transition:opacity .5s}
@@ -36,88 +66,276 @@ a{color:inherit}
 .niche.on img{opacity:1;transform:none}
 .niche::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 55% at 50% 0%,rgba(255,214,150,.22),transparent 70%);opacity:0;transition:opacity .7s;pointer-events:none}
 .niche.on::before{opacity:1}
-.niche:hover img,.niche:focus-visible img{transform:translateY(-3px) scale(1.04);filter:drop-shadow(0 12px 10px rgba(0,0,0,.6)) brightness(1.06)}
+.niche:hover img,.niche:focus-visible img{transform:translateY(-3px) scale(1.05);filter:drop-shadow(0 12px 10px rgba(0,0,0,.6)) brightness(1.07)}
 .niche:focus-visible{box-shadow:inset 0 0 0 2px var(--brass)}
-.price-tag{position:absolute;left:50%;bottom:-2px;transform:translate(-50%,100%);font-size:clamp(9px,.9vw,13px);letter-spacing:.06em;color:var(--sand);white-space:nowrap;opacity:0;transition:opacity .3s}
+.price-tag{position:absolute;left:50%;bottom:-2px;transform:translate(-50%,100%);font-size:13px;letter-spacing:.04em;color:var(--sand);white-space:nowrap;opacity:0;transition:opacity .3s}
 .niche.on:hover .price-tag,.niche.on:focus-visible .price-tag{opacity:1}
-
-.intro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:0 16px;pointer-events:none;transition:opacity .4s;background:radial-gradient(48% 36% at 50% 50%,rgba(12,10,8,.62),transparent 75%)}
-.intro h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(38px,6.4vw,92px);line-height:1;letter-spacing:-.01em;text-shadow:0 2px 30px rgba(0,0,0,.6)}
-.intro p{margin-top:14px;font-size:clamp(14px,1.3vw,18px);color:var(--cream);opacity:.9;text-shadow:0 1px 12px rgba(0,0,0,.7)}
-.hint{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);font-size:12px;letter-spacing:.18em;text-transform:uppercase;opacity:.85;display:flex;flex-direction:column;align-items:center;gap:10px}
-.hint i{width:1px;height:36px;background:linear-gradient(var(--cream),transparent);animation:drop 1.8s infinite}
+.intro{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:0 16px;transition:opacity .4s;background:radial-gradient(55% 42% at 50% 52%,rgba(12,10,8,.68),transparent 78%)}
+.intro .in{max-width:900px}
+.intro .eyebrow{color:var(--sand)}
+.intro h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(42px,6.6vw,96px);line-height:.98;letter-spacing:-.01em;margin:14px 0 16px;text-shadow:0 2px 30px rgba(0,0,0,.6)}
+.intro p{font-size:clamp(15px,1.4vw,19px);opacity:.92;text-shadow:0 1px 12px rgba(0,0,0,.8)}
+.intro .ctas{display:flex;gap:12px;justify-content:center;margin-top:28px;flex-wrap:wrap}
+.intro .btn-line{color:var(--cream);background:rgba(20,17,13,.35)}
+.hint{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);font-size:11px;letter-spacing:.2em;text-transform:uppercase;opacity:.8;display:flex;flex-direction:column;align-items:center;gap:10px;pointer-events:none}
+.hint i{width:1px;height:34px;background:linear-gradient(var(--cream),transparent);animation:drop 1.8s infinite}
 @keyframes drop{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-.bar{position:absolute;left:50%;bottom:clamp(14px,3vh,30px);transform:translate(-50%,20px);display:flex;align-items:center;gap:8px;padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.7);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .4s,transform .4s;max-width:calc(100vw - 32px)}
+.bar{position:absolute;left:50%;bottom:clamp(14px,3vh,28px);transform:translate(-50%,20px);display:flex;align-items:center;gap:6px;padding:6px;border:1px solid var(--line);border-radius:999px;background:rgba(20,17,13,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);opacity:0;pointer-events:none;transition:opacity .4s,transform .4s;max-width:calc(100vw - 32px)}
 .bar.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
-.bar .arrow{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;font-size:18px;transition:background .2s}
+.bar .arrow{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:20px;transition:background .2s}
 .bar .arrow:hover{background:rgba(244,237,227,.1)}
-.bar .arrow:active{transform:scale(.94)}
 .bar .t{min-width:0;padding:0 8px;text-align:center}
 .bar .t strong{display:block;font-family:"Cormorant Garamond",serif;font-size:20px;font-weight:600;line-height:1.1;white-space:nowrap}
-.bar .t span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase}
-.tap{position:absolute;left:50%;top:clamp(70px,11vh,110px);transform:translateX(-50%);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;text-shadow:0 1px 10px rgba(0,0,0,.8)}
+.bar .t span{font-size:11px;color:var(--muted);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.bar .all{height:40px;padding:0 16px;border-radius:999px;background:var(--brass);color:var(--ink);font-weight:600;font-size:13px;display:flex;align-items:center;white-space:nowrap}
+.bar .all:hover{background:var(--brass2)}
+.tap{position:absolute;left:50%;top:128px;transform:translateX(-50%);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;text-shadow:0 1px 10px rgba(0,0,0,.8);pointer-events:none}
 .tap.show{opacity:1}
-.swipe{position:absolute;left:50%;bottom:calc(clamp(14px,3vh,30px) + 74px);transform:translateX(-50%);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;pointer-events:none;animation:nudge 2.4s ease-in-out infinite}
+.swipe{position:absolute;left:50%;bottom:calc(clamp(14px,3vh,28px) + 64px);transform:translateX(-50%);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--sand);opacity:0;transition:opacity .5s;white-space:nowrap;pointer-events:none;animation:nudge 2.4s ease-in-out infinite}
 .swipe.show{opacity:1}
 @keyframes nudge{50%{transform:translateX(calc(-50% + 8px))}}
-.stage{touch-action:pan-y}
-.bar .t span{white-space:nowrap}
 
-.veil{position:fixed;inset:0;z-index:40;background:rgba(8,7,5,.55);opacity:0;pointer-events:none;transition:opacity .3s}
+/* ---------- garanties */
+.trust{background:var(--ink2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.trust div{padding:30px 22px;display:flex;gap:14px;align-items:flex-start;border-right:1px solid var(--line)}
+.trust div:last-child{border-right:0}
+.trust svg{flex:none;width:30px;height:30px;color:var(--brass)}
+.trust strong{display:block;font-size:15px;font-weight:600;margin-bottom:4px}
+.trust span{font-size:14px;color:var(--muted);line-height:1.45}
+
+/* ---------- sections claires */
+.light{background:var(--paper);color:var(--text)}
+.sec{padding:clamp(72px,10vw,130px) 0}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
+.head p{max-width:44ch;color:var(--soft);line-height:1.55;margin-top:14px}
+
+/* rail nouveautés */
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(220px,24vw,300px);gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.railnav{display:flex;gap:8px}
+.railnav button{width:46px;height:46px;border-radius:50%;border:1px solid var(--lineD);font-size:20px;transition:background .2s}
+.railnav button:hover{background:#efe7da}
+
+/* cartes produit */
+.card{scroll-snap-align:start;display:flex;flex-direction:column;gap:10px;cursor:pointer;text-align:left;transition:transform .25s}
+.card:hover{transform:translateY(-2px)}
+.card .ph{position:relative;aspect-ratio:1;border-radius:4px;overflow:hidden;background:#efe9e1}
+.card .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .6s}
+.card .ph img.b{opacity:0}
+.card:hover .ph img.a{transform:scale(1.03)}
+.card:hover .ph img.b{opacity:1;transform:scale(1.03)}
+.card .badge{position:absolute;left:10px;top:10px;padding:5px 9px;border-radius:999px;background:rgba(251,248,243,.92);font-size:11.5px;font-weight:600;color:var(--text)}
+.card .badge.promo{background:#7d2b2b;color:#fff;left:auto;right:10px}
+.card .quick{position:absolute;left:10px;right:10px;bottom:10px;height:42px;border-radius:999px;background:var(--ink);color:var(--cream);font-size:13.5px;font-weight:600;opacity:0;transform:translateY(8px);transition:opacity .25s,transform .25s}
+.card:hover .quick,.card:focus-within .quick{opacity:1;transform:none}
+.card .quick:hover{background:#2b241c}
+.card .br{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--brass)}
+.card .nm{font-size:15px;line-height:1.35;color:var(--text);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:2.7em}
+.card .pr{font-size:15px;font-weight:600;color:var(--text)}
+.card .pr s{font-weight:400;color:var(--soft);margin-left:6px}
+
+/* catalogue */
+.filters{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:28px}
+.chip{height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--lineD);font-size:14px;color:var(--text);transition:background .2s,color .2s,border-color .2s}
+.chip:hover{border-color:var(--text)}
+.chip.on{background:var(--ink);color:var(--cream);border-color:var(--ink)}
+.filters select{height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--lineD);background:var(--paper);color:var(--text);font-size:14px}
+.filters .count{margin-left:auto;font-size:14px;color:var(--soft)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:34px 20px}
+.more{display:flex;justify-content:center;margin-top:44px}
+.more .btn{color:var(--text)}
+
+/* authenticité */
+.auth{background:var(--ink);color:var(--cream)}
+.auth .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(36px,6vw,90px);align-items:center}
+.auth .pics{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.auth .pics img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:4px;transition:transform .6s}
+.auth .pics div{overflow:hidden;border-radius:4px}
+.auth .pics div:hover img{transform:scale(1.03)}
+.auth .pics div:nth-child(2){margin-top:60px}
+.auth p.lead{color:var(--sand);line-height:1.6;margin:20px 0 26px;max-width:48ch}
+.auth ul{list-style:none;display:grid;gap:16px;margin-bottom:32px}
+.auth li{display:flex;gap:14px;line-height:1.5;color:#e9e0d2}
+.auth li b{flex:none;width:28px;height:28px;border-radius:50%;border:1px solid var(--brass);color:var(--brass);display:grid;place-items:center;font-size:13px}
+
+/* djen */
+.djen .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(36px,6vw,90px);align-items:center}
+.djen .art{background:#efe7da;border-radius:4px;display:grid;place-items:center;aspect-ratio:4/5;overflow:hidden}
+.djen .art img{height:88%;width:auto;transition:transform .6s}
+.djen .art:hover img{transform:scale(1.03)}
+.djen blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,3vw,38px);line-height:1.2;margin:18px 0 22px;color:var(--text)}
+.djen p{color:var(--soft);line-height:1.65;max-width:56ch;margin-bottom:14px}
+.djen .stats{display:flex;gap:42px;margin-top:28px;flex-wrap:wrap}
+.djen .stats strong{display:block;font-family:"Cormorant Garamond",serif;font-size:44px;font-weight:500;color:var(--text);line-height:1}
+.djen .stats span{font-size:13px;color:var(--soft)}
+
+/* avis */
+.reviews{background:#efe7da;color:var(--text)}
+.rv{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.rv article{background:var(--paper);border-radius:4px;padding:28px;display:flex;flex-direction:column;gap:16px;transition:transform .25s,box-shadow .25s}
+.rv article:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(42,36,29,.08)}
+.rv .stars{color:var(--brass);letter-spacing:3px}
+.rv p{line-height:1.6;color:#4a4036;flex:1}
+.rv footer{display:flex;align-items:center;gap:10px;font-size:14px;font-weight:600}
+.rv footer img{width:18px;height:18px}
+.rv footer span{font-weight:400;color:var(--soft)}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.svc article{border:1px solid var(--lineD);border-radius:4px;padding:32px;display:flex;flex-direction:column;gap:14px;transition:transform .25s,border-color .25s;background:var(--paper)}
+.svc article:hover{transform:translateY(-2px);border-color:var(--brass)}
+.svc h3{font-family:"Cormorant Garamond",serif;font-size:30px;font-weight:500;line-height:1.1}
+.svc p{color:var(--soft);line-height:1.6;flex:1}
+.svc .px{font-size:14px;color:var(--text)}
+.svc .px b{font-size:20px;font-family:"Cormorant Garamond",serif}
+.svc .btn{align-self:flex-start;color:var(--text)}
+
+/* fin + pied */
+.close{position:relative;min-height:80vh;display:grid;place-items:center;text-align:center;overflow:hidden}
+.close img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.42}
+.close .in{position:relative;padding:80px 16px}
+.close h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(40px,6vw,84px);line-height:1}
+.close p{margin:18px auto 30px;color:var(--sand);max-width:44ch;line-height:1.55}
+.foot{background:var(--ink);border-top:1px solid var(--line)}
+.foot .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:30px;padding:56px 0 34px}
+.foot h4{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin-bottom:14px;font-weight:500}
+.foot a,.foot p{display:block;font-size:14px;color:var(--muted);line-height:2}
+.foot a:hover{color:var(--cream)}
+.foot .logo img{height:42px;margin-bottom:14px}
+.legal{width:var(--wrap);margin:0 auto;padding:18px 0 30px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}
+
+/* ---------- fenêtres */
+.veil{position:fixed;inset:0;z-index:40;background:rgba(8,7,5,.6);opacity:0;pointer-events:none;transition:opacity .3s}
 .veil.show{opacity:1;pointer-events:auto}
-.sheet{position:fixed;z-index:50;top:0;right:0;height:100%;width:min(460px,100vw);background:#1b1712;border-left:1px solid var(--line);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow:auto}
+.sheet{position:fixed;z-index:50;top:0;right:0;height:100%;width:min(480px,100vw);background:var(--paper);color:var(--text);transform:translateX(100%);transition:transform .45s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;overflow:auto;overscroll-behavior:contain}
 .sheet.show{transform:none}
-.sheet .x{position:absolute;top:14px;right:14px;width:40px;height:40px;border-radius:50%;background:rgba(20,17,13,.6);font-size:22px;z-index:2}
-.sheet .x:hover{background:rgba(20,17,13,.9)}
-.gal{aspect-ratio:1;background:#efe9e1;overflow:hidden;flex:none}
-.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
-.gal:hover img{transform:scale(1.03)}
-.thumbs{display:flex;gap:8px;padding:12px 20px 0;overflow-x:auto;flex:none}
-.thumbs button{flex:none;width:58px;height:58px;border-radius:6px;overflow:hidden;opacity:.55;border:1px solid transparent;transition:opacity .2s}
-.thumbs button.on,.thumbs button:hover{opacity:1;border-color:var(--brass)}
-.thumbs img{width:100%;height:100%;object-fit:cover;display:block}
-.info{padding:20px 24px 28px;display:flex;flex-direction:column;gap:14px}
-.brand{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--brass)}
-.info h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:30px;line-height:1.1}
-.info .pr{font-size:22px;font-weight:500}
-.info .auth{font-size:14px;color:var(--muted);display:flex;align-items:center;gap:8px}
-.btn{display:flex;align-items:center;justify-content:center;gap:8px;height:52px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;transition:transform .15s,background .2s,color .2s}
-.btn:active{transform:scale(.98)}
-.btn-gold{background:var(--brass);color:var(--ink)}
-.btn-gold:hover{background:#cda56c}
-.btn-line{border:1px solid var(--line)}
-.btn-line:hover{background:rgba(244,237,227,.06)}
-.cart h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:32px;padding:26px 24px 8px}
-.cart ul{list-style:none;padding:0 24px}
-.cart li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
-.cart li img{width:64px;height:64px;object-fit:contain;background:#2a241c;border-radius:6px}
-.cart li div{flex:1;min-width:0;font-size:14px;line-height:1.35}
-.cart li small{display:block;color:var(--muted)}
-.cart li button{font-size:20px;color:var(--muted);width:32px;height:32px}
-.cart li button:hover{color:var(--cream)}
-.cart .tot{display:flex;justify-content:space-between;padding:18px 24px;font-size:18px}
-.cart .go{padding:0 24px 28px;display:flex;flex-direction:column;gap:10px}
-.cart .empty{padding:8px 24px 24px;color:var(--muted)}
+.sheet{overflow-x:hidden}
+.pdp .in>*,.pdp .gal,.pdp .info{min-width:0}
+.form input,.form textarea,.co input,.co select{width:100%;max-width:100%;min-width:0}
+.form label,.co label{min-width:0}
+.sheet .x{position:sticky;top:12px;margin:12px 12px -52px auto;width:40px;height:40px;border-radius:50%;background:rgba(251,248,243,.92);font-size:22px;z-index:3;flex:none;box-shadow:0 2px 10px rgba(0,0,0,.1)}
+.sheet .x:hover{background:#fff}
+/* fiche produit (grande) */
+.pdp{width:min(1080px,100vw)}
+.pdp .in{display:grid;grid-template-columns:1.1fr 1fr;min-height:100%}
+.pdp .gal{position:relative;background:#efe9e1}
+.pdp .main{position:sticky;top:0;aspect-ratio:1;overflow:hidden}
+.pdp .main img{width:100%;height:100%;object-fit:cover;cursor:zoom-in;transition:transform .4s}
+.pdp .main img.zoom{transform:scale(1.8);cursor:zoom-out}
+.pdp .nav{position:absolute;top:50%;width:44px;height:44px;border-radius:50%;background:rgba(251,248,243,.9);font-size:20px;transform:translateY(-50%);transition:background .2s}
+.pdp .nav:hover{background:#fff}
+.pdp .nav.p{left:12px}.pdp .nav.n{right:12px}
+.pdp .thumbs{display:flex;gap:8px;padding:12px;overflow-x:auto;background:var(--paper)}
+.pdp .thumbs button{flex:none;width:64px;height:64px;border-radius:4px;overflow:hidden;opacity:.55;border:1px solid transparent;transition:opacity .2s}
+.pdp .thumbs button.on,.pdp .thumbs button:hover{opacity:1;border-color:var(--brass)}
+.pdp .thumbs img{width:100%;height:100%;object-fit:cover}
+.pdp .info{padding:56px 36px 40px;display:flex;flex-direction:column;gap:16px}
+.pdp h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;line-height:1.08}
+.pdp .pr{font-size:24px;font-weight:600}
+.pdp .pr s{font-size:17px;font-weight:400;color:var(--soft);margin-left:8px}
+.pdp .x4{font-size:14px;color:var(--soft)}
+.pdp .x4 b{color:var(--text)}
+.pdp .facts{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pdp .facts div{border:1px solid var(--lineD);border-radius:4px;padding:12px 14px}
+.pdp .facts span{display:block;font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:4px}
+.pdp .facts b{font-size:15px;font-weight:600}
+.pdp .ok{display:grid;gap:9px;font-size:14px;color:#4a4036}
+.pdp .ok div{display:flex;gap:10px}
+.pdp .ok i{color:var(--brass);font-style:normal}
+.pdp details{border-top:1px solid var(--lineD);padding-top:14px}
+.pdp summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between}
+.pdp summary::after{content:"+";font-size:20px;color:var(--soft)}
+.pdp details[open] summary::after{content:"–"}
+.pdp .desc{white-space:pre-line;color:#4a4036;line-height:1.65;font-size:14.5px;margin-top:12px}
+.pdp .btn{width:100%}
+.pdp .rel{padding:0 36px 40px;grid-column:1/-1}
+.pdp .rel h3{font-family:"Cormorant Garamond",serif;font-size:28px;font-weight:500;margin:10px 0 18px}
+.pdp .rel .grid{grid-template-columns:repeat(4,1fr);gap:16px}
+/* panier + commande */
+.cart h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:34px;padding:30px 26px 8px}
+.cart ul{list-style:none;padding:0 26px}
+.cart li{display:flex;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid var(--lineD)}
+.cart li img{width:72px;height:72px;object-fit:cover;border-radius:4px;background:#efe9e1}
+.cart li div{flex:1;min-width:0;font-size:14px;line-height:1.4}
+.cart li small{display:block;color:var(--soft);font-size:14px;margin-top:3px}
+.cart li button{font-size:13px;color:var(--soft);text-decoration:underline}
+.cart .rows{padding:16px 26px;display:grid;gap:8px;font-size:15px}
+.cart .rows div{display:flex;justify-content:space-between}
+.cart .rows .tt{font-size:19px;font-weight:600;padding-top:8px;border-top:1px solid var(--lineD)}
+.cart .go{padding:6px 26px 30px;display:grid;gap:10px}
+.cart .go .btn{width:100%}
+.cart .empty{padding:8px 26px 24px;color:var(--soft);line-height:1.6}
+.cart .reass{padding:0 26px 30px;font-size:13px;color:var(--soft);display:grid;gap:6px}
+.co{padding:0 26px 30px;display:grid;gap:14px}
+.co label{display:grid;gap:6px;font-size:13px;color:var(--soft)}
+.co input,.co select{height:48px;border:1px solid var(--lineD);border-radius:6px;padding:0 14px;background:#fff;color:var(--text);font-size:15px}
+.co input:focus,.co select:focus{outline:2px solid var(--brass);border-color:transparent}
+.co .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.co .pay{display:grid;gap:10px}
+.co .pay label{flex-direction:row;display:flex;align-items:center;gap:12px;border:1px solid var(--lineD);border-radius:6px;padding:14px;color:var(--text);font-size:15px;cursor:pointer}
+.co .pay label:has(input:checked){border-color:var(--brass);background:#fff}
+.co .pay input{height:auto}
+.co h3{font-size:15px;font-weight:600;color:var(--text);margin-top:8px}
+.done{padding:40px 26px;text-align:center;display:grid;gap:14px;justify-items:center}
+.done .ck{width:64px;height:64px;border-radius:50%;background:var(--brass);color:var(--ink);display:grid;place-items:center;font-size:30px}
+.done h2{padding:0}
+.done p{color:var(--soft);line-height:1.6}
+/* formulaires services */
+.form{padding:0 26px 30px;display:grid;gap:14px}
+.form p.lead{color:var(--soft);line-height:1.6}
+.form label{display:grid;gap:6px;font-size:13px;color:var(--soft)}
+.form input,.form textarea{border:1px solid var(--lineD);border-radius:6px;padding:12px 14px;background:#fff;color:var(--text);font-size:15px}
+.form textarea{min-height:110px;resize:vertical}
+.toast{position:fixed;left:50%;bottom:24px;z-index:60;transform:translate(-50%,30px);background:var(--ink);color:var(--cream);border:1px solid var(--line);padding:14px 20px;border-radius:999px;font-size:14px;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none;display:flex;gap:10px;align-items:center}
+.toast.show{opacity:1;transform:translate(-50%,0)}
 
-.end{min-height:70vh;display:grid;place-items:center;text-align:center;padding:80px 16px;background:var(--ink)}
-.end h2{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(32px,5vw,64px);line-height:1.05}
-.end p{margin:16px auto 28px;color:var(--muted);max-width:46ch}
-.end .btn{display:inline-flex;padding:0 28px}
-.foot{padding:20px 16px 30px;text-align:center;font-size:12px;color:var(--muted)}
-@media (max-width:640px){
-  .logo{height:26px}
-  .sheet{top:auto;bottom:0;height:88vh;width:100vw;border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;transform:translateY(100%)}
-  .gal{aspect-ratio:4/3}
-  .bar .t strong{font-size:17px}
+@media (max-width:1020px){
+  .menu{display:none}
+  .trust .wrap{grid-template-columns:1fr 1fr}
+  .trust div:nth-child(2){border-right:0}
+  .trust div:nth-child(-n+2){border-bottom:1px solid var(--line)}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .auth .wrap,.djen .wrap{grid-template-columns:1fr}
+  .rv,.svc{grid-template-columns:1fr}
+  .pdp .in{grid-template-columns:1fr}
+  .pdp .main{position:relative}
+  .pdp .rel .grid{grid-template-columns:repeat(2,1fr)}
+  .foot .wrap{grid-template-columns:1fr 1fr}
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media (max-width:640px){
+  .strip{font-size:11.5px;justify-content:flex-start;padding-left:16px}
+  .strip .hide{display:none}
+  .logo img{height:28px}
+  .top .wrap{height:58px}
+  .trust .wrap{grid-template-columns:1fr}
+  .trust div{padding:18px 4px;gap:14px;border-right:0!important;border-bottom:1px solid var(--line)}
+  .trust div:last-child{border-bottom:0}
+  .trust strong{font-size:14px}.trust span{font-size:13px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:26px 12px}
+  .card .quick{display:none}
+  .filters .count{margin-left:0;width:100%}
+  .sheet{width:100vw}
+  .pdp .info{padding:24px 20px 30px}
+  .pdp .rel{padding:0 20px 30px}
+  .auth .pics div:nth-child(2){margin-top:30px}
+  .bar .all{display:none}
+  .intro .ctas .btn{height:48px;padding:0 20px}
+  .tap{top:112px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="top">
-  <img class="logo" src="logo.webp" alt="Les Trésors de Djen">
-  <button class="cartbtn" id="cartBtn" aria-label="Ouvrir le panier">Panier <b id="cartN">0</b></button>
+<div class="strip" role="note"><span>🎄 <b>Christmas Drop</b> jusqu'au 24 décembre</span><span class="hide">·</span><span class="hide">Paiement en 4 fois avec PayPal</span><span class="hide">·</span><span class="hide">Livraison offerte en France, Espagne, Portugal, Italie et Belgique</span></div>
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="logo" href="#film" aria-label="Les Trésors de Djen, retour en haut"><img src="logo.webp" alt="Les Trésors de Djen"></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#film">Le showroom</a><a href="#collection" data-f="sac">Sacs</a><a href="#collection" data-f="acc">Petite maroquinerie</a><a href="#authenticite">Authenticité</a><a href="#djen">Qui suis-je</a><a href="#services">Vendre mon sac</a>
+    </nav>
+    <button class="cartbtn" id="cartBtn" aria-label="Ouvrir le panier">Panier <b id="cartN">0</b></button>
+  </div>
 </header>
 
 <main>
@@ -129,9 +347,11 @@ a{color:inherit}
       <div id="niches"></div>
     </div>
     <div class="intro" id="intro">
-      <div>
-        <h1>Entrez dans le showroom</h1>
-        <p>Le luxe en seconde main, authenticité garantie</p>
+      <div class="in">
+        <div class="eyebrow">Sacs de luxe de seconde main</div>
+        <h1>Chanel, Louis Vuitton, Dior,<br>authentifiés et livrés chez vous</h1>
+        <p>Chaque sac part avec son certificat d'authenticité Entrupy. Payez en 4 fois avec PayPal.</p>
+        <div class="ctas"><a class="btn btn-gold" href="#collection">Voir la collection <span class="ar">→</span></a><button class="btn btn-line" id="enter">Entrer dans le showroom</button></div>
       </div>
       <div class="hint">Faites défiler pour entrer<i></i></div>
     </div>
@@ -141,133 +361,312 @@ a{color:inherit}
       <button class="arrow" id="prev" aria-label="Mur précédent">‹</button>
       <div class="t"><strong id="wallT"></strong><span id="wallN"></span></div>
       <button class="arrow" id="next" aria-label="Mur suivant">›</button>
+      <a class="all" href="#collection">Toute la collection</a>
     </div>
   </div>
 </section>
 
-<section class="end">
-  <div>
-    <h2>Chaque pièce est vérifiée<br>avant d'arriver sur le mur</h2>
-    <p>Retrouvez toute la collection, les sacs, la petite maroquinerie et les accessoires, sur la boutique en ligne.</p>
-    <a class="btn btn-gold" href="https://www.lestresorsdedjen.com/" target="_blank" rel="noopener">Voir toute la collection</a>
+<section class="trust" aria-label="Nos garanties">
+  <div class="wrap">
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6l7-3z"/><path d="M8.5 12l2.4 2.4L15.8 9.5"/></svg><p><strong>Certificat Entrupy</strong><span>Offert avec chaque sac, garantie à hauteur de son prix</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 10h18M7 15h4"/></svg><p><strong>Paiement en 4 fois</strong><span>Avec PayPal, paiement sécurisé</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7z"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg><p><strong>Livraison offerte</strong><span>France, Espagne, Portugal, Italie, Belgique</span></p></div>
+    <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.4l-5.2 2.7 1-5.8L3.5 9.2l5.9-.9z"/></svg><p><strong>15 ans d'expertise</strong><span>Chaque pièce choisie à la main par Djeneba</span></p></div>
   </div>
 </section>
-<p class="foot">Aperçu réalisé par Immerweb pour Les Trésors de Djen · photos et prix issus de lestresorsdedjen.com</p>
+
+<section class="light sec" id="nouveautes" aria-labelledby="h-new">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">Les dernières arrivées</div><h2 class="big" id="h-new">Mes dernières trouvailles</h2></div>
+      <div class="railnav"><button id="rl" aria-label="Précédent">‹</button><button id="rr" aria-label="Suivant">›</button></div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </div>
+</section>
+
+<section class="light sec" id="collection" aria-labelledby="h-col" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div><div class="eyebrow">La boutique</div><h2 class="big" id="h-col">Toute la collection</h2><p>Chaque pièce est unique, en un seul exemplaire. Celle qui vous plaît, réservez-la vite.</p></div>
+    </div>
+    <div class="filters" role="toolbar" aria-label="Filtres">
+      <button class="chip on" data-k="all">Tout</button>
+      <button class="chip" data-k="sac">Sacs</button>
+      <button class="chip" data-k="acc">Petite maroquinerie et accessoires</button>
+      <select id="fBrand" aria-label="Maison"><option value="">Toutes les maisons</option></select>
+      <select id="fSort" aria-label="Trier"><option value="new">Nouveautés</option><option value="up">Prix croissant</option><option value="down">Prix décroissant</option></select>
+      <span class="count" id="count"></span>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more"><button class="btn btn-line" id="moreBtn">Voir plus de pièces</button></div>
+  </div>
+</section>
+
+<section class="auth sec" id="authenticite" aria-labelledby="h-auth">
+  <div class="wrap">
+    <div class="pics"><div><img id="ap1" alt="" loading="lazy"></div><div><img id="ap2" alt="" loading="lazy"></div></div>
+    <div>
+      <div class="eyebrow">Achetez authentique</div>
+      <h2 class="big" id="h-auth">Chaque sac arrive avec sa preuve d'authenticité</h2>
+      <p class="lead">Entrupy est la technologie d'authentification utilisée par les revendeurs de luxe : elle analyse le cuir et la toile au microscope et délivre un certificat unique, vérifiable sur son site.</p>
+      <ul>
+        <li><b>1</b><span>Un certificat Entrupy offert pour tout achat de sac.</span></li>
+        <li><b>2</b><span>Pour la petite maroquinerie, le certificat Entrupy en option à 25 €. Accessoires et bijoux : certificat LTDD.</span></li>
+        <li><b>3</b><span>Une garantie financière à hauteur de la valeur de l'article acheté.</span></li>
+      </ul>
+      <a class="btn btn-gold" href="#collection">Choisir mon sac <span class="ar">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="light sec djen" id="djen" aria-labelledby="h-djen">
+  <div class="wrap">
+    <div class="art"><img src="djen.webp" alt="Illustration de Djen, sacs Louis Vuitton à la main"></div>
+    <div>
+      <div class="eyebrow">Qui suis-je</div>
+      <h2 class="big" id="h-djen">Je m'appelle Djeneba</h2>
+      <blockquote>« Mon objectif : vous partager mes plus précieuses trouvailles. »</blockquote>
+      <p>Je vends de la maroquinerie de luxe depuis 15 ans. J'ai commencé à 19 ans, et j'ai une expertise pointue sur Chanel, Louis Vuitton et Gucci.</p>
+      <p>Je cherche chaque pièce moi-même, je la décris sans détour, état noté sur 10, et je réponds à toutes vos questions avant l'achat.</p>
+      <div class="stats"><div><strong>15 ans</strong><span>à dénicher des pièces</span></div><div><strong id="nStock">75</strong><span>pièces en ce moment</span></div><div><strong>5 pays</strong><span>livrés gratuitement</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="reviews sec" aria-labelledby="h-rv">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">Avis Google</div><h2 class="big" id="h-rv">Ses clients en parlent</h2></div></div>
+    <div class="rv" id="rv"></div>
+  </div>
+</section>
+
+<section class="light sec" id="services" aria-labelledby="h-svc">
+  <div class="wrap">
+    <div class="head"><div><div class="eyebrow">Mes services</div><h2 class="big" id="h-svc">Vendez, faites authentifier, trouvez la pièce rare</h2></div></div>
+    <div class="svc">
+      <article><div class="eyebrow">Vendre</div><h3>Je rachète votre sac</h3><p>Envoyez-moi les photos et la description de votre article, je vous recontacte avec une proposition.</p><button class="btn btn-line" data-form="vendre">Proposer mon article <span class="ar">→</span></button></article>
+      <article><div class="eyebrow">Personal shopping</div><h3>Je trouve la pièce que vous cherchez</h3><p>Dites-moi le modèle, je me mets en chasse. En région parisienne, on peut même se retrouver pour la remise en main propre.</p><button class="btn btn-line" data-form="shopping">Lancer ma recherche <span class="ar">→</span></button></article>
+      <article><div class="eyebrow">Authentification</div><h3>Faites authentifier votre sac</h3><p>Certificat Entrupy et certificat LTDD. Par envoi, frais d'envoi offerts, ou à domicile en Île-de-France.</p><div class="px">Par envoi <b>60 €</b> · À domicile <b>70 €</b></div><button class="btn btn-line" data-form="auth">Faire authentifier <span class="ar">→</span></button></article>
+    </div>
+  </div>
+</section>
+
+<section class="close">
+  <img id="closeImg" alt="" loading="lazy">
+  <div class="in">
+    <h2>Votre prochain sac<br>vous attend sur le mur</h2>
+    <p>Pièces uniques, certificat Entrupy, paiement en 4 fois. Le coup de cœur, c'est maintenant.</p>
+    <a class="btn btn-gold" href="#collection">Voir la collection <span class="ar">→</span></a>
+  </div>
+</section>
 </main>
 
+<footer class="foot">
+  <div class="wrap">
+    <div><a class="logo" href="#film"><img src="logo.webp" alt="Les Trésors de Djen"></a><p>Le luxe en seconde main, authenticité garantie.</p></div>
+    <div><h4>Acheter</h4><a href="#collection" data-f="sac">Les sacs</a><a href="#collection" data-f="acc">Petite maroquinerie</a><a href="#nouveautes">Nouveautés</a></div>
+    <div><h4>Services</h4><a href="#services" data-form="vendre">Vendre mon article</a><a href="#services" data-form="shopping">Personal shopping</a><a href="#services" data-form="auth">Authentification</a></div>
+    <div><h4>La maison</h4><a href="#djen">Qui suis-je</a><a href="#authenticite">Garantie authentique</a><a href="#film">Le showroom</a></div>
+  </div>
+  <p class="legal">© Les Trésors de Djen · Aperçu de site réalisé par Immerweb · photos, prix et avis repris de lestresorsdedjen.com</p>
+</footer>
+
 <div class="veil" id="veil"></div>
-<aside class="sheet" id="prod" aria-label="Fiche du sac" aria-hidden="true">
+<aside class="sheet pdp" id="prod" aria-label="Fiche produit" aria-hidden="true">
   <button class="x" data-close aria-label="Fermer">×</button>
-  <div class="gal"><img id="pImg" alt=""></div>
-  <div class="thumbs" id="pThumbs"></div>
-  <div class="info">
-    <div class="brand" id="pBrand"></div>
-    <h2 id="pName"></h2>
-    <div class="pr" id="pPrice"></div>
-    <div class="auth">✓ Authenticité garantie · pièce unique</div>
-    <button class="btn btn-gold" id="pAdd">Ajouter au panier</button>
-    <a class="btn btn-line" id="pLink" target="_blank" rel="noopener">Voir la fiche complète</a>
+  <div class="in">
+    <div class="gal"><div class="main"><img id="pImg" alt=""><button class="nav p" id="gp" aria-label="Photo précédente">‹</button><button class="nav n" id="gn" aria-label="Photo suivante">›</button></div><div class="thumbs" id="pThumbs"></div></div>
+    <div class="info">
+      <div class="eyebrow" id="pBrand"></div>
+      <h2 id="pName"></h2>
+      <div class="pr" id="pPrice"></div>
+      <div class="x4" id="p4"></div>
+      <div class="facts" id="pFacts"></div>
+      <button class="btn btn-dark" id="pAdd">Ajouter au panier</button>
+      <div class="ok"><div><i>✓</i><span id="pCert"></span></div><div><i>✓</i><span>Livraison offerte en France, Espagne, Portugal, Italie et Belgique</span></div><div><i>✓</i><span>Pièce unique, une seule disponible</span></div></div>
+      <details open><summary>La description de Djen</summary><div class="desc" id="pDesc"></div></details>
+    </div>
+    <div class="rel"><h3>Vous aimerez aussi</h3><div class="grid" id="pRel"></div></div>
   </div>
 </aside>
 <aside class="sheet cart" id="cart" aria-label="Panier" aria-hidden="true">
   <button class="x" data-close aria-label="Fermer">×</button>
-  <h2>Votre panier</h2>
-  <ul id="cList"></ul>
-  <p class="empty" id="cEmpty">Votre panier est vide. Touchez un sac sur le mur pour l'ajouter.</p>
-  <div class="tot" id="cTot"></div>
-  <div class="go" id="cGo"></div>
+  <div id="cartBody"></div>
 </aside>
+<aside class="sheet cart" id="svcForm" aria-label="Formulaire" aria-hidden="true">
+  <button class="x" data-close aria-label="Fermer">×</button>
+  <div id="formBody"></div>
+</aside>
+<div class="toast" id="toast" role="status"></div>
 
 <script src="data.js"></script>
+<script src="catalog.js"></script>
 <script>
 (()=>{
-const FRAMES=121, FW=1280, FH=720;      // film
-const WW=1360, WH=768;                          // repère du mur
-const COLS=[[166,376],[440,648],[712,922],[987,1202]], ROWS=[[55,175],[229,355],[405,530]];
-const $=s=>document.querySelector(s);
-const scene=$('#scene'), cv=$('#cv'), ctx=cv.getContext('2d'), wallimg=$('#wallimg');
-const film=$('#film'), intro=$('#intro'), bar=$('#bar'), tap=$('#tap');
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
 const euro=n=>n.toLocaleString('fr-FR')+' €';
-const split=n=>{const w=n.split(' ');let b=[];while(w.length&&w[0]===w[0].toUpperCase()&&/[A-ZÉ]/.test(w[0]))b.push(w.shift());return [b.join(' ')||'',w.join(' ')||n]};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const BRANDS=['LOUIS VUITTON','CHANEL','DIOR','GUCCI','HERMES','HERMÈS','CELINE','BALENCIAGA','FENDI','MOYNAT PARIS','MOYNAT','YSL','DELVAUX','MUI MUI','MIU MIU','BURBERRY','JACQUEMUS','GOYARD','MONCLER','PRADA','BOTTEGA VENETA','BABY DIOR'];
+const NICE={'LOUIS VUITTON':'Louis Vuitton','CHANEL':'Chanel','DIOR':'Dior','GUCCI':'Gucci','HERMES':'Hermès','HERMÈS':'Hermès','CELINE':'Celine','BALENCIAGA':'Balenciaga','FENDI':'Fendi','MOYNAT PARIS':'Moynat','MOYNAT':'Moynat','YSL':'Saint Laurent','DELVAUX':'Delvaux','MUI MUI':'Miu Miu','MIU MIU':'Miu Miu','BURBERRY':'Burberry','JACQUEMUS':'Jacquemus','GOYARD':'Goyard','MONCLER':'Moncler','PRADA':'Prada','BOTTEGA VENETA':'Bottega Veneta','BABY DIOR':'Baby Dior'};
+const C=window.CATALOG; const byId={};
+C.forEach(o=>{const up=o.n.toUpperCase();const b=BRANDS.find(x=>up.startsWith(x+' ')||up===x)||'';o.b=NICE[b]||'';let m=b?o.n.slice(b.length).trim():o.n;m=m.replace(/\s+[A-Z]{2}\d{4}$/,'').replace(/\s+W-DG-\d+$/,'');o.m=m.charAt(0).toUpperCase()+m.slice(1);byId[o.id]=o});
+const ph=(o,i)=>'p/'+o.id+'_'+(i||0)+'.webp';
 
-// ---- images du film
-const imgs=new Array(FRAMES); let loaded=0;
-function load(i){if(imgs[i])return;const im=new Image();im.decoding='async';im.src='film/f_'+String(i+1).padStart(4,'0')+'.jpg';im.onload=()=>{loaded++;if(i===cur)draw(i)};imgs[i]=im}
+/* ======== showroom ======== */
+const FRAMES=121, FW=1280, FH=720, WW=1360, WH=768;
+const COLS=[[166,376],[440,648],[712,922],[987,1202]], ROWS=[[55,175],[229,355],[405,530]];
+const scene=$('#scene'), cv=$('#cv'), ctx=cv.getContext('2d'), wallimg=$('#wallimg');
+const film=$('#film'), intro=$('#intro'), bar=$('#bar'), tap=$('#tap'), swipeHint=$('#swipe'), topEl=$('#top');
+const imgs=new Array(FRAMES); let cur=-1;
+function load(i){if(imgs[i])return;const im=new Image();im.decoding='async';im.src='film/f_'+String(i+1).padStart(4,'0')+'.jpg';im.onload=()=>{if(i===cur)draw(i)};imgs[i]=im}
 for(let i=0;i<FRAMES;i+=8)load(i);
-setTimeout(()=>{for(let i=0;i<FRAMES;i++)load(i)},300);
+setTimeout(()=>{for(let i=0;i<FRAMES;i++)load(i)},400);
 cv.width=FW;cv.height=FH;
-let cur=-1;
-function draw(i){let k=i;while(k>=0&&!(imgs[k]&&imgs[k].complete&&imgs[k].naturalWidth))k--;if(k<0)return;
-  // cover du film dans le repère du mur
-  const s=Math.max(WW/FW,WH/FH);ctx.drawImage(imgs[k],0,0,FW,FH);}
+function draw(i){let k=i;while(k>=0&&!(imgs[k]&&imgs[k].complete&&imgs[k].naturalWidth))k--;if(k<0)return;ctx.drawImage(imgs[k],0,0,FW,FH)}
 function frameAt(i){i=Math.max(0,Math.min(FRAMES-1,i|0));if(i!==cur){cur=i;draw(i)}}
-
-// ---- niches
-const nichesEl=$('#niches');const niches=[];
+const niches=[];
 ROWS.forEach(r=>COLS.forEach(c=>{const d=document.createElement('button');d.className='niche';
   d.style.cssText=`left:${c[0]/WW*100}%;top:${r[0]/WH*100}%;width:${(c[1]-c[0])/WW*100}%;height:${(r[1]-r[0])/WH*100}%`;
-  d.innerHTML='<img alt=""><span class="price-tag"></span>';nichesEl.appendChild(d);niches.push(d)}));
+  d.innerHTML='<img alt=""><span class="price-tag"></span>';$('#niches').appendChild(d);niches.push(d)}));
+const WALLS=window.WALLS.map(w=>({t:w.t,items:w.items.map(i=>byId[i.id]).filter(Boolean)}));
 let wall=0, lit=false;
-function fill(w){WALLS[w].items.forEach((it,i)=>{const n=niches[i];if(!n)return;const im=n.querySelector('img');im.src='sacs/'+it.id+'.webp';
-  const [b,m]=split(it.n);im.alt=it.n;n.setAttribute('aria-label',it.n+', '+euro(it.p));n.querySelector('.price-tag').textContent=euro(it.p);n.onclick=()=>openProd(it)});
-  $('#wallT').textContent=WALLS[w].t;$('#wallN').textContent='Mur '+(w+1)+' sur '+WALLS.length+' · '+WALLS[w].items.length+' pièces';}
+function fill(w){niches.forEach((n,i)=>{const it=WALLS[w].items[i];n.style.visibility=it?'visible':'hidden';if(!it)return;const im=n.querySelector('img');im.src='sacs/'+it.id+'.webp';im.alt=it.n;
+  n.setAttribute('aria-label',it.n+', '+euro(it.p));n.querySelector('.price-tag').textContent=euro(it.p);n.onclick=()=>openProd(it.id)});
+  $('#wallT').textContent=WALLS[w].t;$('#wallN').textContent='Mur '+(w+1)+' / '+WALLS.length+' · '+WALLS[w].items.length+' pièces';}
 function light(on){niches.forEach((n,i)=>{clearTimeout(n._t);n._t=setTimeout(()=>n.classList.toggle('on',on),on?120+i*90:i*25)})}
 fill(0);
 function go(d){wall=(wall+d+WALLS.length)%WALLS.length;light(false);setTimeout(()=>{fill(wall);light(true)},450)}
 $('#prev').onclick=()=>go(-1);$('#next').onclick=()=>go(1);
-document.addEventListener('keydown',e=>{if(!lit)return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1);if(e.key==='Escape')closeAll()});
-// glisser du doigt : sur téléphone on parcourt le mur, sinon on change de mur
-let tx=null,pan=0,panStart=0,maxPan=0;
-$('#stage').addEventListener('touchstart',e=>{tx=e.touches[0].clientX;panStart=pan},{passive:true});
-$('#stage').addEventListener('touchmove',e=>{if(tx==null||!lit||maxPan<=0)return;pan=clamp(panStart+(e.touches[0].clientX-tx),-maxPan,maxPan);update()},{passive:true});
-$('#stage').addEventListener('touchend',e=>{if(tx==null||!lit)return;const dx=e.changedTouches[0].clientX-tx;if(maxPan<=0&&Math.abs(dx)>60)go(dx<0?1:-1);tx=null},{passive:true});
-
-// ---- mise en page + défilement
-const swipeHint=$('#swipe');let swiped=false;$('#stage').addEventListener('touchmove',()=>{if(lit&&!swiped){swiped=true;swipeHint.classList.remove('show')}},{passive:true});
 const lerp=(a,b,t)=>a+(b-a)*t, clamp=(v,a,b)=>Math.max(a,Math.min(b,v)), ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
-let vw,vh;
-function layout(){vw=innerWidth;vh=document.getElementById('stage').clientHeight;scene.style.width=WW+'px';scene.style.height=WH+'px';update()}
+let tx=null,pan=0,panStart=0,maxPan=0,swiped=false,vw,vh;
+const stage=$('#stage');
+stage.addEventListener('touchstart',e=>{tx=e.touches[0].clientX;panStart=pan},{passive:true});
+stage.addEventListener('touchmove',e=>{if(tx==null||!lit||maxPan<=0)return;pan=clamp(panStart+(e.touches[0].clientX-tx),-maxPan,maxPan);if(!swiped){swiped=true}update()},{passive:true});
+stage.addEventListener('touchend',e=>{if(tx==null||!lit)return;const dx=e.changedTouches[0].clientX-tx;if(maxPan<=0&&Math.abs(dx)>60)go(dx<0?1:-1);tx=null},{passive:true});
+function layout(){vw=innerWidth;vh=stage.clientHeight;scene.style.width=WW+'px';scene.style.height=WH+'px';update()}
 function update(){
   const r=film.getBoundingClientRect();const total=film.offsetHeight-vh;const p=clamp(-r.top/total,0,1);
-  const fp=clamp(p/.72,0,1);frameAt(fp*(FRAMES-1));
-  const cover=Math.max(vw/WW,vh/WH);
-  const portrait=vw/vh<1.1;
-  const fit=portrait?(vh*.6)/WH:Math.min(vw/WW,(vh-150)/WH);   // téléphone : mur grand, on le fait glisser
-  const z=ease(clamp((p-.72)/.12,0,1));
-  const s=lerp(cover,Math.min(cover,fit),z);
+  frameAt(clamp(p/.72,0,1)*(FRAMES-1));
+  const cover=Math.max(vw/WW,vh/WH), portrait=vw/vh<1.1;
+  const fit=portrait?(vh*.58)/WH:Math.min(vw/WW,(vh-200)/WH);
+  const z=ease(clamp((p-.72)/.12,0,1)), s=lerp(cover,Math.min(cover,fit),z);
   maxPan=Math.max(0,(WW*s-vw)/2+8);pan=clamp(pan,-maxPan,maxPan);
-  scene.style.transform=`translate(-50%,-50%) translate(${pan*z}px,${-z*30}px) scale(${s})`;
-  swipeHint.classList.toggle('show',lit&&maxPan>0&&!swiped);
+  scene.style.transform=`translate(-50%,-50%) translate(${pan*z}px,${z*(portrait?0:14)}px) scale(${s})`;
   wallimg.style.opacity=p>.7?1:0;
-  intro.style.opacity=clamp(1-p/.06,0,1);
+  const io=clamp(1-p/.07,0,1);intro.style.opacity=io;intro.style.pointerEvents=io>.2?'auto':'none';
   const on=p>.8;if(on!==lit){lit=on;light(on);bar.classList.toggle('show',on);tap.classList.toggle('show',on)}
+  swipeHint.classList.toggle('show',lit&&maxPan>0&&!swiped);
+  topEl.classList.toggle('solid',r.bottom<vh*.98||p>.04);
 }
 addEventListener('scroll',()=>requestAnimationFrame(update),{passive:true});
 addEventListener('resize',layout);layout();
+$('#enter').onclick=()=>{const total=film.offsetHeight-vh;const y0=scrollY,y1=film.offsetTop+total*.86,t0=performance.now(),D=4200;
+  (function step(t){const k=Math.min(1,(t-t0)/D);scrollTo(0,y0+(y1-y0)*(k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2));if(k<1)requestAnimationFrame(step)})(t0)};
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();if(!lit||document.querySelector('.sheet.show'))return;if(e.key==='ArrowRight')go(1);if(e.key==='ArrowLeft')go(-1)});
 
-// ---- fiche + panier
-const veil=$('#veil'),prod=$('#prod'),cartEl=$('#cart');let curItem=null;
-function show(el){closeAll(true);el.classList.add('show');el.setAttribute('aria-hidden','false');veil.classList.add('show');el.querySelector('.x').focus()}
-function closeAll(keep){[prod,cartEl].forEach(e=>{e.classList.remove('show');e.setAttribute('aria-hidden','true')});if(!keep)veil.classList.remove('show')}
-veil.onclick=()=>closeAll();document.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>closeAll());
-function openProd(it){curItem=it;const [b,m]=split(it.n);$('#pBrand').textContent=b;$('#pName').textContent=m.charAt(0).toUpperCase()+m.slice(1);$('#pPrice').textContent=euro(it.p);
-  $('#pImg').src=it.g[0];$('#pImg').alt=it.n;$('#pLink').href=it.u;const th=$('#pThumbs');th.innerHTML='';
-  it.g.forEach((g,i)=>{const bt=document.createElement('button');bt.innerHTML='<img alt="" loading="lazy">';bt.firstChild.src=g;if(!i)bt.className='on';bt.onclick=()=>{$('#pImg').src=g;th.querySelectorAll('button').forEach(x=>x.classList.remove('on'));bt.classList.add('on')};th.appendChild(bt)});
-  syncAdd();show(prod)}
-let cart=[];try{cart=JSON.parse(localStorage.getItem('ltdd-cart')||'[]')}catch(e){}
-const all={};WALLS.forEach(w=>w.items.forEach(i=>all[i.id]=i));cart=cart.filter(id=>all[id]);
-function save(){try{localStorage.setItem('ltdd-cart',JSON.stringify(cart))}catch(e){}}
-function syncAdd(){const inC=curItem&&cart.includes(curItem.id);$('#pAdd').textContent=inC?'Dans votre panier ✓  ·  Voir mon panier':'Ajouter au panier'}
-$('#pAdd').onclick=()=>{if(cart.includes(curItem.id)){renderCart();show(cartEl);return}cart.push(curItem.id);save();renderCart();const b=$('#cartBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');syncAdd()};
-function renderCart(){$('#cartN').textContent=cart.length;const ul=$('#cList');ul.innerHTML='';let t=0;
-  cart.forEach(id=>{const it=all[id];t+=it.p;const li=document.createElement('li');li.innerHTML='<img alt=""><div><span></span><small></small></div><button aria-label="Retirer">×</button>';
-    li.querySelector('img').src='sacs/'+id+'.webp';li.querySelector('span').textContent=it.n;li.querySelector('small').textContent=euro(it.p);
-    li.querySelector('button').onclick=()=>{cart=cart.filter(x=>x!==id);save();renderCart();syncAdd()};ul.appendChild(li)});
-  $('#cEmpty').style.display=cart.length?'none':'block';$('#cTot').innerHTML=cart.length?'<span>Total</span><strong>'+euro(t)+'</strong>':'';
-  const g=$('#cGo');g.innerHTML='';if(cart.length){const a=document.createElement('a');a.className='btn btn-gold';a.target='_blank';a.rel='noopener';
-    a.href='https://www.lestresorsdedjen.com/?add-to-cart='+cart[0];a.textContent='Commander';g.appendChild(a);
-    const c=document.createElement('button');c.className='btn btn-line';c.textContent='Continuer la visite';c.onclick=()=>closeAll();g.appendChild(c)}}
-$('#cartBtn').onclick=()=>{renderCart();show(cartEl)};renderCart();
+/* ======== cartes ======== */
+function card(o){const el=document.createElement('div');el.className='card';el.tabIndex=0;el.setAttribute('role','button');el.setAttribute('aria-label',o.n+', '+euro(o.p));
+  el.innerHTML=`<div class="ph"><img class="a" loading="lazy" alt=""><img class="b" loading="lazy" alt="">${o.etat?`<span class="badge">État ${esc(o.etat)}</span>`:''}${o.r?'<span class="badge promo">Promo</span>':''}<button class="quick">Ajouter au panier</button></div><div class="br">${esc(o.b)}</div><div class="nm">${esc(o.m)}</div><div class="pr">${euro(o.p)}${o.r?`<s>${euro(o.r)}</s>`:''}</div>`;
+  el.querySelector('.a').src=ph(o,0);el.querySelector('.b').src=ph(o,1);
+  el.onclick=e=>{if(e.target.closest('.quick'))return;openProd(o.id)};el.onkeydown=e=>{if(e.key==='Enter')openProd(o.id)};
+  el.querySelector('.quick').onclick=e=>{e.stopPropagation();addCart(o.id)};return el}
+const strap=o=>/bandouli|anse|bijou de sac/i.test(o.n);
+C.sort((a,b)=>(strap(a)-strap(b))||(b.id-a.id));
+const rail=$('#rail');C.filter(o=>!strap(o)&&o.p>=250).slice(0,12).forEach(o=>rail.appendChild(card(o)));
+$('#rl').onclick=()=>rail.scrollBy({left:-rail.clientWidth*.8,behavior:'smooth'});$('#rr').onclick=()=>rail.scrollBy({left:rail.clientWidth*.8,behavior:'smooth'});
+
+/* ======== catalogue ======== */
+let fk='all',fb='',fs='new',shown=12;
+const brands=[...new Set(C.map(o=>o.b).filter(Boolean))].sort((a,b)=>C.filter(o=>o.b===b).length-C.filter(o=>o.b===a).length);
+brands.forEach(b=>{const op=document.createElement('option');op.value=b;op.textContent=b+' ('+C.filter(o=>o.b===b).length+')';$('#fBrand').appendChild(op)});
+function list(){let l=C.filter(o=>(fk==='all'||(fk==='sac'?o.k==='sac':o.k!=='sac'))&&(!fb||o.b===fb));
+  if(fs==='up')l=[...l].sort((a,b)=>a.p-b.p);if(fs==='down')l=[...l].sort((a,b)=>b.p-a.p);return l}
+function renderGrid(){const l=list(),g=$('#grid');g.innerHTML='';l.slice(0,shown).forEach(o=>g.appendChild(card(o)));
+  $('#count').textContent=l.length+' pièce'+(l.length>1?'s':'');$('#moreBtn').style.display=l.length>shown?'inline-flex':'none'}
+$$('.chip').forEach(c=>c.onclick=()=>{fk=c.dataset.k;shown=12;$$('.chip').forEach(x=>x.classList.toggle('on',x===c));renderGrid()});
+$('#fBrand').onchange=e=>{fb=e.target.value;shown=12;renderGrid()};$('#fSort').onchange=e=>{fs=e.target.value;renderGrid()};
+$('#moreBtn').onclick=()=>{shown+=12;renderGrid()};
+$$('[data-f]').forEach(a=>a.addEventListener('click',()=>{const c=$(`.chip[data-k="${a.dataset.f}"]`);if(c)c.click()}));
+renderGrid();$('#nStock').textContent=C.length;
+
+/* visuels de sections */
+const big=C.filter(o=>o.k==='sac').sort((a,b)=>b.p-a.p);
+$('#ap1').src=big[0].g[2]||big[0].g[0];$('#ap2').src=(big[1].g[1]||big[1].g[0]);$('#closeImg').src=big[2].g[0];
+
+/* avis (Google, repris de leur site) */
+const RV=[['Khadija Pro',"Je suis absolument ravie de mon achat : le sac est magnifique, élégant, de très belle qualité et encore plus beau en vrai. Chaque détail est soigné avec goût. Je recommande les yeux fermés !"],
+['Jennifer',"Deuxième commande pour moi et encore ravie !!! Les pièces sont identiques à la description et magnifiques. Je ne peux que recommander à 1000%."],
+['Lisa',"Elle sait que je cherche le sac Loulou toy de la maison YSL, et voilà qu'un miracle s'est réalisé, elle avait le sac en ligne ! Acheté le samedi, le mardi ce petit bijou était déjà chez moi."],
+['Jannet B',"Djen est une vraie professionnelle, elle connaît et communique parfaitement sur ses articles. Colis très bien emballé, très vite envoyé et reçu dans les 24-48h."],
+['Cindy Dussart',"Super contente de mes multiples achats ! Djen est très à l'écoute. En plus elle est capable de vous trouver des perles rares."],
+['Thomas',"Tout a été parfait ! Le produit acheté est tout à fait conforme aux photos à un prix très abordable. Très bonne communication avec Djen."]];
+const G='<svg viewBox="0 0 48 48" width="18" height="18" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.5H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 12.9 4 4 12.9 4 24s8.9 20 20 20 20-8.9 20-20c0-1.3-.1-2.4-.4-3.5z"/><path fill="#FF3D00" d="M6.3 14.7l6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.5H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.4-.4-3.5z"/></svg>';
+$('#rv').innerHTML=RV.map(r=>`<article><p>« ${esc(r[1])} »</p><footer>${G}${esc(r[0])} <span>· avis Google</span></footer></article>`).join('');
+
+/* ======== fenêtres ======== */
+const veil=$('#veil'),prod=$('#prod'),cartEl=$('#cart'),formEl=$('#svcForm');let lastFocus=null;
+function show(el){[prod,cartEl,formEl].forEach(e=>{if(e!==el){e.classList.remove('show');e.setAttribute('aria-hidden','true')}});lastFocus=lastFocus||document.activeElement;el.classList.add('show');el.setAttribute('aria-hidden','false');el.scrollTop=0;veil.classList.add('show');document.body.style.overflow='hidden';setTimeout(()=>el.querySelector('.x').focus(),50)}
+function closeAll(){[prod,cartEl,formEl].forEach(e=>{e.classList.remove('show');e.setAttribute('aria-hidden','true')});veil.classList.remove('show');document.body.style.overflow='';if(lastFocus&&lastFocus.focus)lastFocus.focus();lastFocus=null}
+veil.onclick=closeAll;$$('[data-close]').forEach(b=>b.onclick=closeAll);
+const toast=(t)=>{const el=$('#toast');el.textContent=t;el.classList.add('show');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('show'),2200)};
+
+/* fiche produit */
+let curP=null,gi=0;
+function setImg(i){const o=curP;gi=(i+o.g.length)%o.g.length;const im=$('#pImg');im.classList.remove('zoom');im.src=o.g[gi];$$('#pThumbs button').forEach((b,k)=>b.classList.toggle('on',k===gi))}
+$('#gp').onclick=()=>setImg(gi-1);$('#gn').onclick=()=>setImg(gi+1);
+$('#pImg').onclick=e=>{const im=e.target;if(im.classList.toggle('zoom')){const r=im.getBoundingClientRect();im.style.transformOrigin=((e.clientX-r.left)/r.width*100)+'% '+((e.clientY-r.top)/r.height*100)+'%'}};
+function openProd(id){const o=byId[id];curP=o;
+  $('#pBrand').textContent=o.b||'Les Trésors de Djen';$('#pName').textContent=o.m;$('#pImg').alt=o.n;
+  $('#pPrice').innerHTML=euro(o.p)+(o.r?`<s>${euro(o.r)}</s>`:'');
+  $('#p4').innerHTML=o.p>=30?`ou <b>4 × ${(o.p/4).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})} €</b> avec PayPal`:'';
+  const f=[];if(o.etat)f.push(['État',o.etat]);const dim=(o.d.match(/Dimensions\s*:?\s*\n?\s*:?\s*([^\n]+)/i)||[])[1];if(dim)f.push(['Dimensions',dim.replace(/^:\s*/,'')]);
+  if(o.mag)f.push(['Prix boutique',o.mag.charAt(0).toUpperCase()+o.mag.slice(1)]);const col=(o.d.match(/Couleur\s*:?\s*\n?\s*:?\s*([^\n]+)/i)||[])[1];if(col&&f.length<4)f.push(['Couleur',col.replace(/^:\s*/,'')]);
+  $('#pFacts').innerHTML=f.map(x=>`<div><span>${esc(x[0])}</span><b>${esc(x[1])}</b></div>`).join('');
+  $('#pCert').textContent=/Entrupy/i.test(o.d)||o.k==='sac'?'Livré avec son certificat d\'authenticité Entrupy':'Livré avec son certificat d\'authenticité LTDD (Entrupy en option à 25 €)';
+  $('#pDesc').textContent=o.d.replace(/\n:\s*/g,' : ').replace(/Les trésors de Djen vous remercie[\s\S]*/i,'').trim();
+  const th=$('#pThumbs');th.innerHTML='';o.g.forEach((g,i)=>{const b=document.createElement('button');b.setAttribute('aria-label','Photo '+(i+1));b.innerHTML='<img alt="">';b.firstChild.src=g;b.onclick=()=>setImg(i);th.appendChild(b)});setImg(0);
+  const rel=C.filter(x=>x.id!==o.id&&(x.b===o.b||x.k===o.k)).sort((a,b)=>Math.abs(a.p-o.p)-Math.abs(b.p-o.p)).slice(0,4);
+  const pr=$('#pRel');pr.innerHTML='';rel.forEach(x=>pr.appendChild(card(x)));syncAdd();show(prod)}
+let cart=[];try{cart=JSON.parse(localStorage.getItem('ltdd-cart')||'[]').filter(id=>byId[id])}catch(e){}
+const save=()=>{try{localStorage.setItem('ltdd-cart',JSON.stringify(cart))}catch(e){}};
+function syncAdd(){const inC=curP&&cart.includes(curP.id);$('#pAdd').innerHTML=inC?'Dans votre panier ✓ · Voir mon panier':'Ajouter au panier';$('#pAdd').className='btn '+(inC?'btn-gold':'btn-dark')}
+function addCart(id){if(!cart.includes(id)){cart.push(id);save()}$('#cartN').textContent=cart.length;const b=$('#cartBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');toast('Ajouté au panier · '+byId[id].m.slice(0,38))}
+$('#pAdd').onclick=()=>{if(cart.includes(curP.id)){openCart();return}addCart(curP.id);syncAdd()};
+
+/* panier + commande dans le site */
+function totals(){return cart.reduce((s,id)=>s+byId[id].p,0)}
+function openCart(){renderCart();show(cartEl)}
+function renderCart(){$('#cartN').textContent=cart.length;const t=totals();const B=$('#cartBody');
+  if(!cart.length){B.innerHTML='<h2>Votre panier</h2><p class="empty">Votre panier est vide. Entrez dans le showroom ou parcourez la collection pour choisir votre pièce.</p><div class="go"><a class="btn btn-dark" href="#collection" data-go>Voir la collection</a></div>';B.querySelector('[data-go]').onclick=closeAll;return}
+  B.innerHTML=`<h2>Votre panier</h2><ul>${cart.map(id=>{const o=byId[id];return `<li><img src="${ph(o)}" alt=""><div><span>${esc(o.b)} · ${esc(o.m)}</span><small>${euro(o.p)}</small></div><button data-rm="${o.id}">Retirer</button></li>`}).join('')}</ul>
+  <div class="rows"><div><span>Sous-total</span><span>${euro(t)}</span></div><div><span>Livraison</span><span>Offerte</span></div><div class="tt"><span>Total</span><span>${euro(t)}</span></div></div>
+  <div class="go"><button class="btn btn-dark" id="toCo">Passer commande</button><button class="btn btn-line" data-go>Continuer mes achats</button></div>
+  <div class="reass"><span>✓ Certificat Entrupy avec chaque sac</span><span>✓ Ou 4 × ${(t/4).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})} € avec PayPal</span></div>`;
+  B.querySelectorAll('[data-rm]').forEach(b=>b.onclick=()=>{cart=cart.filter(x=>x!==+b.dataset.rm);save();renderCart();syncAdd()});
+  B.querySelector('[data-go]').onclick=closeAll;$('#toCo').onclick=checkout}
+function checkout(){const t=totals();const B=$('#cartBody');
+  B.innerHTML=`<h2>Commande</h2><form class="co" id="coF"><h3>Vos coordonnées</h3>
+  <div class="two"><label>Prénom<input required autocomplete="given-name"></label><label>Nom<input required autocomplete="family-name"></label></div>
+  <label>E-mail<input type="email" required autocomplete="email"></label><label>Téléphone<input type="tel" autocomplete="tel"></label>
+  <h3>Livraison offerte</h3><label>Adresse<input required autocomplete="street-address"></label>
+  <div class="two"><label>Code postal<input required autocomplete="postal-code"></label><label>Ville<input required autocomplete="address-level2"></label></div>
+  <label>Pays<select><option>France</option><option>Espagne</option><option>Portugal</option><option>Italie</option><option>Belgique</option></select></label>
+  <h3>Paiement</h3><div class="pay"><label><input type="radio" name="pay" checked> Carte bancaire</label><label><input type="radio" name="pay"> PayPal en 4 fois · 4 × ${(t/4).toLocaleString('fr-FR',{minimumFractionDigits:2,maximumFractionDigits:2})} €</label></div>
+  <button class="btn btn-gold" type="submit">Payer ${euro(t)}</button><button class="btn btn-line" type="button" id="back">Retour au panier</button></form>`;
+  $('#back').onclick=renderCart;
+  $('#coF').onsubmit=e=>{e.preventDefault();B.innerHTML=`<div class="done"><div class="ck">✓</div><h2>Merci pour votre commande</h2><p>Aperçu Immerweb : sur le site final, le paiement est encaissé ici même, puis Djeneba prépare votre colis avec son certificat d'authenticité.</p><button class="btn btn-dark" data-go>Continuer la visite</button></div>`;B.querySelector('[data-go]').onclick=closeAll}}
+$('#cartBtn').onclick=openCart;$('#cartN').textContent=cart.length;
+
+/* formulaires services */
+const FORMS={vendre:['Je rachète votre sac','Décrivez votre article et ajoutez des photos : je vous recontacte rapidement avec une proposition.',['Nom et prénom','Téléphone','E-mail'],'Descriptif de l\'article (maison, modèle, état)',true,'Envoyer ma proposition'],
+shopping:['Personal shopping','Dites-moi quelle pièce vous cherchez, je me mets en chasse et je vous recontacte.',['Nom et prénom','E-mail','Téléphone'],'Le modèle recherché, la couleur, votre budget',true,'Lancer ma recherche'],
+auth:['Authentification','Par envoi (60 €, frais d\'envoi offerts) ou à domicile en Île-de-France (70 €). Vous recevez le certificat Entrupy et le certificat LTDD.',['Nom et prénom','E-mail','Téléphone'],'Le sac à authentifier, et la formule choisie (envoi ou domicile)',true,'Demander mon authentification']};
+function openForm(k){const f=FORMS[k];const B=$('#formBody');
+  B.innerHTML=`<h2>${esc(f[0])}</h2><form class="form"><p class="lead">${esc(f[1])}</p>${f[2].map(l=>`<label>${esc(l)}<input required></label>`).join('')}<label>${esc(f[3])}<textarea required></textarea></label>${f[4]?'<label>Photos<input type="file" accept="image/*" multiple></label>':''}<button class="btn btn-dark" type="submit">${esc(f[5])}</button></form>`;
+  B.querySelector('form').onsubmit=e=>{e.preventDefault();B.innerHTML=`<div class="done"><div class="ck">✓</div><h2>C'est envoyé</h2><p>Aperçu Immerweb : sur le site final, votre demande arrive directement chez Djeneba, qui vous répond rapidement.</p><button class="btn btn-dark" data-go>Continuer la visite</button></div>`;B.querySelector('[data-go]').onclick=closeAll};
+  show(formEl)}
+$$('[data-form]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();openForm(b.dataset.form)}));
 })();
 </script>
 </body>
