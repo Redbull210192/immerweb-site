@@ -142,7 +142,7 @@ function rendu(d, X) {
   const metier = (X.METIER[lg] || {})[ty] || X.METIER[lg].builder;
   let services = ((X.SERVICES[lg] || {})[gr] || X.SERVICES[lg].builder).slice();
   if (lg === 'de' && p !== 'CH') {
-    const rem = s => typeof s === 'string' ? s.replace(/Fussboden/g, 'Fußboden').replace(/nach Mass/g, 'nach Maß').replace(/aussen/g, 'außen').replace(/Offerte/g, 'Angebot') : Array.isArray(s) ? s.map(rem) : s;
+    const rem = s => typeof s === 'string' ? s.replace(/Fussboden/g, 'Fußboden').replace(/nach Mass/g, 'nach Maß').replace(/aussen/g, 'außen').replace(/klarer Offerte/g, 'einem klaren Angebot').replace(/Offerte/g, 'Angebot') : Array.isArray(s) ? s.map(rem) : s;
     services = services.map(rem); for (const k in t) t[k] = rem(t[k]);
   }
   const ph = ty === 'massage' ? '' : (X.PHOTOS[ty] || X.PHOTOS[gr]);
