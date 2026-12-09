@@ -124,13 +124,17 @@ function tel(d, X) {
 function horaires(oh, t) {
   if (!oh) return []; if (oh.trim() === '24/7') return [['7/7', '24h/24']];
   const out = [];
+  // 09/12 : horaires lus STRICTEMENT (jours OSM puis heures) ; une seule règle illisible = on n'affiche AUCUN horaire
+  // (Fahrschule Aschmann voyait « Mo, · We 16:00–19:00 » : mieux vaut rien que faux).
+  const J = '(?:Mo|Tu|We|Th|Fr|Sa|Su|PH)';
+  const RX = new RegExp('^(' + J + '(?:\\s*[,\\-]\\s*' + J + ')*)\\s+((?:\\d{1,2}:\\d{2}\\s*-\\s*\\d{1,2}:\\d{2}(?:\\s*,\\s*\\d{1,2}:\\d{2}\\s*-\\s*\\d{1,2}:\\d{2})*)|off|closed|"[^"]*")$', 'i');
   for (let m of oh.split(';')) {
-    m = m.trim(); const r = m.match(/^([A-Za-z,\- ]+?)\s+(.+)$/); if (!r) continue;
+    m = m.trim(); if (!m) continue; const r = m.match(RX); if (!r) return [];
     let j = r[1], h = r[2].trim().replace(/"/g, '');
     for (const [k, v] of Object.entries(t.jours)) j = j.replace(new RegExp('\\b' + k + '\\b', 'g'), v);
     const hl = h.toLowerCase();
     h = (hl === 'off' || hl === 'closed') ? t.ferme : (hl.includes('appointment') || hl.includes('rdv')) ? t.sur_rdv : h.replace(/,/g, ' · ');
-    out.push([j.replace(/,/g, ', ').replace(/-/g, ' – '), h]);
+    out.push([j.replace(/\s*,\s*/g, ', ').replace(/\s*-\s*/g, ' – '), h]);
   }
   return out;
 }
