@@ -144,7 +144,7 @@ function rendu(d, X) {
   const gr = X.GROUPE[ty] || 'builder'; const genre = gr === 'car_repair' ? 'garage' : ART.has(gr) ? 'artisan' : 'commerce';
   const nom = (d.n || '').trim(), ville = (d.v || '').trim();
   const metier = (X.METIER[lg] || {})[ty] || X.METIER[lg].builder;
-  let services = ((X.SERVICES[lg] || {})[gr] || X.SERVICES[lg].builder).slice();
+  let services = ((X.SERVICES[lg] || {})[ty] || (X.SERVICES[lg] || {})[gr] || X.SERVICES[lg].builder).slice();
   if (lg === 'de' && p !== 'CH') {
     const rem = s => typeof s === 'string' ? s.replace(/Fussboden/g, 'Fußboden').replace(/nach Mass/g, 'nach Maß').replace(/aussen/g, 'außen').replace(/klarer Offerte/g, 'einem klaren Angebot').replace(/Offerte/g, 'Angebot') : Array.isArray(s) ? s.map(rem) : s;
     services = services.map(rem); for (const k in t) t[k] = rem(t[k]);
@@ -231,7 +231,7 @@ ${inter || aff ? `<div class="collant"><a href="tel:${inter ? '+' + inter : esc(
   const g = document.createElement('script'); g.async = true; g.src = '//gc.zgo.at/count.js'; g.dataset.goatcounter = 'https://immerweb.goatcounter.com/count'; document.body.appendChild(g);
   try {
     if (!/^[a-z0-9-]+$/.test(slug) || !/^[a-z0-9]+$/.test(lot)) throw 0;
-    const [X, D] = await Promise.all([fetch('t.json?v=5d3283bd').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
+    const [X, D] = await Promise.all([fetch('t.json?v=b9ca8fe9').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
     const d = D[slug]; if (!d) throw 0;
     rendu(d, X); document.body.classList.add('pret');
   } catch (e) { location.replace('https://immerweb.com/exemples/'); }
