@@ -2,163 +2,332 @@
 <html lang="de">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0e1013">
-<title>Jörg Harms Haustechnik GmbH · Sanitärinstallateur in Dassow</title>
-<meta name="description" content="Sanitärinstallateur in Dassow. Ihr Fachbetrieb in der Nähe, direkt erreichbar. Rufen Sie an, wir kümmern uns um den Rest.">
+<title>Jörg Harms Haustechnik GmbH · Badsanierung in Dassow</title>
+<meta name="description" content="Jörg Harms Haustechnik GmbH · Badsanierung in Dassow">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1600&q=70">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Plumber", "name": "Jörg Harms Haustechnik GmbH", "description": "Sanitärinstallateur in Dassow. Ihr Fachbetrieb in der Nähe, direkt erreichbar. Rufen Sie an, wir kümmern uns um den Rest.", "areaServed": "Dassow und Umgebung", "telephone": "+493882688334", "email": "info@haustechnik-harms.de", "address": {"@type": "PostalAddress", "streetAddress": "50 Ernst-Thälmann-Straße", "addressLocality": "Dassow", "addressCountry": "DE"}, "knowsAbout": ["Rohrbruch und Verstopfung", "Bad und Sanitär", "Boiler und Warmwasser", "Armaturen", "Leitungen erneuern", "Kleinaufträge nach Angebot"]}</script>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="/av/salle-de-bain/avant.webp"><link rel="preload" as="image" href="/av/salle-de-bain/apres.webp">
 <style>
-:root{--c:#1d6fd6;--ink:#0e1013;--ink2:#3a3f48;--muted:#6b7280;--bg:#f5f3ef;--line:rgba(14,16,19,.08);--r:22px}
+:root{--acc:#0E9F8E;--acc-txt:#fff;--fond:#FAFAF7;--encre:#0E0E0E;--gris:#5E5E5A;--trait:#E6E4DE;--carte:#fff;--r:1.3256;
+  --titre:'Bricolage Grotesque',ui-sans-serif,system-ui,sans-serif;--texte:'Inter',ui-sans-serif,system-ui,-apple-system,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:Manrope,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--fond);color:var(--encre);font:16px/1.55 var(--texte);overflow-x:hidden;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-/* bandeau Immerweb */
-.bandeau{background:#0e1013;color:#c9ccd2;font-size:12.5px;padding:10px 16px;text-align:center;line-height:1.45}
-.bandeau b{color:#fff} .bandeau a{color:#fff;font-weight:800;margin-left:6px;white-space:nowrap} .bandeau small{display:block;opacity:.75;margin-top:2px}
-/* barre du haut */
-nav{position:absolute;left:0;right:0;z-index:4;padding:16px 0}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.logo{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;letter-spacing:-.01em;min-width:0}
-.logo i{flex:none;display:grid;place-items:center;width:40px;height:40px;border-radius:12px;background:var(--c);font-style:normal;font-size:15px;box-shadow:0 6px 18px rgba(0,0,0,.25)}
-.logo span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:52vw}
-.mini{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-/* hero */
-.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:#1a1d22}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.1);animation:zoom 16s cubic-bezier(.2,.6,.2,1) forwards}
-@keyframes zoom{to{transform:scale(1.0)}}
-.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,9,12,.55) 0%,rgba(8,9,12,.12) 28%,rgba(8,9,12,.35) 55%,rgba(8,9,12,.94) 100%)}
-.hero .wrap{position:relative;z-index:2;width:100%;padding-top:120px;padding-bottom:36px}
-.tag{display:inline-flex;align-items:center;gap:8px;font-weight:700;font-size:13px;letter-spacing:.02em;padding:7px 13px 7px 9px;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.tag:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 4px color-mix(in srgb,var(--c) 30%,transparent)}
-h1{font-size:clamp(40px,10.5vw,84px);line-height:.98;letter-spacing:-.035em;font-weight:800;margin:16px 0 14px;max-width:16ch;text-wrap:balance}
-.lead{font-size:clamp(16px,2.2vw,19px);color:rgba(255,255,255,.86);max-width:44ch}
-.note{display:flex;align-items:center;gap:8px;margin-top:16px;font-size:15px} .note .et{color:#fbbf24;letter-spacing:1px;font-size:17px} .note span:last-child{opacity:.8}
-.btns{display:grid;gap:10px;margin-top:24px}
-.btn{display:flex;justify-content:center;align-items:center;gap:10px;text-decoration:none;font-weight:800;font-size:16px;padding:17px 20px;border-radius:16px;transition:transform .2s}
-.btn:active{transform:scale(.98)}
-.btn span{font-weight:600;opacity:.85}
-.btn.plein{background:var(--c);color:#fff;box-shadow:0 10px 30px color-mix(in srgb,var(--c) 45%,transparent)}
-.btn.wa{background:#25d366;color:#06301a}
-.btn.verre{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);color:#fff;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
-.puces{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:13.5px;color:rgba(255,255,255,.8)}
-.puces li:before{content:"✓";color:var(--c);font-weight:800;margin-right:7px;filter:brightness(1.4)}
-.illus{position:absolute;right:12px;bottom:10px;z-index:2;font-size:10.5px;color:rgba(255,255,255,.55)}
-/* sections */
-section{padding:64px 0 8px}
-.kicker{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--c);margin-bottom:10px}
-h2{font-size:clamp(28px,5.5vw,44px);line-height:1.05;letter-spacing:-.03em;font-weight:800;max-width:20ch;text-wrap:balance}
-.sous{color:var(--muted);margin-top:10px;max-width:52ch}
-.cartes{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
-.carte{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px 16px 18px;min-height:132px;display:flex;flex-direction:column;justify-content:flex-end;gap:6px;box-shadow:0 1px 0 rgba(0,0,0,.02),0 12px 30px -18px rgba(0,0,0,.18)}
-.carte b{font-size:15.5px;line-height:1.3;letter-spacing:-.01em}
-.carte .ico{position:absolute;top:16px;left:16px;width:40px;height:40px;border-radius:12px;display:grid;place-items:center;color:var(--c);background:color-mix(in srgb,var(--c) 11%,#fff)}
-.carte .ico svg{width:22px;height:22px}
-.carte .num{position:absolute;top:18px;right:16px;font-size:12px;font-weight:700;color:#b3b7bf}
-.etapes{list-style:none;display:grid;gap:12px;margin-top:28px;counter-reset:e}
-.etapes li{display:grid;grid-template-columns:auto 1fr;column-gap:16px;align-items:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:20px}
-.etapes .n{grid-row:span 2;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:800;color:#fff;background:var(--ink)}
-.etapes li:first-child .n{background:var(--c)}
-.etapes b{font-size:17px} .etapes p{color:var(--muted);font-size:15px}
-.duo{display:grid;gap:12px;margin-top:28px}
-.bloc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
-.bloc h3{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:10px}
-.gros{font-size:22px;font-weight:800;letter-spacing:-.02em} .muted{color:var(--muted);margin-top:4px}
-table{width:100%;border-collapse:collapse;font-size:15px} td{padding:9px 0;border-bottom:1px solid var(--line)} tr:last-child td{border:0} td:last-child{text-align:right;font-weight:700}
-.carte-map{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);height:260px;background:linear-gradient(0deg,rgba(255,255,255,.55),rgba(255,255,255,.55)),repeating-linear-gradient(0deg,transparent 0 38px,rgba(14,16,19,.06) 38px 39px),repeating-linear-gradient(90deg,transparent 0 38px,rgba(14,16,19,.06) 38px 39px),#ebe7e0}
-.carte-map .pin{position:absolute;inset:0;display:grid;place-items:center;text-align:center;font-weight:800;color:var(--ink)}
-.carte-map .pin i{display:block;width:18px;height:18px;margin:0 auto 10px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--c);box-shadow:0 0 0 8px color-mix(in srgb,var(--c) 20%,transparent)}
-.carte-map iframe{position:relative;width:100%;height:100%;border:0;filter:grayscale(.25) contrast(1.05)}
-.avis{margin-top:64px;border-radius:28px;padding:34px 24px;background:#fff;border:1px solid var(--line);display:grid;gap:16px;align-items:center}
-.avis .et{color:#fbbf24;font-size:26px;letter-spacing:3px}
-.avis h2{font-size:clamp(26px,5vw,38px)}
-.avis a{justify-self:start;text-decoration:none;font-weight:800;padding:15px 20px;border-radius:14px;border:1.5px solid var(--ink)}
-.fin{margin:64px 0 0;background:var(--ink);color:#fff;border-radius:28px 28px 0 0;padding:56px 0 40px;position:relative;overflow:hidden}
-.fin:before{content:"";position:absolute;width:520px;height:520px;right:-180px;top:-220px;border-radius:50%;background:radial-gradient(circle,color-mix(in srgb,var(--c) 55%,transparent),transparent 65%)}
-.fin .wrap{position:relative}
-.fin h2{color:#fff} .fin .sous{color:rgba(255,255,255,.7)}
-.fin .btns{max-width:520px}
-.coord{margin-top:26px;display:grid;gap:6px;color:rgba(255,255,255,.78);font-size:15px} .coord a{text-decoration:none;font-weight:700;color:#fff}
-footer{background:var(--ink);color:rgba(255,255,255,.45);font-size:12px;padding:18px 20px 110px;text-align:center;border-top:1px solid rgba(255,255,255,.08)}
-.collant{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:9;display:flex;gap:8px;transform:translateY(140%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}
-.collant.on{transform:none}
-.collant a{flex:1;text-align:center;padding:15px;border-radius:16px;font-weight:800;color:#fff;text-decoration:none;background:var(--c);box-shadow:0 12px 30px rgba(0,0,0,.3)}
-.collant a.wa{background:#25d366;color:#06301a}
-.r{opacity:0;transform:translateY(22px);transition:opacity .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms),transform .8s cubic-bezier(.2,.7,.2,1) var(--d,0ms)}
-.r.vu{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.r{opacity:1;transform:none;transition:none} .hero img{animation:none;transform:none}}
-@media(min-width:760px){
- .btns{grid-template-columns:repeat(auto-fit,minmax(170px,max-content))}
- .cartes{grid-template-columns:repeat(3,1fr)} .carte{min-height:160px;padding:22px}
- .etapes{grid-template-columns:repeat(3,1fr)} .etapes li{grid-template-columns:1fr;row-gap:10px} .etapes .n{grid-row:auto}
- .duo{grid-template-columns:1fr 1fr} .duo .carte-map{grid-column:span 2;height:320px}
- .avis{grid-template-columns:1fr auto;padding:44px}
- .collant{display:none} footer{padding-bottom:22px}
+h1 mark{white-space:nowrap}
+mark{background:linear-gradient(transparent 58%,color-mix(in srgb,var(--acc) 45%,transparent) 58%,color-mix(in srgb,var(--acc) 45%,transparent) 92%,transparent 92%);color:inherit;padding:0 .08em}
+.btn{display:inline-flex;align-items:center;gap:.55em;background:var(--acc);color:var(--acc-txt);font:600 16px/1 var(--texte);padding:16px 22px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s ease,box-shadow .2s ease;box-shadow:0 1px 0 rgba(0,0,0,.08),0 8px 24px -10px var(--acc)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 1px 0 rgba(0,0,0,.08),0 14px 28px -10px var(--acc)}
+.btn.noir{background:var(--encre);color:#fff;box-shadow:none}
+.btn svg{width:18px;height:18px}
+.conteneur{width:min(1200px,100% - 48px);margin-inline:auto}
+/* En-tête */
+.entete{position:fixed;inset:0 0 auto 0;z-index:50;background:color-mix(in srgb,var(--fond) 86%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s}
+.entete.bord{border-color:var(--trait)}
+.entete .conteneur{display:flex;align-items:center;justify-content:space-between;height:68px;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;font:800 19px/1 var(--titre);letter-spacing:-.01em;text-decoration:none}
+.logo i{width:14px;height:14px;border-radius:4px;background:var(--acc);display:block;transform:rotate(45deg)}
+.nav{display:flex;align-items:center;gap:28px;font-weight:500;font-size:15px}
+.nav a{text-decoration:none;color:var(--gris)}.nav a:hover{color:var(--encre)}
+.nav .btn{padding:12px 18px;font-size:15px;color:var(--acc-txt)}
+.tel{font-weight:600;color:var(--encre)!important}
+/* Héros avec avant / après piloté par le défilement */
+.heros{height:270vh;position:relative}
+.collant{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.45fr);align-items:center;gap:48px;padding:96px max(24px,calc((100vw - 1200px)/2)) 36px}
+.etiquette{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--gris);background:#fff;border:1px solid var(--trait);padding:7px 12px;border-radius:999px;margin-bottom:22px}
+.etiquette b{width:7px;height:7px;border-radius:50%;background:#22A45D;box-shadow:0 0 0 4px rgba(34,164,93,.15)}
+h1{font:800 clamp(32px,3.7vw,54px)/1.03 var(--titre);letter-spacing:-.035em;margin-bottom:22px;text-wrap:balance}
+.sous{font-size:18px;color:var(--gris);max-width:30em;margin-bottom:30px}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
+.avis{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--gris)}
+.avis .etoiles{color:var(--encre);letter-spacing:1px;font-size:15px}
+.scene{position:relative;justify-self:end;width:min(100%,calc((100svh - 150px) * var(--r)));aspect-ratio:var(--r);border-radius:22px;overflow:hidden;background:#ddd;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);isolation:isolate;user-select:none}
+.scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%}
+.scene .apres{clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
+.reflet{position:absolute;top:0;bottom:0;left:var(--p,0%);width:90px;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(255,255,255,.22));pointer-events:none;z-index:2}
+.ligne{position:absolute;top:0;bottom:0;left:var(--p,0%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 0 1px rgba(0,0,0,.08),0 0 18px rgba(255,255,255,.9);z-index:3}
+.outil{position:absolute;left:var(--p,0%);top:var(--oy,50%);z-index:4;transform:translate(calc(-1 * var(--ax)),-50%) rotate(var(--rot,0deg));filter:drop-shadow(0 10px 14px rgba(0,0,0,.35));transition:opacity .4s}
+.outil svg{display:block;width:var(--taille-outil,120px);height:auto}
+.marque{position:absolute;top:16px;z-index:5;font:700 12px/1 var(--texte);letter-spacing:.14em;padding:8px 11px;border-radius:999px;background:rgba(14,14,14,.72);color:#fff;backdrop-filter:blur(6px);transition:opacity .35s}
+.marque.av{right:16px}.marque.ap{left:16px;background:var(--acc);color:var(--acc-txt)}
+.jauge{position:absolute;right:16px;bottom:16px;z-index:5;width:92px;height:92px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 10px 30px -8px rgba(0,0,0,.4)}
+.jauge svg{position:absolute;inset:6px;width:80px;height:80px;transform:rotate(-90deg)}
+.jauge circle{fill:none;stroke-width:6}
+.jauge .fond-j{stroke:#EEE}.jauge .plein{stroke:var(--acc);stroke-linecap:round;stroke-dasharray:226.2;stroke-dashoffset:226.2}
+.jauge p{position:relative;text-align:center;font:800 20px/1 var(--titre);letter-spacing:-.02em}
+.jauge small{display:block;font:600 9px/1.2 var(--texte);letter-spacing:.02em;color:var(--gris);text-transform:uppercase;margin-top:3px}
+.indice{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:#fff;padding:9px 14px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(0,0,0,.35);transition:opacity .4s;white-space:nowrap}
+.indice svg{width:14px;height:14px;animation:bas 1.4s ease-in-out infinite}
+@keyframes bas{50%{transform:translateY(3px)}}
+/* Sections */
+section.bloc{padding:120px 0}
+.surtitre{font:600 13px/1 var(--texte);letter-spacing:.14em;text-transform:uppercase;color:var(--gris);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.surtitre::before{content:"";width:18px;height:3px;border-radius:2px;background:var(--acc)}
+h2{font:800 clamp(30px,3.6vw,50px)/1.05 var(--titre);letter-spacing:-.03em;max-width:18em;text-wrap:balance}
+.chiffres{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--trait);border-bottom:1px solid var(--trait)}
+.chiffre{padding:44px 28px}
+.chiffre+.chiffre{border-left:1px solid var(--trait)}
+.ch-val{font:800 clamp(44px,5.4vw,76px)/1 var(--titre);letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+.ch-val span+span{color:var(--acc)}
+.ch-lib{color:var(--gris);margin-top:10px}
+/* Calculateur */
+.calc-grille{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:28px;margin-top:48px;align-items:start}
+#calc{background:var(--carte);border:1px solid var(--trait);border-radius:22px;padding:34px;display:grid;gap:30px}
+.ctl{border:0;display:grid;gap:12px}
+.ctl legend,.ctl-tete label{font-weight:600;font-size:15px;margin-bottom:12px}
+.ctl-tete{display:flex;justify-content:space-between;align-items:baseline}
+.ctl-tete label{margin:0}
+.ctl output{font:800 22px/1 var(--titre);letter-spacing:-.02em}
+.segments{display:flex;flex-wrap:wrap;gap:8px}
+.seg input,.puce input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;padding:12px 16px;border:1.5px solid var(--trait);border-radius:12px;font-weight:500;font-size:15px;cursor:pointer;transition:all .18s;background:#fff}
+.seg input:checked+span{border-color:var(--encre);background:var(--encre);color:#fff}
+.seg input:focus-visible+span,.puce input:focus-visible+span{outline:3px solid var(--acc);outline-offset:2px}
+.puces{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.puce span{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:13px 14px;border:1.5px solid var(--trait);border-radius:12px;cursor:pointer;transition:all .18s;font-size:15px;background:#fff;height:100%}
+.puce b{font-weight:500}.puce i{font-style:normal;color:var(--gris);font-size:14px;white-space:nowrap}
+.puce input:checked+span{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,#fff);box-shadow:inset 0 0 0 1px var(--acc)}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--acc) var(--rp,30%),#ECEAE4 var(--rp,30%));outline:none;margin-top:6px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;border-radius:50%;background:#fff;border:3px solid var(--encre);cursor:grab;box-shadow:0 4px 10px rgba(0,0,0,.2)}
+input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;background:#fff;border:3px solid var(--encre);cursor:grab}
+.prix{position:sticky;top:96px;background:var(--encre);color:#fff;border-radius:22px;padding:34px;display:grid;gap:18px}
+.prix .lib{font-size:14px;color:rgba(255,255,255,.65);font-weight:500}
+.prix .montant{font:800 clamp(52px,6vw,84px)/1 var(--titre);letter-spacing:-.045em;font-variant-numeric:tabular-nums;color:#fff;display:flex;align-items:flex-start;gap:6px}
+.prix .montant small{font-size:.45em;margin-top:.18em;color:var(--acc)}
+.prix .note{font-size:14px;color:rgba(255,255,255,.65)}
+.prix .btn{justify-content:center;width:100%}
+.prix ul{list-style:none;display:grid;gap:8px;font-size:14px;color:rgba(255,255,255,.8);border-top:1px solid rgba(255,255,255,.14);padding-top:18px}
+.prix li{display:flex;gap:10px;align-items:center}.prix li::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
+.bump{animation:bump .35s ease}
+@keyframes bump{40%{transform:scale(1.035)}}
+/* Arguments */
+.args{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:48px}
+.arg{background:var(--carte);border:1px solid var(--trait);border-radius:22px;padding:34px;display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.arg.vu{opacity:1;transform:none}
+.arg .num{font:800 15px/1 var(--titre);width:44px;height:44px;border-radius:12px;background:var(--acc);color:var(--acc-txt);display:grid;place-items:center}
+.arg h3{font:700 22px/1.2 var(--titre);letter-spacing:-.015em;margin-bottom:8px}
+.arg p{color:var(--gris)}
+/* Questions */
+.faq{margin-top:40px;border-top:1px solid var(--trait);max-width:860px}
+.faq details{border-bottom:1px solid var(--trait)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:24px 0;font:700 20px/1.3 var(--titre);letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary i{flex:none;width:30px;height:30px;border-radius:50%;border:1.5px solid var(--trait);display:grid;place-items:center;font-style:normal;transition:transform .25s,background .25s}
+.faq details[open] summary i{transform:rotate(45deg);background:var(--acc);border-color:var(--acc);color:var(--acc-txt)}
+.faq details p{padding:0 0 24px;color:var(--gris);max-width:44em}
+/* Fin */
+.fin{background:var(--encre);color:#fff;border-radius:32px;padding:96px 48px;text-align:center;margin:0 24px 24px;position:relative;overflow:hidden}
+.fin h2{margin:0 auto 18px;font-size:clamp(36px,5.4vw,76px)}
+.fin mark{background:none;color:var(--acc)}
+.fin p{color:rgba(255,255,255,.7);margin-bottom:34px;font-size:18px}
+.pied{padding:28px 0 40px;color:var(--gris);font-size:14px}
+.pied .conteneur{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+/* Objet qui suit le défilement */
+.compagnon{position:fixed;left:0;top:0;z-index:40;pointer-events:none;opacity:0;transition:opacity .5s;will-change:transform}
+.compagnon svg{width:84px;height:84px;filter:drop-shadow(0 12px 16px rgba(0,0,0,.25))}
+/* Téléphone */
+@media (max-width:900px){
+  .nav a:not(.btn){display:none}
+  .entete .conteneur{height:60px}
+  .logo{font-size:17px}
+  .heros{height:250vh}
+  .collant{grid-template-columns:1fr;align-content:start;gap:16px;padding:78px 16px 16px}
+  .etiquette{margin-bottom:12px;font-size:12px;padding:6px 10px}
+  h1{font-size:clamp(28px,8vw,40px);margin-bottom:10px}
+  .sous{font-size:15px;margin-bottom:0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .heros .actions{display:none}
+  .scene{justify-self:stretch;width:100%;aspect-ratio:auto;height:calc(100svh - var(--haut-texte,250px) - 112px);min-height:300px;border-radius:18px}
+  .outil{--taille-outil:82px}
+  .jauge{width:76px;height:76px;right:12px;bottom:12px}.jauge svg{inset:5px;width:66px;height:66px}.jauge p{font-size:18px}
+  .marque{top:12px}.marque.av{right:12px}.marque.ap{left:12px}
+  .indice{bottom:14px;left:14px;transform:none;font-size:12px}
+  .barre-mobile{display:flex!important}
+  section.bloc{padding:80px 0}
+  .conteneur{width:calc(100% - 32px)}
+  .chiffres{grid-template-columns:1fr}
+  .chiffre{padding:26px 4px}.chiffre+.chiffre{border-left:0;border-top:1px solid var(--trait)}
+  .calc-grille{grid-template-columns:1fr;margin-top:32px}
+  #calc{padding:22px;gap:26px}
+  .puces{grid-template-columns:1fr}
+  .prix{position:sticky;top:auto;bottom:10px;padding:20px 22px;gap:10px;grid-template-columns:1fr auto;align-items:center;box-shadow:0 18px 40px -12px rgba(0,0,0,.5)}
+  .prix .lib,.prix .note{font-size:12px}
+  .prix .montant{font-size:44px}
+  .prix ul{display:none}
+  .prix .btn{grid-column:1/-1;padding:14px}
+  .args{grid-template-columns:1fr;margin-top:32px}
+  .arg{padding:24px;gap:16px}
+  .arg h3{font-size:19px}
+  .faq summary{font-size:17px;padding:20px 0}
+  .fin{margin:0 12px 12px;padding:64px 22px;border-radius:24px}
+  .compagnon svg{width:52px;height:52px}
+}
+.barre-mobile{display:none;position:absolute;left:16px;right:16px;bottom:16px;gap:10px}
+.barre-mobile .btn{flex:1;justify-content:center;padding:15px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.arg{opacity:1;transform:none}}
+
+/* Personnalisation : bandeau « proposition » en haut, logo long, contact */
+.bandeau{display:flex;align-items:center;justify-content:center;gap:12px;height:34px;padding:0 12px;background:var(--encre);color:#fff;font-size:13px;white-space:nowrap;overflow:hidden}
+.bandeau>span{min-width:0;overflow:hidden;text-overflow:ellipsis}.bandeau b{font-weight:600}.bandeau .bd2{color:rgba(255,255,255,.65)}
+.bandeau a{flex:none;background:var(--acc);color:var(--acc-txt);text-decoration:none;font-weight:600;padding:5px 11px;border-radius:999px;font-size:12px}
+.collant{padding-top:130px}
+section.bloc{scroll-margin-top:104px}.prix{top:120px}
+.logo{min-width:0}.logo span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:34vw}
+.logo i{flex:none}
+.tel-heros{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;color:var(--encre);text-decoration:none;border-bottom:2px solid var(--acc);padding-bottom:2px}
+.fin .contact{margin-top:26px;color:rgba(255,255,255,.7);font-size:15px}.fin .contact a{color:#fff}
+@media (max-width:900px){
+  .bandeau .bd2{display:none}.bandeau{justify-content:space-between;font-size:12px}
+  .collant{padding-top:108px}
+  .logo span{max-width:46vw}
 }
 </style>
 </head>
 <body>
-<div class="bandeau">Vorschau von <b>Immerweb</b> für Jörg Harms Haustechnik GmbH <a href="https://immerweb.com/?lang=de#prix">Ich will diese Website →</a><small>Inklusive: Sichtbarkeit bei Google und in der KI-Suche · automatische Bitten um Google-Bewertungen</small></div>
-<div style="position:relative">
-<nav><div class="wrap"><a class="logo" href="#"><i>JH</i><span>Jörg Harms Haustechnik GmbH</span></a><a class="mini" href="tel:+493882688334">Anrufen</a></div></nav>
-<header class="hero">
-  <img src="https://images.unsplash.com/photo-1676210134188-4c05dd172f89?auto=format&fit=crop&w=1600&q=70" alt="Sanitärinstallateur" fetchpriority="high">
-  <div class="wrap">
-    <span class="tag">Sanitärinstallateur in Dassow</span>
-    <h1>Jörg Harms Haustechnik GmbH</h1>
-    <p class="lead">Ihr Fachbetrieb in der Nähe, direkt erreichbar. Rufen Sie an, wir kümmern uns um den Rest.</p>
-    
-    <div class="btns"><a class="btn plein" href="tel:+493882688334">Anrufen<span>+49 38826 88334</span></a><a class="btn verre" href="mailto:info@haustechnik-harms.de">Angebot anfragen</a></div>
-    <ul class="puces"><li>Dassow und Umgebung</li><li>Angebot auf Anfrage</li></ul>
-  </div>
-  <span class="illus">Symbolbild</span>
-</header>
-</div>
-<main class="wrap">
-  <section>
-    <span class="kicker r">Sanitärinstallateur</span>
-    <h2 class="r">Was wir machen</h2>
-    <p class="sous r">Die Arbeiten, für die man uns am häufigsten ruft.</p>
-    <ul class="cartes"><li class="carte r" style="--d:0ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">01</span><b>Rohrbruch und Verstopfung</b></li><li class="carte r" style="--d:60ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">02</span><b>Bad und Sanitär</b></li><li class="carte r" style="--d:120ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">03</span><b>Boiler und Warmwasser</b></li><li class="carte r" style="--d:180ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">04</span><b>Armaturen</b></li><li class="carte r" style="--d:240ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">05</span><b>Leitungen erneuern</b></li><li class="carte r" style="--d:300ms"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h6v4H8v4a4 4 0 0 0 4 4h4v-2h4v6h-4v-2h-4a6 6 0 0 1-6-6V8H4z"/></svg></span><span class="num">06</span><b>Kleinaufträge nach Angebot</b></li></ul>
-  </section>
-  <section>
-    <span class="kicker r">Jörg Harms Haustechnik GmbH</span>
-    <h2 class="r">So läuft es ab</h2>
-    <ol class="etapes"><li class="r" style="--d:0ms"><span class="n">1</span><b>Sie rufen an</b><p>Sie erklären uns kurz, was Sie brauchen.</p></li><li class="r" style="--d:90ms"><span class="n">2</span><b>Wir schauen es an</b><p>Wir schlagen die passende Lösung mit klarer Angebot vor.</p></li><li class="r" style="--d:180ms"><span class="n">3</span><b>Erledigt</b><p>Die Arbeit wird sauber ausgeführt.</p></li></ol>
-  </section>
-  <section><div class="duo"><div class="bloc r"><h3>Einsatzgebiet</h3><p class="gros">Dassow und Umgebung</p><p class=muted>50 Ernst-Thälmann-Straße</p></div><div class="carte-map r"><span class="pin"><span><i></i>Dassow</span></span><iframe title="Einsatzgebiet" src="https://maps.google.com/maps?q=Jörg+Harms+Haustechnik+GmbH+Dassow&z=12&output=embed"></iframe></div></div></section>
-  <div class="avis r">
-    <div><div class="et">☆☆☆☆☆</div><h2>Ihre Meinung zählt</h2><p class="sous">Waren Sie bei uns? Sagen Sie es in einer Minute auf Google.</p></div>
-    <a href="https://www.google.com/maps/search/?api=1&query=Jörg+Harms+Haustechnik+GmbH+Dassow" rel="nofollow">Google-Bewertung schreiben →</a>
-  </div>
-</main>
-<div class="fin">
-  <div class="wrap">
-    <span class="kicker">Sanitärinstallateur</span>
-    <h2>Sprechen wir über Ihr Projekt</h2>
-    <p class="sous">Ein Anruf oder eine Nachricht genügt: Wir sind gerne für Sie da.</p>
-    <div class="btns"><a class="btn plein" href="tel:+493882688334">Anrufen<span>+49 38826 88334</span></a><a class="btn verre" href="mailto:info@haustechnik-harms.de">Angebot anfragen</a></div>
-    <div class="coord">
-      <span>Anrufen · <a href="tel:+493882688334">+49 38826 88334</a></span>
-      <span>E-mail · <a href="mailto:info@haustechnik-harms.de">info@haustechnik-harms.de</a></span>
-      <span>Adresse · 50 Ernst-Thälmann-Straße, Dassow</span>
-      <span><a href="https://www.google.com/maps/search/?api=1&query=Jörg+Harms+Haustechnik+GmbH+Dassow" rel="nofollow">Auf Google Maps ansehen →</a></span>
+<header class="entete" id="entete">
+  <div class="bandeau"><span><span class="bd1">Website-Vorschlag für <b>Jörg Harms Haustechnik GmbH</b></span><span class="bd2"> · Fotos, Texte und Beispielpreise, gemeinsam mit Ihnen angepasst</span></span><a href="https://wa.me/34632897517?text=Das%20will%20ich%20%3A%20J%C3%B6rg%20Harms%20Haustechnik%20GmbH" target="_blank" rel="noopener">Das will ich →</a></div>
+  <div class="conteneur">
+  <a class="logo" href="#"><i></i><span>Jörg Harms Haustechnik GmbH</span></a>
+  <nav class="nav"><a href="#prix">Preise</a><a href="#pourquoi">Warum wir</a><a href="#questions">Fragen</a><a class="tel" href="tel:+493882688334">+49 38826 88334</a><a class="btn" href="#prix">Mein Preis</a></nav>
+</div></header>
+
+<main>
+<section class="heros" id="heros">
+  <div class="collant">
+    <div class="texte" id="texte-heros">
+      <p class="etiquette"><b></b>Dassow und Umgebung · Bad</p>
+      <h1>Ihr Bad wie neu. Ihr Preis <mark>in 30 Sekunden</mark>.</h1>
+      <p class="sous">Rückbau, Sanitär, Fliesen, bodengleiche Dusche. Ein Ansprechpartner vom ersten Termin bis zur Fertigstellung.</p>
+      <div class="actions" style="margin-top:30px">
+        <a class="btn" href="#prix">Meinen Preis berechnen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="tel-heros" href="tel:+493882688334">Anrufen · +49 38826 88334</a>
+      </div>
+    </div>
+    <div class="scene" id="scene" style="--ax:84%">
+      <img class="avant" src="/av/salle-de-bain/avant.webp" alt="Badsanierung: vorher" width="1600" height="1207">
+      <img class="apres" src="/av/salle-de-bain/apres.webp" alt="Badsanierung: nachher" width="1600" height="1207">
+      <div class="reflet"></div><div class="ligne"></div>
+      <div class="outil" id="outil"><svg viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+    <rect x="6" y="50" width="40" height="20" rx="10" fill="#0E9F8E" stroke="#111" stroke-width="3"/>
+    <path d="M46 60 H66" stroke="#111" stroke-width="6"/>
+    <path d="M66 18 H100 V102 H66 Z" fill="#e6e6e6" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M100 22 h7 v8 h-7 M100 38 h7 v8 h-7 M100 54 h7 v8 h-7 M100 70 h7 v8 h-7 M100 86 h7 v8 h-7" fill="#111" stroke="#111" stroke-width="2"/></svg></div>
+      <span class="marque ap" id="m-ap">NACHHER</span><span class="marque av" id="m-av">VORHER</span>
+      <div class="jauge" aria-live="off"><svg viewBox="0 0 80 80"><circle class="fond-j" cx="40" cy="40" r="36"/><circle class="plein" id="anneau" cx="40" cy="40" r="36"/></svg><p><span id="pct">0</span>%<small>saniert</small></p></div>
+      <p class="indice" id="indice"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><path d="M12 4v16M6 14l6 6 6-6"/></svg>Scrollen Sie, um das Ergebnis zu sehen</p>
     </div>
   </div>
-</div>
-<footer>© Jörg Harms Haustechnik GmbH · Symbolbild : Unsplash</footer>
-<div class="collant"><a href="tel:+493882688334">Anrufen</a></div>
+</section>
+
+<section class="bloc" style="padding-top:40px"><div class="conteneur">
+  <div class="chiffres"><div class="chiffre"><p class="ch-val"><span class="compte" data-fin="30" data-dec="0">0</span><span> Sek.</span></p><p class="ch-lib">bis zu Ihrem Preis, ohne auf einen Rückruf zu warten</p></div><div class="chiffre"><p class="ch-val"><span class="compte" data-fin="24" data-dec="0">0</span><span> Std./Tag</span></p><p class="ch-lib">für Ihre Anfrage, auch am Sonntag</p></div><div class="chiffre"><p class="ch-val"><span class="compte" data-fin="1" data-dec="0">0</span><span> Klick</span></p><p class="ch-lib">und Sie rufen uns an oder schreiben uns</p></div></div>
+</div></section>
+
+<section class="bloc" id="prix" style="padding-top:40px"><div class="conteneur">
+  <p class="surtitre">Live-Preisrechner</p>
+  <h2>Wählen Sie aus, der Preis <mark>ändert sich sofort</mark>.</h2>
+  <div class="calc-grille">
+    <form id="calc" onsubmit="return false"><div class="ctl"><div class="ctl-tete"><label for="surface">Raumfläche</label><output id="surface-val">6 m²</output></div>
+      <input type="range" id="surface" name="surface" min="3" max="15" step="0.5" value="6" data-unite="m²"></div><fieldset class="ctl"><legend>Ausführung</legend><div class="segments"><label class="seg"><input type="radio" name="gamme" value="1" checked><span>Basis</span></label><label class="seg"><input type="radio" name="gamme" value="1.25" ><span>Komfort</span></label><label class="seg"><input type="radio" name="gamme" value="1.6" ><span>Premium</span></label></div></fieldset><fieldset class="ctl"><legend>Ausstattung</legend><div class="puces"><label class="puce"><input type="checkbox" name="extras" value="1900"><span><b>Bodengleiche Dusche</b><i>+ 1.900 €</i></span></label><label class="puce"><input type="checkbox" name="extras" value="950"><span><b>Doppelwaschtisch</b><i>+ 950 €</i></span></label><label class="puce"><input type="checkbox" name="extras" value="780"><span><b>Wand-WC</b><i>+ 780 €</i></span></label><label class="puce"><input type="checkbox" name="extras" value="450"><span><b>Handtuchheizkörper</b><i>+ 450 €</i></span></label></div></fieldset></form>
+    <aside class="prix" id="boite-prix">
+      <div><p class="lib">Ihr geschätzter Preis</p>
+      <p class="montant"><span id="montant">0</span><small>€</small></p>
+      <p class="note">Material und Einbau · Beispielpreis</p></div>
+      <a class="btn" href="tel:+493882688334">Diesen Preis anfragen</a>
+      <ul><li>Schnelle Antwort</li><li>Keine Online-Zahlung</li><li>Preis wird vor jedem Einsatz bestätigt</li></ul>
+    </aside>
+  </div>
+</div></section>
+
+<section class="bloc" id="pourquoi" style="padding-top:40px"><div class="conteneur">
+  <p class="surtitre">Warum wir</p>
+  <h2>Was Sie bei uns bekommen, <mark>und beim Billigangebot nicht</mark>.</h2>
+  <div class="args"><article class="arg"><span class="num">01</span><div><h3>Ein Ansprechpartner</h3><p>Sanitär, Fliesen, Feinarbeiten: ein Team, ein Angebot, ein Verantwortlicher.</p></div></article><article class="arg"><span class="num">02</span><div><h3>Dauer von Anfang an klar</h3><p>Sie wissen vor der Unterschrift, wie viele Tage Sie ohne Bad sind.</p></div></article><article class="arg"><span class="num">03</span><div><h3>Sie entscheiden alles</h3><p>Fliesen, Möbel, Armaturen: Wir beraten, Sie entscheiden.</p></div></article><article class="arg"><span class="num">04</span><div><h3>Sorgfältige Abdichtung</h3><p>Was man nicht sieht, wird genauso gut gemacht wie das, was man sieht.</p></div></article></div>
+</div></section>
+
+<section class="bloc" id="questions" style="padding-top:40px"><div class="conteneur">
+  <p class="surtitre">Häufige Fragen</p>
+  <h2>Vielleicht fragen Sie sich…</h2>
+  <div class="faq"><details open><summary>Wie lange bin ich ohne Bad?<i>+</i></summary><p>Für ein Bad mit 6 m² rechnen Sie meist mit ein bis zwei Wochen.</p></details><details><summary>Kann die Badewanne durch eine Dusche ersetzt werden?<i>+</i></summary><p>Ja, das ist der häufigste Wunsch, mit bodengleicher Dusche.</p></details><details><summary>Gibt es Zuschüsse?<i>+</i></summary><p>Für einen altersgerechten Umbau gibt es Förderungen. Wir sagen Ihnen, wo.</p></details><details><summary>Sind die Fliesen im Preis enthalten?<i>+</i></summary><p>Ja, Material und Verlegung inklusive, je nach gewählter Ausstattung.</p></details></div>
+</div></section>
+
+<section class="fin">
+  <h2>Ihr Preis ist nur <mark>30 Sekunden</mark> entfernt.</h2>
+  <p>Drei Klicks, und Sie haben noch am selben Tag eine Antwort.</p>
+  <a class="btn" href="#prix">Meinen Preis berechnen <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  <p class="contact"><a href="tel:+493882688334">+49 38826 88334</a> · <a href="mailto:info@haustechnik-harms.de">info@haustechnik-harms.de</a> · Ernst-Thälmann-Straße 50, Dassow</p>
+</section>
+</main>
+<footer class="pied"><div class="conteneur"><span>Jörg Harms Haustechnik GmbH · Badsanierung · Dassow · +49 38826 88334 · Ernst-Thälmann-Straße 50</span><span>Website-Vorschlag von Immerweb · Beispielpreise</span></div></footer>
+
+<div class="compagnon" id="compagnon"><svg viewBox="0 0 120 120" width="84" height="84" aria-hidden="true">
+    <rect x="6" y="50" width="40" height="20" rx="10" fill="#0E9F8E" stroke="#111" stroke-width="3"/>
+    <path d="M46 60 H66" stroke="#111" stroke-width="6"/>
+    <path d="M66 18 H100 V102 H66 Z" fill="#e6e6e6" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M100 22 h7 v8 h-7 M100 38 h7 v8 h-7 M100 54 h7 v8 h-7 M100 70 h7 v8 h-7 M100 86 h7 v8 h-7" fill="#111" stroke="#111" stroke-width="2"/></svg></div>
+
 <script>
-const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{threshold:.12});
-document.querySelectorAll('.r').forEach(s=>io.observe(s));
-const c=document.querySelector('.collant'),h=document.querySelector('.hero');
-if(c&&h)new IntersectionObserver(([x])=>c.classList.toggle('on',!x.isIntersecting),{threshold:0}).observe(h);
+(function(){
+const heros=document.getElementById('heros'), scene=document.getElementById('scene');
+const outil=document.getElementById('outil'), pct=document.getElementById('pct'), anneau=document.getElementById('anneau');
+const mAv=document.getElementById('m-av'), mAp=document.getElementById('m-ap'), indice=document.getElementById('indice');
+const comp=document.getElementById('compagnon'), entete=document.getElementById('entete'), texteH=document.getElementById('texte-heros');
+const ancres=[...document.querySelectorAll('.surtitre,.fin')]; let cx=0, cy=0;
+const INTRO=0.16; let intro=0, cible=0, courant=0, debut=performance.now();
+function hautTexte(){ if(innerWidth<=900){ scene.parentElement.style.setProperty('--haut-texte', (texteH.offsetHeight+30)+'px'); } }
+hautTexte(); addEventListener('resize',hautTexte);
+function avance(){ const total=heros.offsetHeight-innerHeight; const y=scrollY-heros.offsetTop; return Math.min(1,Math.max(0,y/(total*0.82))); }
+function boucle(now){
+  const e=Math.min(1,(now-debut)/1400); intro=INTRO*(1-Math.pow(1-e,3));
+  const t=avance(); cible= t>0 ? INTRO+(1-INTRO)*t : intro;
+  courant+= (cible-courant)*0.16; if(Math.abs(cible-courant)<0.0005) courant=cible;
+  const p=courant*100;
+  scene.style.setProperty('--p',p.toFixed(2)+'%');
+  scene.style.setProperty('--oy',(50+Math.sin(courant*Math.PI*4)*14).toFixed(2)+'%');
+  scene.style.setProperty('--rot',(Math.sin(courant*Math.PI*6)*6).toFixed(2)+'deg');
+  pct.textContent=Math.round(p); anneau.style.strokeDashoffset=(226.2*(1-courant)).toFixed(1);
+  mAv.style.opacity=courant>0.9?0:1; mAp.style.opacity=courant<0.08?0:1;
+  indice.style.opacity=t>0.04?0:1; outil.style.opacity=courant>0.995?0:1;
+  const mob=innerWidth<=900, larg=mob?52:84; let cib=null;
+  for(const a of ancres){ const r=a.getBoundingClientRect(); if(r.top<innerHeight*0.62) cib={a,r}; }
+  if(cib && cib.r.bottom>-40){
+    let tx,ty;
+    if(cib.a.classList.contains('fin')){ tx=cib.r.right-larg-(mob?16:44); ty=cib.r.top+(mob?14:40); }
+    else { const droite=(innerWidth+Math.min(1200,innerWidth-(mob?32:48)))/2; tx=droite-larg-(mob?0:24); ty=cib.r.top+(mob?-20:28); }
+    if(!cx){ cx=tx; cy=ty+80; }
+    const dx=tx-cx, dy=ty-cy; cx+=dx*0.12; cy+=dy*0.12;
+    const tilt=Math.max(-35,Math.min(35,dy*0.25+dx*0.08)), bob=Math.sin(now/600)*4;
+    comp.style.opacity=1; comp.style.transform='translate('+cx.toFixed(1)+'px,'+(cy+bob).toFixed(1)+'px) rotate('+(tilt-12).toFixed(1)+'deg)';
+  } else { comp.style.opacity=0; }
+  entete.classList.toggle('bord',scrollY>10);
+  requestAnimationFrame(boucle);
+}
+requestAnimationFrame(boucle);
+const LOC="de-DE";
+const io=new IntersectionObserver((es)=>es.forEach(en=>{ if(!en.isIntersecting) return; io.unobserve(en.target);
+  const el=en.target, fin=parseFloat(el.dataset.fin), t0=performance.now();
+  (function anim(now){ const k=Math.min(1,(now-t0)/1600), v=fin*(1-Math.pow(1-k,4)); el.textContent=Math.round(v).toLocaleString(LOC); if(k<1) requestAnimationFrame(anim); })(t0);
+}),{threshold:.5});
+document.querySelectorAll('.compte').forEach(c=>io.observe(c));
+const io2=new IntersectionObserver((es)=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('vu'); io2.unobserve(en.target);} }),{threshold:.2});
+document.querySelectorAll('.arg').forEach((a,i)=>{ a.style.transitionDelay=(i%2)*90+'ms'; io2.observe(a); });
+// calculateur : tarifs d'EXEMPLE de la démo (metiers.js)
+function lire(){const f=document.getElementById('calc');const v={};
+v.surface=parseFloat(f.querySelector('#surface').value);
+v.gamme=parseFloat(f.querySelector('input[name="gamme"]:checked').value);
+v.extras=[...f.querySelectorAll('input[name="extras"]:checked')].reduce((a,i)=>a+parseFloat(i.value),0);
+return v;}
+const calculer=(v) => Math.max(4900, v.surface * 1050) * v.gamme + v.extras;
+const montant=document.getElementById('montant'), boite=document.getElementById('boite-prix'); let affiche=0, anim=null;
+function majCurseurs(){ document.querySelectorAll('#calc input[type=range]').forEach(r=>{ const k=(r.value-r.min)/(r.max-r.min)*100; r.style.setProperty('--rp',k+'%');
+  document.getElementById(r.id+'-val').textContent=String(r.value).replace('.',',')+' '+r.dataset.unite; }); }
+function maj(){ majCurseurs(); const brut=calculer(lire()); const cibleP= brut<100 ? Math.round(brut) : Math.round(brut/5)*5; const dep=affiche, t0=performance.now(); cancelAnimationFrame(anim);
+  boite.classList.remove('bump'); void boite.offsetWidth; boite.classList.add('bump');
+  (function a(now){ const k=Math.min(1,(now-t0)/450); affiche=dep+(cibleP-dep)*(1-Math.pow(1-k,3));
+    montant.textContent=Math.round(affiche).toLocaleString(LOC); if(k<1) anim=requestAnimationFrame(a); })(t0); }
+document.getElementById('calc').addEventListener('input',maj); maj();
+})();
 </script>
-<script data-goatcounter="https://immerweb.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
