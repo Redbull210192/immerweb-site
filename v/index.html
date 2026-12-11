@@ -231,7 +231,7 @@ ${inter || aff ? `<div class="collant"><a href="tel:${inter ? '+' + inter : esc(
   const g = document.createElement('script'); g.async = true; g.src = '//gc.zgo.at/count.js'; g.dataset.goatcounter = 'https://immerweb.goatcounter.com/count'; document.body.appendChild(g);
   try {
     if (!/^[a-z0-9-]+$/.test(slug) || !/^[a-z0-9]+$/.test(lot)) throw 0;
-    const [X, D] = await Promise.all([fetch('t.json?v=b9ca8fe9').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
+    const [X, D] = await Promise.all([fetch('t.json?v=e9335c37').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
     const d = D[slug]; if (!d) throw 0;
     rendu(d, X); document.body.classList.add('pret');
   } catch (e) { location.replace('https://immerweb.com/exemples/'); }
