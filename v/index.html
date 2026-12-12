@@ -148,6 +148,8 @@ function rendu(d, X) {
   const nom = (d.n || '').trim(), ville = (d.v || '').trim();
   const metier = (X.METIER[lg] || {})[ty] || X.METIER[lg].builder;
   let services = ((X.SERVICES[lg] || {})[ty] || (X.SERVICES[lg] || {})[gr] || X.SERVICES[lg].builder).slice();
+  // 12/12 : un barbier ne propose ni coupe femme ni mèches
+  if (ty === 'hairdresser' && /barb(er|ier|iere|eria|ería|ershop)/i.test(nom) && (X.SERVICES[lg] || {}).barber) services = X.SERVICES[lg].barber.slice();
   if (lg === 'de' && p !== 'CH') {
     const rem = s => typeof s === 'string' ? s.replace(/Fussboden/g, 'Fußboden').replace(/nach Mass/g, 'nach Maß').replace(/aussen/g, 'außen').replace(/klarer Offerte/g, 'einem klaren Angebot').replace(/Offerte/g, 'Angebot') : Array.isArray(s) ? s.map(rem) : s;
     services = services.map(rem); for (const k in t) t[k] = rem(t[k]);
@@ -172,7 +174,7 @@ function rendu(d, X) {
   if (inter && mob) btn += `<a class="btn wa" href="https://wa.me/${inter}">${t.wa}</a>`;
   if (mail) btn += `<a class="btn verre" href="mailto:${esc(mail)}">${t.devis}</a>`;
   if (!btn) btn = `<a class="btn plein" href="${maps}">${t.fiche}</a>`;
-  const puces = [zone].filter(Boolean); if (hor.length) puces.push(hor[0][0] + ' · ' + hor[0][1]); puces.push(t.devis_sr);
+  const puces = [zone].filter(Boolean); if (hor.length) puces.push(hor[0][0] + ' · ' + hor[0][1]); if (genre === 'artisan' || genre === 'garage') puces.push(t.devis_sr);
   const cartes = services.map((s, i) => `<li class="carte r" style="--d:${i * 60}ms"><span class="ico">${icone}</span><span class="num">${String(i + 1).padStart(2, '0')}</span><b>${esc(s)}</b></li>`).join('');
   const ee = genre === 'garage' ? [t.g1, t.g2, t.g3] : (genre === 'artisan' || genre === 'accueil') ? [t.e1, t.e2, t.e3] : [t.c1 || t.e1, t.c2 || t.e2, t.c3 || t.e3];
   const etapes = ee.map((e, i) => `<li class="r" style="--d:${i * 90}ms"><span class="n">${i + 1}</span><b>${esc(e[0])}</b><p>${esc(e[1])}</p></li>`).join('');
@@ -234,7 +236,7 @@ ${inter || aff ? `<div class="collant"><a href="tel:${inter ? '+' + inter : esc(
   const g = document.createElement('script'); g.async = true; g.src = '//gc.zgo.at/count.js'; g.dataset.goatcounter = 'https://immerweb.goatcounter.com/count'; document.body.appendChild(g);
   try {
     if (!/^[a-z0-9-]+$/.test(slug) || !/^[a-z0-9]+$/.test(lot)) throw 0;
-    const [X, D] = await Promise.all([fetch('t.json?v=05231e4b').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
+    const [X, D] = await Promise.all([fetch('t.json?v=17136794').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
     const d = D[slug]; if (!d) throw 0;
     rendu(d, X); document.body.classList.add('pret');
   } catch (e) { location.replace('https://immerweb.com/exemples/'); }
