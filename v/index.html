@@ -141,7 +141,10 @@ function horaires(oh, t) {
 function rendu(d, X) {
   const lg = X.T[d.l] ? d.l : 'en'; const p = d.p || '';
   let t = Object.assign({}, X.T[lg]); const ty = d.m || 'builder';
-  const gr = X.GROUPE[ty] || 'builder'; const genre = gr === 'car_repair' ? 'garage' : ART.has(gr) ? 'artisan' : 'commerce';
+  const gr = X.GROUPE[ty] || 'builder';
+  // 11/12 : métiers de l'accueil (hôtel, camping, restaurant, café, musée) : leurs textes (t.accueil) remplacent ceux des artisans
+  const AC = (t.accueil || {})[gr]; if (AC) t = Object.assign(t, t.accueil._, AC);
+  const genre = AC ? 'accueil' : gr === 'car_repair' ? 'garage' : ART.has(gr) ? 'artisan' : 'commerce';
   const nom = (d.n || '').trim(), ville = (d.v || '').trim();
   const metier = (X.METIER[lg] || {})[ty] || X.METIER[lg].builder;
   let services = ((X.SERVICES[lg] || {})[ty] || (X.SERVICES[lg] || {})[gr] || X.SERVICES[lg].builder).slice();
@@ -155,9 +158,9 @@ function rendu(d, X) {
   const [aff, inter, mob] = tel(d, X);
   const hor = horaires(d.h || '', t);
   const adr = (d.a || '').trim(), mail = (d.e || '').split(/[\s;,]+/)[0] || '';
-  const zone = ville ? t.alentours.replace('{v}', ville) : '';
+  const zone = ville ? (AC ? ville : t.alentours.replace('{v}', ville)) : '';
   const titre = (ville ? t.intro : t.intro_sv).replace('{m}', metier).replace('{v}', ville);
-  const lead = genre === 'garage' ? t.lead_g : genre === 'artisan' ? t.lead : (t.lead_c || t.lead);
+  const lead = genre === 'garage' ? t.lead_g : (genre === 'artisan' || genre === 'accueil') ? t.lead : (t.lead_c || t.lead);
   const init = (nom.match(/[\p{L}\p{N}]+/gu) || []).slice(0, 2).map(w => w[0]).join('').toUpperCase() || '•';
   const icone = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">' + (X.ICONES[gr] || X.ICONES.builder) + '</svg>';
   const q = encodeURIComponent((nom + ' ' + ville).trim());
@@ -171,7 +174,7 @@ function rendu(d, X) {
   if (!btn) btn = `<a class="btn plein" href="${maps}">${t.fiche}</a>`;
   const puces = [zone].filter(Boolean); if (hor.length) puces.push(hor[0][0] + ' · ' + hor[0][1]); puces.push(t.devis_sr);
   const cartes = services.map((s, i) => `<li class="carte r" style="--d:${i * 60}ms"><span class="ico">${icone}</span><span class="num">${String(i + 1).padStart(2, '0')}</span><b>${esc(s)}</b></li>`).join('');
-  const ee = genre === 'garage' ? [t.g1, t.g2, t.g3] : genre === 'artisan' ? [t.e1, t.e2, t.e3] : [t.c1 || t.e1, t.c2 || t.e2, t.c3 || t.e3];
+  const ee = genre === 'garage' ? [t.g1, t.g2, t.g3] : (genre === 'artisan' || genre === 'accueil') ? [t.e1, t.e2, t.e3] : [t.c1 || t.e1, t.c2 || t.e2, t.c3 || t.e3];
   const etapes = ee.map((e, i) => `<li class="r" style="--d:${i * 90}ms"><span class="n">${i + 1}</span><b>${esc(e[0])}</b><p>${esc(e[1])}</p></li>`).join('');
   const liHor = hor.map(([j, h]) => `<tr><td>${esc(j)}</td><td>${esc(h)}</td></tr>`).join('');
   const ld = {'@context': 'https://schema.org', '@type': X.SCHEMA[gr] || 'LocalBusiness', name: nom, description: titre + '. ' + lead,
@@ -208,7 +211,7 @@ function rendu(d, X) {
   <div class="avis r"><div><div class="et">☆☆☆☆☆</div><h2>${t.avis_t}</h2><p class="sous">${t.avis_sous}</p></div><a href="${maps}" rel="nofollow">${t.avis_btn} →</a></div>
 </main>
 <div class="fin"><div class="wrap">
-  <span class="kicker">${esc(metier)}</span><h2>${t.contact}</h2><p class="sous">${t.contact_sous}</p>
+  <span class="kicker">${esc(metier)}</span><h2>${((genre === 'garage' || genre === 'commerce') && {fr:'Contactez-nous',en:'Get in touch',es:'Contáctenos',it:'Contattateci',de:'Kontaktieren Sie uns',nl:'Neem contact op',pt:'Fale connosco',pl:'Skontaktuj się z nami',cs:'Kontaktujte nás',sv:'Kontakta oss',da:'Kontakt os',nb:'Kontakt oss',fi:'Ota yhteyttä',ja:'お問い合わせ',tr:'Bize ulaşın',ro:'Contactați-ne',hu:'Lépjen kapcsolatba velünk',sk:'Kontaktujte nás',sl:'Kontaktirajte nas'}[lg]) || t.contact}</h2><p class="sous">${t.contact_sous}</p>
   <div class="btns">${btn}</div>
   <div class="coord">
     ${aff ? `<span>${t.appel} · <a href="tel:${inter ? '+' + inter : esc(aff.replace(/[^\d+]/g, ''))}">${esc(aff)}</a></span>` : ''}
@@ -231,7 +234,7 @@ ${inter || aff ? `<div class="collant"><a href="tel:${inter ? '+' + inter : esc(
   const g = document.createElement('script'); g.async = true; g.src = '//gc.zgo.at/count.js'; g.dataset.goatcounter = 'https://immerweb.goatcounter.com/count'; document.body.appendChild(g);
   try {
     if (!/^[a-z0-9-]+$/.test(slug) || !/^[a-z0-9]+$/.test(lot)) throw 0;
-    const [X, D] = await Promise.all([fetch('t.json?v=e9335c37').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
+    const [X, D] = await Promise.all([fetch('t.json?v=05231e4b').then(r => r.json()), fetch('d/' + lot + '.json').then(r => r.json())]);
     const d = D[slug]; if (!d) throw 0;
     rendu(d, X); document.body.classList.add('pret');
   } catch (e) { location.replace('https://immerweb.com/exemples/'); }
