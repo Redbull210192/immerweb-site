@@ -6,7 +6,7 @@ Source: https://immerweb.com — updated 2026-11-23. Only verifiable facts below
 
 - What: Immerweb builds "immersive websites". The photos of a place become a film that moves forward as the visitor scrolls the page, and a complete website is built around it (rooms or services, gallery, contact, direct booking). Classic websites (no film) are also available at the same price.
 - Who it is for: bed and breakfasts (chambres d'hôtes), holiday cottages (gîtes), B&Bs, hotels and boutique hotels, chalets, villas, vacation rentals, campsites, glamping and cabins, and also restaurants, shops, craftspeople, studios and any local business with a place to show.
-- Price: EUR 290 one-off for the creation, then EUR 29 per month (hosting, edits, seasonal updates and Google SEO included). The EUR 29 monthly price is locked for life. Customers are free to stop whenever they want; the site stays online at its address.
+- Price: EUR 29 per month, all-inclusive: creation, hosting, edits, seasonal updates and Google SEO. No creation fee. The EUR 29 monthly price is locked for life. Customers are free to stop whenever they want; the site stays online at its address.
 - Delivery: online within 72 hours after the photos are received. A free preview is prepared first.
 - Address: name.immerweb.com, or the customer's own domain name.
 - Photos: the film always starts from the customer's real photos (website, Google Business Profile, Instagram or phone). AI adds camera movement and light; it does not invent places.
@@ -29,7 +29,7 @@ Source: https://immerweb.com — updated 2026-11-23. Only verifiable facts below
 
 - Quoi : Immerweb crée des « sites immersifs ». Les photos du lieu deviennent un film qui avance quand on fait défiler la page, avec tout le site autour (chambres ou prestations, galerie, contact, réservation directe). Sites classiques possibles, au même prix.
 - Pour qui : chambres d’hôtes, gîtes, B&B, hôtels et boutique hotels, chalets, villas, locations de vacances, campings, glamping, cabanes, mais aussi restaurants, boutiques, artisans, studios, toute entreprise locale.
-- Prix : 290 € une fois, puis 29 €/mois (hébergement, modifications, référencement Google compris). Le prix de 29 € reste bloqué à vie. Libre d’arrêter quand on veut ; le site reste en ligne.
+- Prix : 29 €/mois tout compris (création, hébergement, modifications, référencement Google). Sans frais de création. Le prix de 29 € reste bloqué à vie. Libre d’arrêter quand on veut ; le site reste en ligne.
 - Délai : en ligne sous 72 h après réception des photos, après un aperçu gratuit.
 - Adresse : nom.immerweb.com ou votre propre nom de domaine.
 - Société : RBBLG LIMITED (Royaume-Uni). Contact : contact@immerweb.com
@@ -50,12 +50,12 @@ Bed and breakfasts, holiday cottages, guesthouses, hotels and boutique hotels, c
 The live EXO demo: immerweb.com/demo/exo/. A client hotel website: quattrocuori.immerweb.com.
 
 **Does Immerweb also build classic websites?**  
-Yes, if you prefer a website without the film, at the same price: €290 then €29 per month.
+Yes, if you prefer a website without the film, at the same price: €29 per month all-inclusive.
 
 ### Pricing
 
 **How much does a website for a holiday cottage or B&B cost?**  
-With Immerweb: €290 one-off for the creation, then €29 per month for hosting, edits and Google SEO. From a web agency, a showcase website costs a median of €5,200 (La Fabrique du Net, July 2026), plus €80 to €150 per month for maintenance.
+With Immerweb: €29/month all-inclusive (creation, hosting, edits and Google SEO). No creation fee, free to stop whenever you want. From a web agency, a showcase website costs a median of €5,200 (La Fabrique du Net, July 2026), plus €80 to €150 per month for maintenance.
 
 **What does the €29 monthly plan include?**  
 Hosting, a yourname.immerweb.com address (or your own domain), edits to texts, photos and rates, seasonal updates, and SEO for Google and AI-powered search engines.
@@ -67,7 +67,7 @@ It stays locked for life as long as your plan continues.
 Yes, you are free to stop whenever you want, with a simple email. Your site stays online at its address; only SEO, edits and updates stop.
 
 **How do I pay?**  
-Online, by card, through Stripe. The €290 is paid when you order, and the monthly plan starts on day 31.
+Online, by card, through Stripe. There is no creation fee: the €29/month all-inclusive plan is charged monthly, and you are free to stop whenever you want.
 
 ### Timing and how it works
 
@@ -109,7 +109,7 @@ Keep them: platforms help you get discovered, and your website welcomes loyal gu
 ### Choosing your website
 
 **What is the best website for a bed and breakfast?**  
-A website in your own name, beautiful on mobile, that makes people feel the place (a film rather than a simple gallery), ranks well on Google and lets guests book direct. That is what Immerweb offers for €290 then €29 per month.
+A website in your own name, beautiful on mobile, that makes people feel the place (a film rather than a simple gallery), ranks well on Google and lets guests book direct. That is what Immerweb offers for €29 per month all-inclusive.
 
 **What is the difference between an immersive website and a classic one?**  
 On a classic website, you see still photos. On an immersive website, a film in one continuous shot moves forward as you scroll: visitors feel as if they are touring the place.
@@ -134,12 +134,12 @@ Aux chambres d’hôtes, gîtes, B&B, hôtels et boutique hotels, chalets, villa
 La démo réelle EXO : immerweb.com/demo/exo/. Un exemple de site client d’hôtel : quattrocuori.immerweb.com.
 
 **Immerweb fait-il aussi des sites classiques ?**  
-Oui, si vous préférez un site sans film, au même prix : 290 € puis 29 € par mois.
+Oui, si vous préférez un site sans film, au même prix : 29 € par mois tout compris.
 
 ### Prix
 
 **Combien coûte un site pour un gîte ou une chambre d’hôtes ?**  
-Avec Immerweb : 290 € une seule fois pour la création, puis 29 € par mois pour l’hébergement, les modifications et le référencement Google. En agence, un site vitrine coûte en médiane 5 200 € (La Fabrique du Net, juillet 2026), plus 80 à 150 € par mois de maintenance.
+Avec Immerweb : 29 €/mois tout compris (création, hébergement, modifications et référencement Google). Pas de frais de création, libre d’arrêter quand vous voulez. En agence, un site vitrine coûte en médiane 5 200 € (La Fabrique du Net, juillet 2026), plus 80 à 150 € par mois de maintenance.
 
 **Que comprend l’abonnement de 29 € par mois ?**  
 L’hébergement, l’adresse nom.immerweb.com (ou l’affichage sur votre propre domaine), les modifications de textes, photos et tarifs, les mises à jour de saison et le référencement sur Google et sur les moteurs de recherche à intelligence artificielle.
@@ -151,7 +151,7 @@ Non. Le prix de 29 € par mois reste bloqué à vie tant que l’abonnement con
 Oui, vous êtes libre d’arrêter quand vous voulez, par simple mail. Votre site reste en ligne à son adresse ; seuls le référencement, les modifications et les mises à jour s’arrêtent.
 
 **Comment se passe le paiement ?**  
-En ligne, par carte, via Stripe. Les 290 € sont payés à la commande, l’abonnement commence le 31e jour.
+En ligne, par carte, via Stripe. Pas de frais de création : l’abonnement de 29 €/mois tout compris est prélevé chaque mois, libre d’arrêter quand vous voulez.
 
 ### Délais et fonctionnement
 
@@ -193,7 +193,7 @@ Non : les plateformes servent à être découvert, votre site sert à accueillir
 ### Choisir son site
 
 **Quel est le meilleur site pour une chambre d’hôtes ?**  
-Un site à votre nom, très beau sur téléphone, qui fait ressentir le lieu (un film plutôt qu’une simple galerie), bien référencé sur Google et qui permet de réserver en direct. C’est ce que propose Immerweb pour 290 € puis 29 € par mois.
+Un site à votre nom, très beau sur téléphone, qui fait ressentir le lieu (un film plutôt qu’une simple galerie), bien référencé sur Google et qui permet de réserver en direct. C’est ce que propose Immerweb pour 29 € par mois tout compris.
 
 **Quelle est la différence entre un site immersif et un site classique ?**  
 Sur un site classique, on voit des photos fixes. Sur un site immersif, un film en plan-séquence avance au rythme du défilement : le visiteur a la sensation de visiter le lieu.
@@ -288,7 +288,7 @@ Glamping and unusual stays are chosen on emotion: sleeping in the trees, waking 
 The opening film made from your real photos.Every type of stay: cabins, lodges, domes, yurts, mobile homes, tents, pitches.Facilities: pool, washrooms, shop, activities, entertainment.Season and rates, updated every year.Booking: your booking engine connected to the site, or phone, WhatsApp and contact form.Several languages for campers from abroad.
 
 #### From a few cabins to a large campsite
-Whether you have three cabins or a large campsite, the price stays the same: €290 one-off, then €29 per month. The site grows with you: a new cabin, a new activity, new photos, we add them.
+Whether you have three cabins or a large campsite, the price stays the same: €29 per month all-inclusive. The site grows with you: a new cabin, a new activity, new photos, we add them.
 
 ### Your villa website, like a holiday film
 URL: https://immerweb.com/en/villa-rental-website/
@@ -335,16 +335,16 @@ Video decides: 71% of travellers say a video influences their choice, versus 24%
 ### An affordable website for your accommodation
 URL: https://immerweb.com/en/affordable-website-for-accommodation/
 
-€290 one-off, then €29 per month, all-inclusive. Nothing to install, nothing to learn, nothing to manage: we build your website from your photos and look after it all year round.
+€29 per month, all-inclusive. Nothing to install, nothing to learn, nothing to manage: we build your website from your photos and look after it all year round.
 
 #### Do it yourself, or get it done for you?
 DIY website builders look cheap, but they take whole evenings: choosing a template, writing the copy, sorting out the mobile version, learning SEO, then paying for the builder's plan, the domain name and sometimes add-ons. With Immerweb, everything is done for you, and you know the price upfront.
 
-#### What the €290 and €29/month include
+#### What the €29/month include
 The immersive film made from your photos (or a classic website if you prefer, same price).Every page: home, rooms or properties, gallery, contact, legal pages.The mobile version, designed first.Hosting and a yourname.immerweb.com address, or your own domain.Edits: texts, photos, rates, seasons, with a simple email.Google SEO: copy, tags, structured data, Search Console.
 
 #### A website that pays for itself quickly
-On 3 nights at €120, a direct booking leaves you €55.80 more than an Airbnb booking. A handful of direct bookings covers the creation price. After that, every direct booking improves your margin.
+On 3 nights at €120, a direct booking leaves you €55.80 more than an Airbnb booking. A handful of direct bookings covers the subscription for the whole year. After that, every direct booking improves your margin.
 
 ### The web agency alternative, delivered in 72 hours
 URL: https://immerweb.com/en/web-design-agency-alternative/
@@ -352,7 +352,7 @@ URL: https://immerweb.com/en/web-design-agency-alternative/
 A studio-quality result, without the quotes, the meetings and the months of waiting. You send your photos, you see a free preview, and your site is online within 72 hours.
 
 #### Agency or Immerweb: the comparison
-Web agencyImmerwebCreation€5,200 median (La Fabrique du Net, July 2026)€290 one-offMaintenance€80 to €150 per month€29 per month, locked for lifeTimingDepends on the agency's scheduleOnline within 72 hPreview before payingMock-up after a quoteFree preview with your photosImmersive scroll filmOn quoteIncluded
+Web agencyImmerwebCreation€5,200 median (La Fabrique du Net, July 2026)No creation feeMaintenance€80 to €150 per month€29 per month, locked for lifeTimingDepends on the agency's scheduleOnline within 72 hPreview before payingMock-up after a quoteFree preview with your photosImmersive scroll filmOn quoteIncluded
 
 #### How is that possible?
 We have specialised our method: a proven website template for places worth visiting, a film produced by artificial intelligence from your real photos, and a team that adapts texts, pages and colours to your business. You get a polished result without paying for weeks of bespoke development.
@@ -472,7 +472,7 @@ Le glamping et les hébergements insolites se choisissent sur une émotion : dor
 Le film d’ouverture fait avec vos vraies photos.Chaque type d’hébergement : cabanes, lodges, bulles, yourtes, mobil-homes, tentes, emplacements.Les équipements : piscine, sanitaires, épicerie, activités, animations.La saison et les tarifs, mis à jour chaque année.La réservation : votre moteur de réservation branché au site, ou téléphone, WhatsApp et formulaire.Plusieurs langues pour les campeurs étrangers.
 
 #### Insolite et petit camping à la ferme
-Que vous ayez trois cabanes ou un grand camping, le prix reste le même : 290 € une fois, puis 29 € par mois. Le site grandit avec vous : nouvel hébergement, nouvelle activité, nouvelles photos, on l’ajoute.
+Que vous ayez trois cabanes ou un grand camping, le prix reste le même : 29 € par mois tout compris. Le site grandit avec vous : nouvel hébergement, nouvelle activité, nouvelles photos, on l’ajoute.
 
 ### Le site de votre villa, comme un film de vacances
 URL: https://immerweb.com/fr/site-internet-villa/
@@ -519,16 +519,16 @@ La vidéo décide : 71 % des voyageurs disent qu’une vidéo influence leur cho
 ### Créer le site de son hébergement, à petit prix
 URL: https://immerweb.com/fr/creer-site-hebergement-pas-cher/
 
-290 € une fois, puis 29 € par mois, tout compris. Vous n’avez rien à installer, rien à apprendre, rien à gérer : on crée votre site à partir de vos photos et on s’en occupe toute l’année.
+29 € par mois, tout compris. Vous n’avez rien à installer, rien à apprendre, rien à gérer : on crée votre site à partir de vos photos et on s’en occupe toute l’année.
 
 #### Faire soi-même ou se faire aider ?
 Les outils à faire soi-même semblent économiques, mais ils demandent des soirées entières : choisir un modèle, écrire les textes, régler la version téléphone, comprendre le référencement, puis payer l’abonnement de l’outil, le nom de domaine et parfois des extensions. Avec Immerweb, tout est fait pour vous, et le prix est connu d’avance.
 
-#### Ce que comprennent les 290 € et les 29 €/mois
+#### Ce que comprennent les 29 €/mois
 Le film immersif fait avec vos photos (ou un site classique si vous préférez, même prix).Toutes les pages : accueil, chambres ou logements, galerie, contact, mentions légales.La version téléphone, pensée en premier.L’hébergement et l’adresse nom.immerweb.com, ou votre propre domaine.Les modifications : textes, photos, tarifs, saisons, sur simple mail.Le référencement Google : textes, balises, données structurées, Search Console.
 
 #### Un site qui se rembourse vite
-Sur 3 nuits à 120 €, une réservation directe laisse 55,80 € de plus qu’une réservation Airbnb. Une poignée de réservations directes couvre le prix de création. Ensuite, chaque réservation directe améliore votre marge.
+Sur 3 nuits à 120 €, une réservation directe laisse 55,80 € de plus qu’une réservation Airbnb. Une poignée de réservations directes couvre l’abonnement de toute l’année. Ensuite, chaque réservation directe améliore votre marge.
 
 ### L’alternative à l’agence web, livrée en 72 heures
 URL: https://immerweb.com/fr/alternative-agence-web/
@@ -536,7 +536,7 @@ URL: https://immerweb.com/fr/alternative-agence-web/
 Un rendu de studio, sans les devis, les réunions et les mois d’attente. Vous envoyez vos photos, vous voyez un aperçu gratuit, et votre site est en ligne sous 72 h.
 
 #### Agence ou Immerweb : la comparaison
-Agence webImmerwebCréation5 200 € en médiane (La Fabrique du Net, juillet 2026)290 € une foisMaintenance80 à 150 € par mois29 € par mois, bloqué à vieDélaiSelon le planning de l’agenceEn ligne sous 72 hAperçu avant de payerMaquette après devisAperçu gratuit avec vos photosFilm immersif au scrollSur devisCompris
+Agence webImmerwebCréation5 200 € en médiane (La Fabrique du Net, juillet 2026)Sans frais de créationMaintenance80 à 150 € par mois29 € par mois, bloqué à vieDélaiSelon le planning de l’agenceEn ligne sous 72 hAperçu avant de payerMaquette après devisAperçu gratuit avec vos photosFilm immersif au scrollSur devisCompris
 
 #### Comment c’est possible
 Nous avons spécialisé notre méthode : un modèle de site éprouvé pour les lieux qui se visitent, un film fabriqué par intelligence artificielle à partir de vos vraies photos, et une équipe qui adapte textes, pages et couleurs à votre établissement. Vous profitez d’un rendu soigné sans payer des semaines de développement sur mesure.
