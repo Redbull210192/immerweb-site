@@ -138,6 +138,9 @@ function horaires(oh, t) {
   }
   return out;
 }
+// 13/12 bilan 19h : on peut commander depuis la page (29 €/mois, même lien que dans les réponses) ou écrire par e-mail
+const CMD = {fr:['29 €/mois tout compris','Commander en ligne','Écrire par e-mail'],en:['€29/month, all included','Order online','Email us'],es:['29 €/mes, todo incluido','Contratar en línea','Escribir por e-mail'],it:['29 €/mese, tutto compreso','Ordina online','Scrivici via e-mail'],de:['29 €/Monat, alles inklusive','Online bestellen','Per E-Mail schreiben'],nl:['€29/maand, alles inbegrepen','Online bestellen','Mail ons'],pt:['29 €/mês, tudo incluído','Encomendar online','Escrever por e-mail'],pl:['29 €/mies., wszystko w cenie','Zamów online','Napisz e-mail'],cs:['29 €/měsíc, vše v ceně','Objednat online','Napsat e-mail'],sk:['29 €/mesiac, všetko v cene','Objednať online','Napísať e-mail'],sl:['29 €/mesec, vse vključeno','Naroči na spletu','Piši po e-pošti'],hu:['29 €/hó, minden benne','Online megrendelés','E-mail küldése'],ro:['29 €/lună, totul inclus','Comandă online','Scrie pe e-mail'],sv:['29 €/månad, allt ingår','Beställ online','Mejla oss'],da:['29 €/måned, alt inklusive','Bestil online','Skriv en e-mail'],nb:['29 €/måned, alt inkludert','Bestill på nett','Send e-post'],fi:['29 €/kk, kaikki sisältyy','Tilaa verkossa','Lähetä sähköpostia'],ja:['月額29ユーロ（すべて込み）','オンラインで申し込む','メールで問い合わせる'],tr:['Ayda 29 €, her şey dahil','Online sipariş ver','E-posta gönder']};
+const PAYER = 'https://buy.stripe.com/7sY7sLexc9gffmjdN29R604';
 function rendu(d, X) {
   const lg = X.T[d.l] ? d.l : 'en'; const p = d.p || '';
   let t = Object.assign({}, X.T[lg]); const ty = d.m || 'builder';
@@ -191,7 +194,7 @@ function rendu(d, X) {
   const secZone = zone ? `<div class="bloc r"><h3>${t.zone}</h3><p class="gros">${esc(zone)}</p>${adr ? `<p class=muted>${esc(adr)}</p>` : ''}</div>` : '';
   const sousServ = genre === 'commerce' ? (t.services_sous_c || t.services_sous) : t.services_sous;
   document.body.innerHTML = `
-<div class="bandeau">${t.bandeau.replace('{n}', esc(nom))} <a href="https://wa.me/34632897517?text=${encodeURIComponent(t.veux + ' : ' + nom + ' – ' + location.href)}" target="_blank" rel="noopener" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:'clic-veux/'+location.search.slice(1),event:true})">${t.veux} →</a><small>${t.inclus}</small></div>
+<div class="bandeau">${t.bandeau.replace('{n}', esc(nom))} <a href="https://wa.me/34632897517?text=${encodeURIComponent(t.veux + ' : ' + nom + ' – ' + location.href)}" target="_blank" rel="noopener" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:'clic-veux/'+location.search.slice(1),event:true})">${t.veux} →</a><small>${t.inclus}</small><small><b>${(CMD[lg] || CMD.en)[0]}</b> · <a href="${PAYER}" target="_blank" rel="noopener" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:'clic-payer/'+location.search.slice(1),event:true})">${(CMD[lg] || CMD.en)[1]} →</a> · <a href="mailto:contact@immerweb.com?subject=${encodeURIComponent(t.veux + ' : ' + nom)}&body=${encodeURIComponent(location.href)}" onclick="window.goatcounter&&goatcounter.count&&goatcounter.count({path:'clic-mail/'+location.search.slice(1),event:true})">${(CMD[lg] || CMD.en)[2]}</a></small></div>
 <div style="position:relative">
 <nav><div class="wrap"><a class="logo" href="#"><i>${esc(init)}</i><span>${esc(nom)}</span></a>${inter ? `<a class="mini" href="tel:+${inter}">${t.appel}</a>` : ''}</div></nav>
 <header class="hero${photo ? '' : ' sans'}">
