@@ -213,7 +213,7 @@ function rendu(d, X) {
   <section><span class="kicker r">${esc(metier)}</span><h2 class="r">${t.services}</h2><p class="sous r">${sousServ}</p><ul class="cartes">${cartes}</ul></section>
   <section><span class="kicker r">${esc(nom)}</span><h2 class="r">${t.etapes}</h2><ol class="etapes">${etapes}</ol></section>
   ${(zone || liHor) ? `<section><div class="duo">${secZone}${secHor}<div class="carte-map r"><span class="pin"><span><i></i>${esc(ville || nom)}</span></span><iframe title="${esc(t.zone)}" src="${carte}" loading="lazy"></iframe></div></div></section>` : ''}
-  <div class="avis r"><div><div class="et">☆☆☆☆☆</div><h2>${t.avis_t}</h2><p class="sous">${t.avis_sous}</p></div><a href="${maps}" rel="nofollow">${t.avis_btn} →</a></div>
+  <div class="avis r"><div><h2>${t.avis_t}</h2><p class="sous">${t.avis_sous}</p></div><a href="${maps}" rel="nofollow">${t.avis_btn} →</a></div>
 </main>
 <div class="fin"><div class="wrap">
   <span class="kicker">${esc(metier)}</span><h2>${((genre === 'garage' || genre === 'commerce') && {fr:'Contactez-nous',en:'Get in touch',es:'Contáctenos',it:'Contattateci',de:'Kontaktieren Sie uns',nl:'Neem contact op',pt:'Fale connosco',pl:'Skontaktuj się z nami',cs:'Kontaktujte nás',sv:'Kontakta oss',da:'Kontakt os',nb:'Kontakt oss',fi:'Ota yhteyttä',ja:'お問い合わせ',tr:'Bize ulaşın',ro:'Contactați-ne',hu:'Lépjen kapcsolatba velünk',sk:'Kontaktujte nás',sl:'Kontaktirajte nas'}[lg]) || t.contact}</h2><p class="sous">${t.contact_sous}</p>
