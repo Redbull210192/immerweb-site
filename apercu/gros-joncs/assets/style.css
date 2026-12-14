@@ -5,7 +5,7 @@ body{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;color:#f6f4
 .stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#1b1910}
 .stage canvas,.poster{position:absolute;inset:0;width:100%;height:100%;display:block}
 .poster{background:#1b1910 url(../hero/poster.jpg) center/cover no-repeat;transition:opacity .4s}
-.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,25,16,.30) 0,rgba(27,25,16,.10) 30%,rgba(27,25,16,.18) 52%,rgba(27,25,16,.72) 100%),linear-gradient(90deg,rgba(27,25,16,.35),rgba(27,25,16,0) 70%);pointer-events:none}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,25,16,.22) 0,rgba(27,25,16,.02) 30%,rgba(27,25,16,.08) 52%,rgba(27,25,16,.62) 100%),linear-gradient(90deg,rgba(27,25,16,.35),rgba(27,25,16,0) 70%);pointer-events:none}
 .chap{position:absolute;left:0;right:0;padding:0 clamp(22px,6vw,90px);opacity:0;visibility:hidden;top:50%;transform:translateY(-50%);max-width:980px;text-shadow:0 1px 3px rgba(0,0,0,.5),0 2px 28px rgba(0,0,0,.65)}
 .chap.low{top:auto;bottom:clamp(70px,13vh,140px);transform:none}
 .chap.end{top:50%;text-align:left}
