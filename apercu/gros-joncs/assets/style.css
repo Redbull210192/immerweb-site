@@ -1,0 +1,24 @@
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#1b1910}
+body{font-family:"Iowan Old Style","Palatino Linotype",Georgia,serif;color:#f6f4f0;background:#1b1910;-webkit-font-smoothing:antialiased}
+.film{height:700vh;position:relative}
+.stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#1b1910}
+.stage canvas,.poster{position:absolute;inset:0;width:100%;height:100%;display:block}
+.poster{background:#1b1910 url(../hero/poster.jpg) center/cover no-repeat;transition:opacity .4s}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(27,25,16,.35) 0,rgba(27,25,16,0) 30%,rgba(27,25,16,0) 55%,rgba(27,25,16,.62) 100%);pointer-events:none}
+.chap{position:absolute;left:0;right:0;padding:0 clamp(22px,6vw,90px);opacity:0;visibility:hidden;top:50%;transform:translateY(-50%);max-width:980px;text-shadow:0 2px 24px rgba(0,0,0,.55)}
+.chap.low{top:auto;bottom:clamp(70px,13vh,140px);transform:none}
+.chap.end{top:50%;text-align:left}
+.over{font:500 12px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.22em;text-transform:uppercase;color:#dfd09a;margin-bottom:16px}
+h1{font-weight:500;font-size:clamp(40px,8vw,104px);line-height:1;letter-spacing:-.01em}
+h2{font-weight:500;font-size:clamp(28px,4.6vw,60px);line-height:1.08}
+.lead{font-size:clamp(18px,2.2vw,28px);margin-top:20px;max-width:620px;line-height:1.3}
+.btn{display:inline-block;margin-top:28px;background:#f6f4f0;color:#1b1910;text-decoration:none;font:600 15px/1 system-ui,-apple-system,"Segoe UI",sans-serif;padding:17px 34px;border-radius:999px;text-shadow:none}
+.btn:hover{background:#dfd09a}
+.ui{position:absolute;left:0;right:0;bottom:0;display:flex;flex-direction:column;align-items:center;gap:10px;padding-bottom:18px;pointer-events:none}
+.hint{font:500 11px/1 system-ui,sans-serif;letter-spacing:.22em;text-transform:uppercase;opacity:.85;transition:opacity .4s}
+.bar{display:block;width:min(240px,50vw);height:2px;background:rgba(255,255,255,.25)}
+.bar i{display:block;height:100%;width:0;background:#dfd09a}
+.foot{padding:18px 22px calc(18px + env(safe-area-inset-bottom,0px));text-align:center;font:400 12px/1.3 system-ui,sans-serif;color:#b9b49a;background:#1b1910}
+.foot a{color:#dfd09a}
+@media (max-width:700px){.chap.low{bottom:90px}.over{font-size:11px}}
