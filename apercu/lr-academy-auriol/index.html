@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>LR Academy · Bar à Soin · Coiffure, ongles et formation à Auriol</title>
+<meta name="description" content="Salon privé à Auriol : lissage brésilien, couleur sur mesure, soin bot, onglerie et formations en coiffure et onglerie. Sur rendez-vous.">
+<meta name="theme-color" content="#14110f">
+<meta name="robots" content="noindex,nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--noir:#14110f;--noir2:#1d1916;--creme:#f6f0e7;--sable:#ebe1d3;--or:#c6a15b;--or2:#e3c78f;--texte:#2a2420;--doux:#7b6f64;--r:2px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--texte);background:var(--creme);font-weight:400;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1200px,90vw);margin:0 auto}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.kicker{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--or)}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;line-height:1.05;letter-spacing:-.01em}
+h2{font-size:clamp(2.4rem,5vw,4.2rem)}
+h3{font-size:1.7rem}
+p{max-width:58ch}
+.btn{display:inline-flex;align-items:center;gap:.7em;padding:1.05em 1.9em;border:1px solid var(--or);color:var(--noir);background:var(--or);font-size:.78rem;letter-spacing:.2em;text-transform:uppercase;font-weight:600;transition:transform .25s,background .25s,color .25s}
+.btn:hover{transform:translateY(-2px);background:var(--or2)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn.ghost{background:transparent;color:var(--creme);border-color:rgba(246,240,231,.45)}
+.btn.ghost:hover{border-color:var(--or);color:var(--or2)}
+.btn.dark{background:var(--noir);border-color:var(--noir);color:var(--creme)}
+.btn.dark:hover{background:var(--noir2)}
+.ul{position:relative}
+.ul:after{content:"";position:absolute;left:0;bottom:-3px;width:100%;height:1px;background:currentColor;transform:scaleX(0);transform-origin:left;transition:transform .35s}
+.ul:hover:after{transform:scaleX(1)}
+
+/* nav */
+nav{position:fixed;inset:0 0 auto 0;z-index:50;transition:background .4s,padding .4s;padding:1.6rem 0}
+nav.solid{background:rgba(20,17,15,.92);backdrop-filter:blur(10px);padding:1rem 0}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;color:var(--creme)}
+.logo{display:flex;align-items:center;gap:.8rem}
+.logo .mono{width:42px;height:42px;border:1px solid var(--or);display:grid;place-items:center;font-family:"Cormorant Garamond",serif;font-size:1.25rem;color:var(--or);letter-spacing:.05em}
+.logo .nom{font-family:"Cormorant Garamond",serif;font-size:1.25rem;letter-spacing:.18em;text-transform:uppercase;line-height:1}
+.logo .nom small{display:block;font-family:Manrope;font-size:.58rem;letter-spacing:.38em;color:var(--or);margin-top:.35em}
+nav ul{display:flex;gap:2.2rem;list-style:none;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase}
+nav .btn{padding:.8em 1.3em}
+@media(max-width:900px){nav ul{display:none}}
+
+/* hero */
+.hero{position:relative;height:100svh;min-height:640px;color:var(--creme);overflow:hidden;background:var(--noir)}
+.hero .fond{position:absolute;inset:0}
+.hero .fond img{transform:scale(1.08);animation:zoom 2.2s cubic-bezier(.2,.7,.2,1) forwards;filter:brightness(.62)}
+@keyframes zoom{to{transform:scale(1)}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,15,.55) 0%,rgba(20,17,15,0) 35%,rgba(20,17,15,.15) 55%,rgba(20,17,15,.88) 100%)}
+.hero .contenu{position:absolute;z-index:2;left:0;right:0;bottom:11vh}
+.hero h1{font-size:clamp(3rem,7.6vw,7rem);max-width:13ch}
+.hero h1 em{color:var(--or2);font-style:italic}
+.hero p{margin:1.6rem 0 2.4rem;font-size:1.08rem;color:rgba(246,240,231,.86);max-width:46ch}
+.hero .actions{display:flex;gap:1rem;flex-wrap:wrap}
+.hero .preuve{position:absolute;z-index:2;right:5vw;bottom:11vh;text-align:right}
+.hero .preuve b{font-family:"Cormorant Garamond",serif;font-size:3.4rem;font-weight:500;color:var(--or2);display:block;line-height:1}
+.hero .preuve span{font-size:.72rem;letter-spacing:.24em;text-transform:uppercase}
+@media(max-width:800px){.hero .preuve{display:none}}
+[data-in]{opacity:0;transform:translateY(24px);animation:monte 1s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes monte{to{opacity:1;transform:none}}
+
+section{padding:clamp(5rem,11vw,9rem) 0}
+
+/* manifeste */
+.manif{background:var(--creme);text-align:center}
+.manif .grand{font-family:"Cormorant Garamond",serif;font-size:clamp(2rem,4.4vw,3.6rem);line-height:1.18;max-width:22ch;margin:1.6rem auto 0}
+.manif .grand em{color:var(--or);font-style:italic}
+.manif .sign{margin-top:2.2rem;color:var(--doux);font-size:.9rem}
+
+/* univers alterné */
+.univers{display:grid;grid-template-columns:1.05fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.univers.inv{grid-template-columns:1fr 1.05fr}
+.univers.inv .photos{order:2}
+.photos{display:grid;grid-template-columns:1.4fr 1fr;grid-template-rows:1fr 1fr;gap:12px;height:clamp(440px,62vw,680px)}
+.photos .p{overflow:hidden;border-radius:var(--r);background:var(--sable)}
+.photos .p:first-child{grid-row:1/3}
+.photos.solo{grid-template-columns:1fr;grid-template-rows:1fr}
+.photos.solo .p:first-child{grid-row:auto}
+.photos img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.photos .p:hover img{transform:scale(1.03)}
+.univers h2{margin:1rem 0 1.4rem}
+.univers p{color:var(--doux)}
+.liste{list-style:none;margin:2rem 0 2.4rem;border-top:1px solid rgba(42,36,32,.14)}
+.liste li{display:flex;justify-content:space-between;gap:1rem;padding:1rem 0;border-bottom:1px solid rgba(42,36,32,.14);font-size:.98rem}
+.liste li span:last-child{font-family:"Cormorant Garamond",serif;font-size:1.25rem;color:var(--texte);white-space:nowrap}
+.liste li small{display:block;color:var(--doux);font-size:.8rem}
+@media(max-width:900px){.univers,.univers.inv{grid-template-columns:1fr}.univers.inv .photos{order:0}}
+
+.sombre{background:var(--noir);color:var(--creme)}
+.sombre p,.sombre .liste li small{color:rgba(246,240,231,.66)}
+.sombre .liste{border-color:rgba(246,240,231,.16)}
+.sombre .liste li{border-color:rgba(246,240,231,.16)}
+.sombre .liste li span:last-child{color:var(--or2)}
+.sombre .photos .p{background:var(--noir2)}
+
+/* mosaique */
+.galerie{background:var(--sable)}
+.galerie .tete{display:flex;justify-content:space-between;align-items:end;gap:2rem;margin-bottom:3rem;flex-wrap:wrap}
+.mosa{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(160px,19vw,260px);gap:12px}
+.mosa .p{overflow:hidden;border-radius:var(--r);background:#ddd2c2}
+.mosa .p:nth-child(1){grid-column:span 2;grid-row:span 2}
+.mosa .p:nth-child(6){grid-column:span 2}
+.mosa img{transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.mosa .p:hover img{transform:scale(1.03)}
+@media(max-width:800px){.mosa{grid-template-columns:repeat(2,1fr)}.mosa .p:nth-child(6){grid-column:span 1}}
+
+/* formation */
+.forma{background:var(--noir2);color:var(--creme);position:relative;overflow:hidden}
+.forma .grille{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,6vw,6rem);align-items:center}
+.forma p{color:rgba(246,240,231,.7)}
+.cartes{display:grid;gap:12px}
+.carte{border:1px solid rgba(198,161,91,.35);padding:1.6rem 1.8rem;transition:transform .3s,border-color .3s,background .3s}
+.carte:hover{transform:translateY(-2px);border-color:var(--or);background:rgba(198,161,91,.06)}
+.carte h3{color:var(--or2);font-size:1.6rem;margin-bottom:.4rem}
+.carte p{font-size:.95rem}
+@media(max-width:900px){.forma .grille{grid-template-columns:1fr}}
+
+/* avis */
+.avis{background:var(--creme)}
+.avis .note{display:flex;align-items:baseline;gap:1.2rem;flex-wrap:wrap;margin:1rem 0 3.5rem}
+.avis .note b{font-family:"Cormorant Garamond",serif;font-size:clamp(4rem,9vw,7.5rem);font-weight:500;line-height:.9;color:var(--noir)}
+.avis .note span{color:var(--doux)}
+.etoiles{color:var(--or);letter-spacing:.2em}
+.citations{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1.5rem,3vw,3rem)}
+.citations blockquote{font-family:"Cormorant Garamond",serif;font-size:1.45rem;line-height:1.35;border-top:1px solid var(--or);padding-top:1.4rem}
+.citations cite{display:block;margin-top:1rem;font-family:Manrope;font-style:normal;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;color:var(--doux)}
+@media(max-width:900px){.citations{grid-template-columns:1fr}}
+
+/* visite */
+.visite{background:var(--noir);color:var(--creme);padding:0}
+.visite .grille{display:grid;grid-template-columns:1fr 1fr;min-height:90vh}
+.visite .photo{overflow:hidden}
+.visite .texte{padding:clamp(3rem,7vw,7rem) clamp(1.5rem,6vw,6rem);display:flex;flex-direction:column;justify-content:center}
+.visite h2{margin:1rem 0 2rem}
+.infos{display:grid;gap:1.4rem;margin-bottom:2.6rem}
+.infos div{border-left:1px solid var(--or);padding-left:1.2rem}
+.infos small{display:block;font-size:.7rem;letter-spacing:.26em;text-transform:uppercase;color:var(--or)}
+.infos span{font-size:1.05rem;color:rgba(246,240,231,.9)}
+.visite .actions{display:flex;gap:1rem;flex-wrap:wrap}
+@media(max-width:900px){.visite .grille{grid-template-columns:1fr}.visite .photo{height:55vh}}
+
+footer{background:var(--noir);color:rgba(246,240,231,.5);font-size:.78rem;border-top:1px solid rgba(246,240,231,.08);padding:2rem 0}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* barre téléphone */
+.barre{position:fixed;left:0;right:0;bottom:0;z-index:60;display:none;background:var(--noir);border-top:1px solid rgba(198,161,91,.4)}
+.barre a{flex:1;text-align:center;padding:1rem;color:var(--creme);font-size:.74rem;letter-spacing:.18em;text-transform:uppercase}
+.barre a+a{background:var(--or);color:var(--noir);font-weight:600}
+@media(max-width:700px){.barre{display:flex}footer{padding-bottom:5rem}}
+
+.rev{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.rev.vu{opacity:1;transform:none}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a href="#" class="logo"><span class="mono">LR</span><span class="nom">LR Academy<small>Bar à Soin · Auriol</small></span></a>
+  <ul><li><a class="ul" href="#cheveux">Cheveux</a></li><li><a class="ul" href="#ongles">Ongles</a></li><li><a class="ul" href="#formation">Formation</a></li><li><a class="ul" href="#avis">Avis</a></li></ul>
+  <a class="btn" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver</a>
+</div></nav>
+
+<header class="hero">
+  <div class="fond"><img src="img/p2.jpg" alt="Le salon LR Academy à Auriol"></div>
+  <div class="contenu wrap">
+    <div class="kicker" data-in style="animation-delay:.2s">Salon privé · Auriol · Sur rendez-vous</div>
+    <h1 data-in style="animation-delay:.35s">Coiffure &amp; ongles,<br><em>l'art du soin</em></h1>
+    <p data-in style="animation-delay:.5s">Lissage brésilien, couleur sur mesure, soin bot et onglerie, dans un salon intimiste du Pujol, à vingt minutes de Marseille.</p>
+    <div class="actions" data-in style="animation-delay:.65s">
+      <a class="btn" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver mon rendez-vous</a>
+      <a class="btn ghost" href="#formation">Découvrir les formations</a>
+    </div>
+  </div>
+  <div class="preuve" data-in style="animation-delay:.8s"><b>5,0</b><span>37 avis clientes</span></div>
+</header>
+
+<section class="manif"><div class="wrap">
+  <div class="kicker rev">La maison</div>
+  <p class="grand rev">« L'excellence du soin, la précision du geste, <em>la mise en valeur de votre beauté.</em> »</p>
+  <p class="sign rev" style="margin-left:auto;margin-right:auto">Laura, styliste visagiste et coloriste · Enola, prothésiste ongulaire</p>
+</div></section>
+
+<section id="cheveux"><div class="wrap univers">
+  <div class="photos solo rev">
+    <div class="p"><img src="img/p4.jpg" alt="Couleur cuivrée réalisée au salon"></div>
+  </div>
+  <div class="rev">
+    <div class="kicker">Beauté du cheveu</div>
+    <h2>Des cheveux lisses, brillants et en bonne santé</h2>
+    <p>Spécialiste du lissage professionnel, Laura choisit avec vous la coupe et la couleur qui révèlent votre visage. Chaque prestation commence par un diagnostic.</p>
+    <ul class="liste">
+      <li><span>Lissage brésilien<small>Courts, mi-longs ou longs</small></span><span>dès 115 €</span></li>
+      <li><span>Lissage au tanin<small>Courts ou mi-longs</small></span><span>dès 105 €</span></li>
+      <li><span>Soin bot profond réparateur<small>Fibre reconstruite, brillance durable</small></span><span>dès 70 €</span></li>
+      <li><span>Balayage, babylights, contouring<small>Sur devis après diagnostic</small></span><span>dès 35 €</span></li>
+      <li><span>Couleur racines + brushing</span><span>dès 50 €</span></li>
+    </ul>
+    <a class="btn dark" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver un soin cheveux</a>
+  </div>
+</div></section>
+
+<section id="ongles" class="sombre"><div class="wrap univers inv">
+  <div class="photos rev">
+    <div class="p"><img src="img/p1.jpg" alt="Pose d'ongles en gel"></div>
+    <div class="p"><img src="img/p5.jpg" alt="Nail art réalisé au salon"></div>
+    <div class="p"><img src="img/p3.jpg" alt="French manucure au salon"></div>
+  </div>
+  <div class="rev">
+    <div class="kicker">Onglerie</div>
+    <h2>Du nude le plus discret au nail art en 3D</h2>
+    <p>Rallongement en demi-capsules et gel, gainage sur ongle naturel, semi-permanent : chaque pose est faite avec précision, pour des ongles qui tiennent.</p>
+    <ul class="liste">
+      <li><span>Pose complète gel<small>Nude ou couleur unie</small></span><span>50 €</span></li>
+      <li><span>Pose french ou baby boomer</span><span>55 €</span></li>
+      <li><span>Nail art simple ou chargé<small>Chrome, fleurs 3D, dessins</small></span><span>dès 60 €</span></li>
+      <li><span>Gainage sur ongles naturels</span><span>dès 38 €</span></li>
+      <li><span>Semi-permanent mains ou pieds</span><span>dès 30 €</span></li>
+    </ul>
+    <a class="btn" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver une pose</a>
+  </div>
+</div></section>
+
+<section class="galerie"><div class="wrap">
+  <div class="tete rev" style="margin:0">
+    <div><div class="kicker">Instagram</div><h2>@lracademybarasoin</h2><p style="color:var(--doux);margin-top:1rem">Lissages, couleurs, relooking et poses d'ongles : les dernières réalisations du salon, chaque semaine.</p></div>
+    <a class="btn dark" href="https://www.instagram.com/lracademybarasoin/" target="_blank" rel="noopener">Suivre le salon</a>
+  </div>
+</div></section>
+
+<section id="formation" class="forma"><div class="wrap grille">
+  <div class="rev">
+    <div class="kicker">LR Academy</div>
+    <h2 style="margin:1rem 0 1.4rem">Apprenez le métier auprès de professionnelles</h2>
+    <p>LR Academy est aussi un centre de formation en coiffure et en onglerie. Les programmes sont faits sur mesure, du premier geste au perfectionnement, en petit groupe au salon.</p>
+    <div style="margin-top:2.4rem"><a class="btn" href="https://wa.me/33634336734" target="_blank" rel="noopener">Demander le programme</a></div>
+  </div>
+  <div class="cartes rev">
+    <div class="carte"><h3>Formation coiffure</h3><p>Lissage brésilien et au tanin, soin bot, techniques de couleur et d'éclaircissement.</p></div>
+    <div class="carte"><h3>Formation onglerie</h3><p>Pose gel en demi-capsules, gainage, french, baby boomer et nail art.</p></div>
+    <div class="carte"><h3>Perfectionnement</h3><p>Pour les professionnelles qui veulent ajouter une technique à leur carte.</p></div>
+  </div>
+</div></section>
+
+<section id="avis" class="avis"><div class="wrap">
+  <div class="kicker rev">Ce qu'en disent les clientes</div>
+  <div class="note rev"><b>5,0</b><div><div class="etoiles">★★★★★</div><span>37 avis vérifiés sur Planity</span></div></div>
+  <div class="citations rev">
+    <blockquote>« Laura a pris le temps de comprendre ce qui me plaisait et de trouver ce qui me conviendrait le mieux. Vraiment à l'écoute et de très bons conseils. »<cite>Cliente, août 2026</cite></blockquote>
+    <blockquote>« Très contente de mes ongles. Enola est attentive aux demandes, créative et douce. Je recommande sans hésiter. »<cite>Cliente, septembre 2026</cite></blockquote>
+    <blockquote>« Comme toujours un moment hors du temps, dans la bienveillance, l'écoute et le professionnalisme. »<cite>Cliente, octobre 2026</cite></blockquote>
+  </div>
+</div></section>
+
+<section class="visite"><div class="grille">
+  <div class="photo"><iframe title="Plan d'accès au salon" src="https://www.google.com/maps?q=20+avenue+du+19+Mars+1962+13390+Auriol&output=embed" loading="lazy" style="border:0;width:100%;height:100%;min-height:55vh;filter:grayscale(1) contrast(.9)"></iframe></div>
+  <div class="texte rev">
+    <div class="kicker">Nous trouver</div>
+    <h2>Un salon privé, au calme du Pujol</h2>
+    <div class="infos">
+      <div><small>Adresse</small><span>20 avenue du 19 Mars 1962, 13390 Auriol<br>Au sein d'un centre esthétique, secteur du Pujol</span></div>
+      <div><small>Horaires</small><span>Uniquement sur rendez-vous</span></div>
+      <div><small>À proximité</small><span>Marseille, Aubagne, Roquevaire, Saint-Zacharie</span></div>
+    </div>
+    <div class="actions">
+      <a class="btn" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver en ligne</a>
+      <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&query=20+avenue+du+19+Mars+1962+13390+Auriol" target="_blank" rel="noopener">Itinéraire</a>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 LR Academy · Bar à Soin · Auriol</span><span>Coiffure · Onglerie · Formation</span></div></footer>
+
+<div class="barre"><a href="https://wa.me/33634336734">WhatsApp</a><a href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol">Réserver</a></div>
+
+<script>
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
