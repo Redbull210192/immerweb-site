@@ -155,6 +155,28 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 
 .rev{opacity:0;transform:translateY(30px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
 .rev.vu{opacity:1;transform:none}
+
+/* avant / après piloté par le défilement */
+.transfo{height:280vh;position:relative;background:var(--noir);padding:0}
+.transfo .collant{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.4fr);align-items:center;gap:clamp(2rem,5vw,5rem);width:min(1200px,90vw);margin:0 auto;color:var(--creme)}
+.transfo h2{margin:1rem 0 1.4rem}.transfo h2 em{color:var(--or2)}
+.transfo p{color:rgba(246,240,231,.7)}
+.scene{position:relative;width:100%;aspect-ratio:1600/1222;max-height:78svh;justify-self:end;overflow:hidden;border-radius:var(--r);background:var(--noir2);box-shadow:0 40px 80px -40px rgba(0,0,0,.8);user-select:none}
+.scene img{position:absolute;inset:0}
+.scene .apres{clip-path:inset(0 calc(100% - var(--p,0%)) 0 0)}
+.scene .ligne{position:absolute;top:0;bottom:0;left:var(--p,0%);width:2px;margin-left:-1px;background:var(--or2);box-shadow:0 0 22px rgba(227,199,143,.9);z-index:3}
+.scene .eclat{position:absolute;top:0;bottom:0;left:var(--p,0%);width:110px;transform:translateX(-100%);background:linear-gradient(90deg,transparent,rgba(227,199,143,.22));pointer-events:none;z-index:2}
+.pinceau{position:absolute;left:var(--p,0%);top:var(--oy,50%);z-index:4;transform:translate(-90%,-10%) rotate(var(--rot,0deg));transform-origin:90% 10%;filter:drop-shadow(0 12px 16px rgba(0,0,0,.5));transition:opacity .4s}
+.pinceau svg{display:block;width:clamp(70px,9vw,120px);height:auto}
+.marque{position:absolute;top:16px;z-index:5;font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;padding:.6em 1em;background:rgba(20,17,15,.72);color:var(--creme);backdrop-filter:blur(6px);transition:opacity .35s}
+.marque.av{right:16px}.marque.ap{left:16px;background:var(--or);color:var(--noir);font-weight:600}
+.jauge{position:absolute;right:16px;bottom:16px;z-index:5;width:88px;height:88px;border-radius:50%;background:var(--noir);display:grid;place-items:center;border:1px solid rgba(198,161,91,.4)}
+.jauge svg{position:absolute;inset:6px;width:74px;height:74px;transform:rotate(-90deg)}
+.jauge circle{fill:none;stroke-width:4}.jauge .f{stroke:rgba(246,240,231,.12)}.jauge .pl{stroke:var(--or);stroke-linecap:round;stroke-dasharray:213.6;stroke-dashoffset:213.6}
+.jauge p{position:relative;text-align:center;font-family:"Cormorant Garamond",serif;font-size:1.5rem;line-height:1;color:var(--creme)}
+.jauge small{display:block;font-family:Manrope;font-size:.5rem;letter-spacing:.2em;text-transform:uppercase;color:var(--or2);margin-top:3px}
+.indice{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);z-index:5;font-size:.68rem;letter-spacing:.2em;text-transform:uppercase;background:var(--creme);color:var(--noir);padding:.8em 1.2em;white-space:nowrap;transition:opacity .4s}
+@media(max-width:900px){.transfo .collant{grid-template-columns:1fr;align-content:center;gap:1.4rem;padding-top:4.5rem}.transfo h2{font-size:2.2rem;margin:.6rem 0 .6rem}.transfo .texte p{font-size:.92rem}.transfo .texte .btn{display:none}.scene{max-height:52svh}.jauge{width:70px;height:70px}.jauge svg{width:58px;height:58px}}
 </style>
 </head>
 <body>
@@ -183,6 +205,31 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="kicker rev">La maison</div>
   <p class="grand rev">« L'excellence du soin, la précision du geste, <em>la mise en valeur de votre beauté.</em> »</p>
   <p class="sign rev" style="margin-left:auto;margin-right:auto">Laura, styliste visagiste et coloriste · Enola, prothésiste ongulaire</p>
+</div></section>
+
+
+<section class="transfo" id="transfo"><div class="collant">
+  <div class="texte">
+    <div class="kicker">La transformation</div>
+    <h2>D'un châtain terne à <em>un cuivré lumineux</em></h2>
+    <p>Diagnostic, couleur sur mesure, soin et brushing : faites défiler et regardez Laura transformer la chevelure, mèche après mèche.</p>
+    <div style="margin-top:2.2rem"><a class="btn" href="https://www.planity.com/lr-academy-bar-a-soin-13390-auriol" target="_blank" rel="noopener">Réserver ma couleur</a></div>
+  </div>
+  <div class="scene" id="scene">
+    <img class="avant" src="img/avant.jpg" alt="Chevelure avant la couleur" width="1600" height="1222">
+    <img class="apres" src="img/apres.jpg" alt="Chevelure après la couleur cuivrée" width="1600" height="1222">
+    <div class="eclat"></div><div class="ligne"></div>
+    <div class="pinceau" id="pinceau"><svg viewBox="0 0 120 120" aria-hidden="true">
+      <path d="M14 108 L54 64" stroke="#14110f" stroke-width="11" stroke-linecap="round"/>
+      <path d="M14 108 L54 64" stroke="#c6a15b" stroke-width="5" stroke-linecap="round"/>
+      <rect x="50" y="40" width="22" height="30" rx="3" transform="rotate(42 61 55)" fill="#e3c78f" stroke="#14110f" stroke-width="2.5"/>
+      <path d="M66 36 Q84 10 112 8 Q108 34 82 52 Z" fill="#b8642a" stroke="#14110f" stroke-width="2.5"/>
+      <path d="M74 40 Q90 22 106 14" stroke="rgba(255,255,255,.45)" stroke-width="2" fill="none"/>
+    </svg></div>
+    <span class="marque ap" id="m-ap">Après</span><span class="marque av" id="m-av">Avant</span>
+    <div class="jauge"><svg viewBox="0 0 80 80"><circle class="f" cx="40" cy="40" r="34"/><circle class="pl" id="anneau" cx="40" cy="40" r="34"/></svg><p><span id="pct">0</span>%<small>sublimé</small></p></div>
+    <p class="indice" id="indice">Faites défiler ↓</p>
+  </div>
 </div></section>
 
 <section id="cheveux"><div class="wrap univers">
@@ -281,6 +328,26 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('solid',scrollY>60),{passive:true});
 const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('vu');io.unobserve(x.target)}}),{threshold:.12});
 document.querySelectorAll('.rev').forEach(el=>io.observe(el));
+
+(function(){
+const h=document.getElementById('transfo'),sc=document.getElementById('scene'),pc=document.getElementById('pinceau'),pct=document.getElementById('pct'),an=document.getElementById('anneau'),av=document.getElementById('m-av'),ap=document.getElementById('m-ap'),ind=document.getElementById('indice');
+const INTRO=0.12;let cour=0,deb=performance.now();
+function boucle(now){
+  const tot=h.offsetHeight-innerHeight,y=scrollY-h.offsetTop;
+  const t=Math.min(1,Math.max(0,y/(tot*0.85)));
+  const intro=INTRO*(1-Math.pow(1-Math.min(1,(now-deb)/1400),3));
+  const cible=t>0?INTRO+(1-INTRO)*t:intro;
+  cour+=(cible-cour)*0.14;if(Math.abs(cible-cour)<0.0005)cour=cible;
+  const p=cour*100;
+  sc.style.setProperty('--p',p.toFixed(2)+'%');
+  sc.style.setProperty('--oy',(52+Math.sin(cour*Math.PI*5)*22).toFixed(2)+'%');
+  sc.style.setProperty('--rot',(Math.sin(cour*Math.PI*7)*10).toFixed(2)+'deg');
+  pct.textContent=Math.round(p);an.style.strokeDashoffset=(213.6*(1-cour)).toFixed(1);
+  av.style.opacity=cour>0.9?0:1;ap.style.opacity=cour<0.08?0:1;ind.style.opacity=t>0.04?0:1;pc.style.opacity=cour>0.995?0:1;
+  requestAnimationFrame(boucle);
+}
+requestAnimationFrame(boucle);
+})();
 </script>
 </body>
 </html>
