@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>BAAM EDIT · Montage vidéo et réparation d'ordinateur</title>
-<meta name="description" content="BAAM EDIT monte vos vidéos, où que vous soyez dans le monde, et répare les ordinateurs.">
+<title>BAAM EDIT · Montage vidéo</title>
+<meta name="description" content="BAAM EDIT monte vos vidéos, où que vous soyez dans le monde.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#1c2230">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,9 +35,8 @@ h1 .b{position:absolute;left:0;top:0;clip-path:inset(52% -10% -20% -10%);color:v
 @keyframes play{from{transform:translateX(0)}to{transform:translateX(68%)}}
 section{border-top:1px solid var(--line);padding:72px 0}
 h2{font-size:clamp(32px,5vw,56px);line-height:1.02;font-weight:800;font-stretch:108%;letter-spacing:-.02em;text-wrap:balance}
-.two{display:grid;grid-template-columns:1.55fr 1fr;gap:56px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:56px}.two ul{margin-top:0}
 .two p{color:var(--soft);margin-top:18px;max-width:34em}
-.two h2.sm{font-size:clamp(26px,3.2vw,36px)}
 ul{list-style:none;padding:0;margin-top:26px}
 li{padding:13px 0 13px 24px;border-top:1px solid var(--line);position:relative}
 li:before{content:"";position:absolute;left:0;top:21px;width:10px;height:14px;border-radius:2px;background:var(--c,var(--v))}
@@ -47,7 +46,7 @@ li:before{content:"";position:absolute;left:0;top:21px;width:10px;height:14px;bo
 .cta p{margin-top:14px;max-width:32em}
 footer.w{color:var(--soft);font-size:16px;padding-bottom:36px}
 [data-en]{display:revert}html[lang=fr] .en,html[lang=en] .fr{display:none!important}
-@media(max-width:760px){.two{grid-template-columns:1fr;gap:64px}section{padding:56px 0}.row{height:42px}.row+.row{height:30px}}
+@media(max-width:760px){.two{grid-template-columns:1fr;gap:28px}section{padding:56px 0}.row{height:42px}.row+.row{height:30px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important}.head{transform:translateX(68%)}}
 </style>
 </head>
@@ -64,10 +63,8 @@ footer.w{color:var(--soft);font-size:16px;padding-bottom:36px}
 </div>
 <section><div class="w two">
 <div><h2><span class="fr">Montage vidéo</span><span class="en">Video editing</span></h2>
-<p><span class="fr">Vous envoyez vos fichiers en ligne, où que vous soyez dans le monde. Vous recevez la vidéo montée, prête à publier.</span><span class="en">Send your files online from anywhere in the world. You get the edited video back, ready to publish.</span></p>
-<ul><li><span class="fr">Vidéos courtes pour les réseaux sociaux</span><span class="en">Short videos for social media</span></li><li><span class="fr">Vidéos longues, du tri des images au montage final</span><span class="en">Long videos, from sorting footage to final cut</span></li><li><span class="fr">Vidéos pour votre entreprise</span><span class="en">Videos for your business</span></li></ul></div>
-<div><h2 class="sm"><span class="fr">Réparation d'ordinateur</span><span class="en">Computer repair</span></h2>
-<p><span class="fr">Un ordinateur lent, qui plante ou qui ne démarre plus ? Décrivez ce qui se passe, on vous dit ce qu'on peut faire.</span><span class="en">Is your computer slow, crashing or not starting? Tell us what happens and we'll tell you what we can do.</span></p></div>
+<p><span class="fr">Vous envoyez vos fichiers en ligne, où que vous soyez dans le monde. Vous recevez la vidéo montée, prête à publier.</span><span class="en">Send your files online from anywhere in the world. You get the edited video back, ready to publish.</span></p></div>
+<ul><li><span class="fr">Vidéos courtes pour les réseaux sociaux</span><span class="en">Short videos for social media</span></li><li><span class="fr">Vidéos longues, du tri des images au montage final</span><span class="en">Long videos, from sorting footage to final cut</span></li><li><span class="fr">Vidéos pour votre entreprise</span><span class="en">Videos for your business</span></li></ul>
 </div></section>
 <section><div class="w price"><h2><span class="fr">De 50 € à 10 000 €</span><span class="en">From €50 to €10,000</span></h2><p><span class="fr">Le prix dépend de votre demande : la durée, le nombre d'images à trier et le travail de montage.</span><span class="en">The price depends on your request: length, amount of footage to sort and editing work.</span></p></div></section>
 <div class="w"><div class="cta"><h2><span class="fr">Parlez-nous de votre projet</span><span class="en">Tell us about your project</span></h2><p id="contact"><span class="fr">Écrivez-nous sur Instagram. Le lien arrive ici très bientôt.</span><span class="en">Message us on Instagram. The link will be here very soon.</span></p></div></div>
@@ -75,7 +72,7 @@ footer.w{color:var(--soft);font-size:16px;padding-bottom:36px}
 <footer class="w">BAAM EDIT</footer>
 <script>
 const h=document.documentElement,b=document.getElementById('l');
-const s=l=>{h.lang=l;b.setAttribute('aria-label',l=='fr'?'Switch to English':'Passer en français');document.title=l=='fr'?"BAAM EDIT · Montage vidéo et réparation d'ordinateur":"BAAM EDIT · Video editing and computer repair"};
+const s=l=>{h.lang=l;b.setAttribute('aria-label',l=='fr'?'Switch to English':'Passer en français');document.title=l=='fr'?"BAAM EDIT · Montage vidéo":"BAAM EDIT · Video editing"};
 s(/^fr/.test(navigator.language)||!navigator.language?'fr':'en');b.onclick=()=>s(h.lang=='fr'?'en':'fr');
 </script>
 </body></html>
