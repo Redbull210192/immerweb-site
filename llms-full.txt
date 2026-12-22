@@ -6,7 +6,7 @@ Source: https://immerweb.com — updated 2026-11-23. Only verifiable facts below
 
 - What: Immerweb builds "immersive websites". The photos of a place become a film that moves forward as the visitor scrolls the page, and a complete website is built around it (rooms or services, gallery, contact, direct booking). Classic websites (no film) are also available at the same price.
 - Who it is for: bed and breakfasts (chambres d'hôtes), holiday cottages (gîtes), B&Bs, hotels and boutique hotels, chalets, villas, vacation rentals, campsites, glamping and cabins, and also restaurants, shops, craftspeople, studios and any local business with a place to show.
-- Price: EUR 29 per month, all-inclusive: creation, hosting, edits, seasonal updates and Google SEO. No creation fee. The EUR 29 monthly price is locked for life. Customers are free to stop whenever they want; the site stays online at its address.
+- Price: EUR 29 per month, all-inclusive: hosting, edits, seasonal updates and Google SEO, after a one-time website creation at EUR 290. The EUR 29 monthly price is locked for life. Customers are free to stop whenever they want; the site stays online at its address.
 - Delivery: online within 72 hours after the photos are received. A free preview is prepared first.
 - Address: name.immerweb.com, or the customer's own domain name.
 - Photos: the film always starts from the customer's real photos (website, Google Business Profile, Instagram or phone). AI adds camera movement and light; it does not invent places.
@@ -29,7 +29,7 @@ Source: https://immerweb.com — updated 2026-11-23. Only verifiable facts below
 
 - Quoi : Immerweb crée des « sites immersifs ». Les photos du lieu deviennent un film qui avance quand on fait défiler la page, avec tout le site autour (chambres ou prestations, galerie, contact, réservation directe). Sites classiques possibles, au même prix.
 - Pour qui : chambres d’hôtes, gîtes, B&B, hôtels et boutique hotels, chalets, villas, locations de vacances, campings, glamping, cabanes, mais aussi restaurants, boutiques, artisans, studios, toute entreprise locale.
-- Prix : 29 €/mois tout compris (création, hébergement, modifications, référencement Google). Sans frais de création. Le prix de 29 € reste bloqué à vie. Libre d’arrêter quand on veut ; le site reste en ligne.
+- Prix : 29 €/mois tout compris (hébergement, modifications, référencement Google), après la création du site à 290 €, payée une seule fois. Le prix de 29 € reste bloqué à vie. Libre d’arrêter quand on veut ; le site reste en ligne.
 - Délai : en ligne sous 72 h après réception des photos, après un aperçu gratuit.
 - Adresse : nom.immerweb.com ou votre propre nom de domaine.
 - Société : RBBLG LIMITED (Royaume-Uni). Contact : contact@immerweb.com
@@ -55,7 +55,7 @@ Yes, if you prefer a website without the film, at the same price: €29 per mont
 ### Pricing
 
 **How much does a website for a holiday cottage or B&B cost?**  
-With Immerweb: €29/month all-inclusive (creation, hosting, edits and Google SEO). No creation fee, free to stop whenever you want. From a web agency, a showcase website costs a median of €5,200 (La Fabrique du Net, July 2026), plus €80 to €150 per month for maintenance.
+With Immerweb: €29/month all-inclusive (hosting, edits and Google SEO), after a one-time €290 website creation. The monthly plan has no commitment: free to stop whenever you want. From a web agency, a showcase website costs a median of €5,200 (La Fabrique du Net, July 2026), plus €80 to €150 per month for maintenance.
 
 **What does the €29 monthly plan include?**  
 Hosting, a yourname.immerweb.com address (or your own domain), edits to texts, photos and rates, seasonal updates, and SEO for Google and AI-powered search engines.
@@ -67,7 +67,7 @@ It stays locked for life as long as your plan continues.
 Yes, you are free to stop whenever you want, with a simple email. Your site stays online at its address; only SEO, edits and updates stop.
 
 **How do I pay?**  
-Online, by card, through Stripe. There is no creation fee: the €29/month all-inclusive plan is charged monthly, and you are free to stop whenever you want.
+Online, by card, through Stripe. The €290 website creation is paid once, then the €29/month all-inclusive plan is charged monthly, with no commitment: you are free to stop whenever you want.
 
 ### Timing and how it works
 
@@ -352,7 +352,7 @@ URL: https://immerweb.com/en/web-design-agency-alternative/
 A studio-quality result, without the quotes, the meetings and the months of waiting. You send your photos, you see a free preview, and your site is online within 72 hours.
 
 #### Agency or Immerweb: the comparison
-Web agencyImmerwebCreation€5,200 median (La Fabrique du Net, July 2026)No creation feeMaintenance€80 to €150 per month€29 per month, locked for lifeTimingDepends on the agency's scheduleOnline within 72 hPreview before payingMock-up after a quoteFree preview with your photosImmersive scroll filmOn quoteIncluded
+Web agencyImmerwebCreation€5,200 median (La Fabrique du Net, July 2026)€290, one time onlyMaintenance€80 to €150 per month€29 per month, locked for lifeTimingDepends on the agency's scheduleOnline within 72 hPreview before payingMock-up after a quoteFree preview with your photosImmersive scroll filmOn quoteIncluded
 
 #### How is that possible?
 We have specialised our method: a proven website template for places worth visiting, a film produced by artificial intelligence from your real photos, and a team that adapts texts, pages and colours to your business. You get a polished result without paying for weeks of bespoke development.
@@ -536,7 +536,7 @@ URL: https://immerweb.com/fr/alternative-agence-web/
 Un rendu de studio, sans les devis, les réunions et les mois d’attente. Vous envoyez vos photos, vous voyez un aperçu gratuit, et votre site est en ligne sous 72 h.
 
 #### Agence ou Immerweb : la comparaison
-Agence webImmerwebCréation5 200 € en médiane (La Fabrique du Net, juillet 2026)Sans frais de créationMaintenance80 à 150 € par mois29 € par mois, bloqué à vieDélaiSelon le planning de l’agenceEn ligne sous 72 hAperçu avant de payerMaquette après devisAperçu gratuit avec vos photosFilm immersif au scrollSur devisCompris
+Agence webImmerwebCréation5 200 € en médiane (La Fabrique du Net, juillet 2026)290 €, une seule foisMaintenance80 à 150 € par mois29 € par mois, bloqué à vieDélaiSelon le planning de l’agenceEn ligne sous 72 hAperçu avant de payerMaquette après devisAperçu gratuit avec vos photosFilm immersif au scrollSur devisCompris
 
 #### Comment c’est possible
 Nous avons spécialisé notre méthode : un modèle de site éprouvé pour les lieux qui se visitent, un film fabriqué par intelligence artificielle à partir de vos vraies photos, et une équipe qui adapte textes, pages et couleurs à votre établissement. Vous profitez d’un rendu soigné sans payer des semaines de développement sur mesure.
