@@ -316,7 +316,7 @@ return v;}
 const calculer=(v) => v.presta * v.pour + v.extras;
 const montant=document.getElementById('montant'), boite=document.getElementById('boite-prix'); let affiche=0, anim=null;
 function majCurseurs(){ document.querySelectorAll('#calc input[type=range]').forEach(r=>{ const k=(r.value-r.min)/(r.max-r.min)*100; r.style.setProperty('--rp',k+'%');
-  document.getElementById(r.id+'-val').textContent=(window.IMW.pieds&&r.dataset.unite==='m²'?Math.round(r.value*10.764/10)*10+' sq ft':window.IMW.pieds&&r.dataset.unite!=='m²'?Math.round(r.value*3.281)+' ft':(+r.value).toLocaleString(document.documentElement.lang)+' '+r.dataset.unite); }); }
+  document.getElementById(r.id+'-val').textContent=(window.IMW.pieds&&r.dataset.unite==='m²'?Math.round(r.value*10.764/10)*10+' sq ft':window.IMW.pieds&&/^(m|metres?)$/.test(r.dataset.unite)?Math.round(r.value*3.281)+' ft':(+r.value).toLocaleString(document.documentElement.lang)+' '+r.dataset.unite); }); }
 function maj(){ majCurseurs(); const brut=calculer(lire()); const cibleP= brut<100 ? Math.round(brut) : Math.round(brut/5)*5; const dep=affiche, t0=performance.now(); cancelAnimationFrame(anim);
   boite.classList.remove('bump'); void boite.offsetWidth; boite.classList.add('bump');
   (function a(now){ const k=Math.min(1,(now-t0)/450); affiche=dep+(cibleP-dep)*(1-Math.pow(1-k,3));
